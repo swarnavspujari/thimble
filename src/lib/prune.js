@@ -2,9 +2,10 @@
 // Page chrome removal for Copy page (output-format.md §5.1). Part copies skip this module.
 
 import {
-  attr, classTokens, find, isBlockBox, isButton, isField, isText, kidsOf, roleOf, tagOf, walk,
+  attr, classTokens, find, headingLevel, isBlockBox, isBox, isButton, isField, isText, kidsOf, roleOf, tagOf, walk,
 } from './tree.js';
 import { isPrice } from './classify.js';
+import { squash } from './text.js';
 
 /** @typedef {import('../shared/types.js').PageNode} PageNode */
 /** @typedef {import('./tree.js').TreeIndex} TreeIndex */
@@ -46,6 +47,10 @@ const SOCIAL_HOSTS = /(^|\.)(github\.com|x\.com|twitter\.com|facebook\.com|insta
 /** A quick test before looking for an ad label inside a block. */
 const AD_WORD = /ad|sponsor|promot|paid/i;
 const SKIP_LINK = /^(skip|jump) to\b[\w ]{1,30}$/i;
+/** A mouse hint of an image viewer ("Click to see full view", "Roll over image to zoom in"). */
+const VIEWER_HINT = /^(click|tap|touch|hover|roll ?over|mouse ?over|double[- ]?(click|tap)|pinch)\b.{0,40}\b(zoom( in| out)?|view|enlarge|expand(ed)?|full[- ]?(screen|size)|larger|bigger)\W*$/i;
+/** Roles of controls whose words are not content. */
+const CONTROL_ROLES = new Set(['tab', 'menuitem', 'menuitemradio', 'menuitemcheckbox', 'option', 'switch', 'radio', 'checkbox', 'slider', 'spinbutton', 'searchbox', 'textbox', 'combobox']);
 
 /**
  * Splits a class token into lowercase parts: "relatedProducts" → related, products.
@@ -232,6 +237,21 @@ export function pruneTree(root, idx, opts) {
     return false;
   };
 
+  // Rule 8 only looks at elements that hold a heading (1) or a button (2).
+  /** @type {Map<PageNode, number>} */
+  const widgetHolders = new Map();
+  walk(root, (c) => {
+    if (isText(c)) return false;
+    const bit = headingLevel(c) ? 1 : isButton(c) ? 2 : 0;
+    if (bit) {
+      for (let a = idx.parentOf(c); a; a = idx.parentOf(a)) {
+        const had = widgetHolders.get(a) ?? 0;
+        if (had & bit) break;
+        widgetHolders.set(a, had | bit);
+      }
+    }
+    return true;
+  });
   /**
    * The subtree holds the page's title: an h1, and no h1 outside it. A mini cart's "Subtotal"
    * heading in the site header is an h1 too, but the product's own h1 sits in the main content.
@@ -278,6 +298,11 @@ export function pruneTree(root, idx, opts) {
       || ((tagOf(n) === 'a' || isButton(n)) && text.length <= 40 && GREETING.test(text))
       || (text.length <= 40 && AFFORDANCE_CLASS.test(attr(n, 'class') ?? ''))
       || /\bcatlinks\b/i.test(attr(n, 'class') ?? '') || attr(n, 'id') === 'catlinks') {
+      removed.add(n);
+      return false;
+    }
+    // A mouse hint of an image viewer ("Click to see full view"): nothing to click in a copy.
+    if (text.length <= 60 && VIEWER_HINT.test(text) && !hasMedia(n)) {
       removed.add(n);
       return false;
     }
@@ -329,6 +354,14 @@ export function pruneTree(root, idx, opts) {
     }
     if (opts.chromeOnly) return true;
 
+    // Rule 8: a widget section (a heading over buttons, a search box or an empty slot the page
+    // fills later, with at most a short caption) and a line that a button finishes ("Would you
+    // like to [tell us about a lower price?]"): the controls do nothing in a copy.
+    const holder = widgetHolders.get(n) ?? 0;
+    if (((holder & 1) && text.length <= 400 && widgetSection(n, idx)) || ((holder & 2) && controlSentence(n, idx))) {
+      const h = holds(n, idx, opts.protect);
+      if (!h.h1 && !h.table && !h.price && !h.kv && !h.values && !h.protected) { removed.add(n); return false; }
+    }
     // Rule 6: share, print, back to top, social counters.
     // A count in a row of a table or a list of records ("212 comments" under a story) is data.
     if (text.length <= 30 && (SHARE_TEXT.test(text) || (SOCIAL_COUNT.test(text) && !inTableOrRecords(n, idx, recordLists)))) {
@@ -544,6 +577,93 @@ function linkCount(n) {
     return true;
   });
   return c;
+}
+
+/**
+ * A section that is only an interactive widget (§5.1 rule 8): one heading, controls with words
+ * (buttons, tabs, fields) or an empty slot under a caption that the page fills later, and outside
+ * them at most a short caption that is not a sentence and holds no number ("Summarized from
+ * product information"). A real short section (an FAQ answer, a one-line spec) has no controls,
+ * or its line ends like a sentence or is a value; a picker with a chosen option is kept.
+ * @param {PageNode} n
+ * @param {TreeIndex} idx
+ * @returns {boolean}
+ */
+function widgetSection(n, idx) {
+  if (!isBlockBox(n) || headingLevel(n)) return false;
+  /** @type {PageNode|null} */
+  let heading = null;
+  let headings = 0;
+  let controls = 0;
+  let slot = false;
+  let content = false;
+  let rest = '';
+  walk(n, (c) => {
+    if (content) return false;
+    if (isText(c)) { rest += ' ' + String(c.text ?? ''); return false; }
+    if (c === n) return true;
+    const tag = tagOf(c);
+    const role = roleOf(c);
+    if (headingLevel(c)) {
+      headings++;
+      heading = c;
+      if (idx.text(c).length > 80) content = true;
+      return false;
+    }
+    if (tag === 'table' || tag === 'dl' || tag === 'pre' || role === 'grid' || role === 'table') {
+      if (idx.text(c)) content = true;
+      return false;
+    }
+    if (tag === 'img' || tag === 'video' || tag === 'audio' || tag === 'canvas' || tag === 'iframe') {
+      // A logo or an icon next to the heading is part of the widget; a picture is content.
+      const b = c.box;
+      if (!isBox(b) || b[2] > 64 || b[3] > 64) content = true;
+      return false;
+    }
+    if (isButton(c) || isField(c) || CONTROL_ROLES.has(role)) {
+      const chosen = ['aria-pressed', 'aria-checked', 'aria-selected'].some((a) => attr(c, a) === 'true');
+      if (chosen || (isField(c) && fieldHasValue(c))) content = true;
+      // Arrows of a carousel (no words) say nothing about the section; its items may sit next to it.
+      if (isField(c) || idx.visibleText(c)) controls++;
+      return false;
+    }
+    // An empty slot under the heading that the page fills later (highlights not loaded yet).
+    const b = c.box;
+    const hb = /** @type {PageNode|null} */ (heading)?.box;
+    if (isBox(b) && isBox(hb) && b[1] >= hb[1] + hb[3] && b[2] >= 100 && b[3] >= 20 && !idx.text(c) && !hasMedia(c)) slot = true;
+    return true;
+  });
+  if (content || headings !== 1) return false;
+  const line = squash(rest);
+  if (!controls && !(slot && line)) return false;
+  // A number is a value ("4.7" under "Customer reviews"), a full stop ends a sentence (an answer).
+  return line.length <= 60 && !/\d/.test(line) && !/[.!]$/.test(line);
+}
+
+/**
+ * A line that a button finishes: "Would you like to [tell us about a lower price?]". The words
+ * before the button lead into it (no sentence end) and the button's words carry on in lower case.
+ * @param {PageNode} n
+ * @param {TreeIndex} idx
+ * @returns {boolean}
+ */
+function controlSentence(n, idx) {
+  if (isText(n) || isButton(n) || !idx.isInlineContent(n)) return false;
+  const text = idx.text(n);
+  if (text.length > 120) return false;
+  /** @type {PageNode[]} */
+  const buttons = [];
+  walk(n, (c) => {
+    if (isText(c)) return false;
+    if (c !== n && isButton(c)) { buttons.push(c); return false; }
+    return true;
+  });
+  const b = buttons[0];
+  if (buttons.length !== 1 || tagOf(b) === 'button' || tagOf(b) === 'input') return false;
+  const words = idx.text(b);
+  if (!/^\p{Ll}/u.test(words) || !text.endsWith(words)) return false;
+  const lead = text.slice(0, text.length - words.length).trim();
+  return /\p{L}/u.test(lead) && lead.length <= 60 && !/[.!?:;,]$/.test(lead);
 }
 
 /** @param {PageNode} n @returns {boolean} */

@@ -657,6 +657,10 @@ export class Builder {
       const kv = dlToKv(n, this.tctx);
       return kv ? [kv] : this.flow(kidsOf(n));
     }
+    if (role === 'tablist') {
+      const tabs = this.tabListBlocks(n);
+      if (tabs) return tabs;
+    }
     if (tag === 'ul' || tag === 'ol' || tag === 'menu' || role === 'list') return this.listBlocks(n);
     if (tag === 'pre') return this.codeBlocks(n);
     if (tag === 'blockquote') {
@@ -696,6 +700,33 @@ export class Builder {
     }
     if (tag === 'a' && attr(n, 'href') !== undefined) return this.linkBlocks(n);
     return this.containerBlocks(n);
+  }
+
+  /**
+   * A tab list (§3.7): the tabs switch the view below them, and the open panel is the content.
+   * Tabs that are only names are dropped; tabs that carry a value ("Cheapest from $294") become
+   * one line with the open tab marked. A tab list that holds other text is read as usual (null).
+   * @param {PageNode} n
+   * @returns {Block[]|null}
+   */
+  tabListBlocks(n) {
+    /** @type {PageNode[]} */
+    const tabs = [];
+    walk(n, (c) => {
+      if (c === n) return true;
+      if (isText(c)) return false;
+      if (roleOf(c) === 'tab') { tabs.push(c); return false; }
+      return true;
+    });
+    const bare = (/** @type {string} */ s) => s.replace(/\s+/g, '');
+    if (!tabs.length || bare(this.idx.text(n)) !== bare(tabs.map((t) => this.idx.text(t)).join(''))) return null;
+    const labels = tabs.map((t) => ({
+      text: squash(this.flow(kidsOf(t)).map((b) => (b.k === 'para' ? plainText(b.inl) : '')).join(' ')),
+      open: attr(t, 'aria-selected') === 'true',
+    })).filter((l) => l.text);
+    if (!labels.some((l) => /\d/.test(l.text))) return [];
+    const line = labels.map((l) => (l.open && labels.length > 1 ? `${l.text} (selected)` : l.text)).join(' · ');
+    return [{ k: 'para', inl: [{ t: 'text', s: line }] }];
   }
 
   /**
