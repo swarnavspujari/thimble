@@ -4,7 +4,7 @@ Notions is the design system Thimble and Shuttle share with the family of Spool.
 
 ## Family story
 
-A sewing box: Spool winds the thread, Thimble protects the hand that works it, Shuttle carries it across the loom. Each mark sits on the same graphite tile (22% corners, a 12% white hairline). Each object is drawn in its product's thread color with light-metal parts. One thread of that color leaves the object on the right and turns down into the bottom-right corner, with the same stroke, curve and end point in all three. Neutrals, type, spacing, radii, motion and icons are shared; only the thread color changes.
+A sewing box: Spool winds the thread, Thimble protects the hand that works it, Shuttle carries it across the loom. Each mark sits on the same graphite tile (22% corners, a 12% white hairline). Each object is drawn in its product's thread color with light-metal parts. Thimble's mark is a light page, tilted 8 degrees, with a straight-sided dimpled thimble overlapping its bottom-right edge (outlined in the tile color) and a thread dropping from the thimble to the bottom; the 16 and 32 px drawings are snapped to their pixel grids and simplified (fewer text lines, fewer dimples at 32, no dimples or thread at 16). Neutrals, type, spacing, radii, motion and icons are shared; only the thread color changes.
 
 | Product | Thread | Fill | Text on light / dark |
 |---|---|---|---|

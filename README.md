@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icons/icon-128.png" width="96" height="96" alt="The Thimble mark: a verdigris thimble on a dark square">
+  <img src="icons/icon-128.png" width="96" height="96" alt="The Thimble mark: a tilted page with a verdigris thimble on a dark square">
 </p>
 
 <h1 align="center">Thimble</h1>
