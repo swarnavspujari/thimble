@@ -221,7 +221,8 @@ test('§4.1 a table laid out as a CSS grid (rows and cells with display: content
     h('tbody', C,
       h('tr', C, h('th', { role: 'rowheader' }, h('code', 'map')), cell('1'), cell('1.5')),
       h('tr', C, h('th', { role: 'rowheader' }, h('code', 'flat')), cell('69'), h('td', C, h('button', 'Edit')))))));
-  assert.equal(out, '| Column 1 | Chrome | Firefox |\n|---|---|---|\n| `map` | 1 | 1.5 |\n| `flat` | 69 | — |\n');
+  // The empty corner over the row names stays empty: a name like 'Column 1' would be made up.
+  assert.equal(out, '|   | Chrome | Firefox |\n|---|---|---|\n| `map` | 1 | 1.5 |\n| `flat` | 69 | — |\n');
 });
 
 test('§4.1 a table of one row without header cells is layout (logo, menu, login), not data', () => {

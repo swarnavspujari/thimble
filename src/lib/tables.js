@@ -38,6 +38,11 @@ export const ACTION_TEXT =
 /** Button words that act on a row rather than hold its value. */
 const CELL_ACTION = /^(edit|delete|remove|copy|close|open|toggle|expand|collapse|more|menu|cancel|undo|retry|download|upload|follow|unfollow|like|reply|report|hide|show|sort( by)? .*)$/i;
 const PUNCT_ONLY = /^[\p{P}\p{S}\s]*$/u;
+/**
+ * A loading or status placeholder a card shows instead of a value while the page fetches it
+ * ("Loading", "Loading…", "Unsupported" where a widget could not render): never a value.
+ */
+const STATUS_TEXT = /^(loading( results)?|please wait|unsupported)(\s?(\.\.\.|…))?$/i;
 
 // ---------------------------------------------------------------------------------------------
 // Cell content (§4.1: cells are inline only)
@@ -234,7 +239,10 @@ export function realTable(table, ctx) {
     const allTh = first.cells.every((c) => tagOf(c) === 'th');
     const isBold = (/** @type {PageNode} */ c) => ctx.idx.fontOf(c).weight >= 600 || onlyStrong(c);
     const bold = first.cells.every(isBold) && rows[1].cells.some((c) => !isBold(c));
-    if (allTh || bold) headCount = 1;
+    // A comparison table: a th per column over an empty corner cell.
+    const heads = first.cells.filter((c) => tagOf(c) === 'th');
+    const corner = heads.length >= 2 && first.cells.every((c) => tagOf(c) === 'th' || !ctx.idx.text(c));
+    if (allTh || bold || corner) headCount = 1;
   }
 
   /** @type {Map<PageNode, Inline[]>} */
@@ -305,7 +313,9 @@ export function realTable(table, ctx) {
       const s = squash(plainText(content(grid[r][c] ?? null)));
       if (s && parts[parts.length - 1] !== s) parts.push(s);
     }
-    head.push(parts.join(' / ') || `Column ${c + 1}`);
+    // The empty corner over the row names has no name; any other empty head would be made up.
+    const cornerCell = c === cols[0] && grid[0][c] !== null && grid[0][c] !== undefined && tagOf(/** @type {PageNode} */ (grid[0][c])) !== 'th';
+    head.push(parts.join(' / ') || (cornerCell ? '' : `Column ${c + 1}`));
   }
   const total = bodyRows.length;
   const kept = bodyRows.slice(0, ctx.maxRows);
@@ -477,7 +487,7 @@ export function extractLeaves(card, ctx, split = true) {
   const push = (node, inl, extra = {}) => {
     const text = squash(plainText(inl));
     if (!text && !extra.image) return;
-    if (text && (PUNCT_ONLY.test(text) || ACTION_TEXT.test(text))) return;
+    if (text && (PUNCT_ONLY.test(text) || ACTION_TEXT.test(text) || STATUS_TEXT.test(text))) return;
     leaves.push({
       node, inl, text, kind: 'text', label: '', heading: false, struck: false, list: false,
       image: null, order: leaves.length, ...extra,
@@ -561,7 +571,9 @@ export function extractLeaves(card, ctx, split = true) {
         }
         const s = squash(String(c.text ?? ''));
         if (!s) return false;
-        if (idx.isSr(c) || isSrParent(c, idx)) {
+        // Screen-reader text that is itself a value (a price or a rating whose visible copy is
+        // aria-hidden) is content, not the label of what follows.
+        if ((idx.isSr(c) || isSrParent(c, idx)) && classify(s) === 'text') {
           if (!seenVisible) { srLabel.push(s); srNodes.add(c); }
         } else seenVisible = true;
         return false;
@@ -1146,6 +1158,29 @@ const CLASSIFIER_NAMES = new Set([...Object.values(KIND_NAME), 'Title', 'Image',
 const INVENTED = /^(Details|Column)( \d+)?$/;
 
 /**
+ * Siblings of a run of cards that have the cards' tag but not their shape (a result the reader
+ * expanded to show its details, next to results that are not expanded): each one is a record of
+ * its own, read the same way, so its fields stay on one line instead of falling apart.
+ * @param {PageNode[]} nodes
+ * @param {TableCtx} ctx
+ * @returns {Block|null} a list with one item per node, or null when a node is not a record
+ */
+export function looseRecords(nodes, ctx) {
+  /** @type {{ blocks: Block[] }[]} */
+  const items = [];
+  for (const node of nodes) {
+    const leaves = extractLeaves(node, ctx);
+    if (!leaves || leaves.filter((l) => !l.image).length < 2) return null;
+    const perCard = [cardCells(leaves, ctx, node)];
+    nameDetails(perCard);
+    const cells = perCard[0].filter((c) => c.key !== 'Image').sort((a, b) => a.pos - b.pos);
+    const list = recordList(cells.map((c) => c.key), [cells.map((c) => (c.inl.length ? c.inl : EMPTY_CELL))]);
+    if (list.k === 'list') items.push(...list.items);
+  }
+  return items.length ? { k: 'list', ordered: false, start: 1, items } : null;
+}
+
+/**
  * Records without real column names as a list: one item per record, the title first, then the
  * other fields in reading order joined by " · ", a named field as "Name: value" (§4.3).
  * @param {string[]} head
@@ -1209,10 +1244,19 @@ function cardsAsBlocks(group, perCard, ctx) {
     const proseLeaves = leaves.filter((l) => !l.image && isProse(l) && l !== titleLeaf);
     if (titleLeaf) out.push({ k: 'heading', level, inl: titleLeaf.inl });
     const skipPos = new Set([titleLeaf, ...proseLeaves].filter(Boolean).map((l) => readingOrder(leaves, group.cards[i], ctx.idx).indexOf(/** @type {Leaf} */ (l))));
-    const pairs = cells
+    const rest = cells
       .filter((c) => !skipPos.has(c.pos) && c.key !== 'Image')
-      .sort((a, b) => a.pos - b.pos)
-      .map((c) => ({ key: c.key, value: c.inl }));
+      .sort((a, b) => a.pos - b.pos);
+    // Named fields are key/value lines; a field without a real name is a plain line (names are
+    // never invented, §4.3).
+    /** @type {{ key: string, value: Inline[] }[]} */
+    let pairs = [];
+    for (const c of rest) {
+      if (!INVENTED.test(c.key)) { pairs.push({ key: c.key, value: c.inl }); continue; }
+      if (pairs.length) out.push({ k: 'kv', pairs });
+      pairs = [];
+      out.push({ k: 'para', inl: c.inl });
+    }
     if (pairs.length) out.push({ k: 'kv', pairs });
     for (const p of proseLeaves) out.push({ k: 'para', inl: p.inl });
     for (const l of leaves) if (l.image) out.push({ k: 'image', alt: l.image.alt, src: l.image.src });
