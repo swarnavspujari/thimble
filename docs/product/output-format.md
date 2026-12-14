@@ -130,6 +130,11 @@ that heading if the page has no `h1`.
   accordion panel hidden right after its heading or toggle button, with accordion class words on it
   (label: the toggle's name; none after a heading, which is already page text). A label is a
   heading one level below the section; the toggle buttons and tabs themselves are not copied.
+- **Tab lists** (`role=tablist`) without `aria-controls` stay in the page as text: tabs that are
+  only names switch the view and are dropped; tabs that carry a value (a digit: "Cheapest from
+  $294") become one line, the open tab (`aria-selected=true`) marked: `Best (selected) · Cheapest
+  from $294`. The open panel is copied as usual. A tab list that holds text outside its tabs is
+  read as usual.
 - Never copied as disclosures: hidden content that no control or tab opens (§5.2), anything in a
   navigation, header, footer, aside or dialog (a closed mobile menu, a newsletter dialog), popups
   (menus, list boxes, custom select lists, tooltips), templates. Inside a collapsed panel the
@@ -294,6 +299,17 @@ Removed, in this order:
 7. Account chrome: a link or button with a greeting ("Hello, Alex", "Welcome back"), which carries the
    reader's name, and a mini cart (a block with a subtotal and a "Go to cart" or "Checkout" action)
    that is fixed or outside the main content.
+8. Widget chrome, whose controls do nothing in a copy:
+   - a section with one heading, controls with words (buttons, tabs, fields) or an empty slot
+     under a caption that the page fills later, and outside them at most a short caption that is
+     not a sentence and holds no number ("Top highlights / Summarized from product information"
+     with no highlights, "Ask Alexa" over question chips, "Looking for specific info?" over a
+     search box). A section whose line ends with a full stop (an answer), holds a number (a
+     rating, a spec) or has a chosen option (a picker) is kept, as are carousel titles over arrow
+     buttons without words;
+   - a line that a text button finishes: "Would you like to [tell us about a lower price?]" (the
+     words before it do not end a sentence and the button's words go on in lower case);
+   - image viewer hints: "Click to see full view", "Roll over image to zoom in".
 
 `main` (or the element holding the `h1` and most text) is kept whole. A page with no main content
 found keeps everything not removed by rules 1–3.
