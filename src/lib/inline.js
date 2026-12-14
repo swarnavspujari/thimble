@@ -6,6 +6,7 @@ import {
   SKIP_TAGS, attr, displayOf, isBox, isButton, isText, kidsOf, nameOf, roleOf, sameLine, tagOf,
 } from './tree.js';
 import { cleanText, squash } from './text.js';
+import { classify, normalizeRating } from './classify.js';
 
 /** @typedef {import('../shared/types.js').PageNode} PageNode */
 /** @typedef {import('../shared/types.js').Inline} Inline */
@@ -173,8 +174,18 @@ export function emitList(list, out, ctx) {
       gap = false;
       continue;
     }
+    if (out.length === before && isValueButton(n, ctx)) {
+      // A star widget that opens a popover ("4.4 out of 5 stars"): the button shows the value.
+      const left = out.map(inlineString).join('');
+      if (left && !/\s$/.test(left)) out.push({ t: 'text', s: ' ' });
+      out.push({ t: 'text', s: normalizeRating(squash(ctx.idx.text(n))) });
+      prev = n;
+      gap = false;
+      continue;
+    }
     if (out.length === before) {
-      if (!isText(n) && isBox(n.box) && n.box[2] >= 8 && displayOf(n) !== 'block') gap = true;
+      // An empty box (an icon, a dot drawn by CSS, a spacer) between two pieces of text.
+      if (!isText(n) && isBox(n.box) && n.box[2] >= 3 && displayOf(n) !== 'block') gap = true;
       // "Pay in 4 with [logo button]": the sentence names the brand through the button's name.
       const brand = isButton(n) && !ctx.idx.visibleText(n) ? brandName(nameOf(n)) : '';
       const left = out.map(inlineString).join('');
@@ -215,6 +226,19 @@ function midSentenceButton(n, next, ctx) {
   if (displayOf(n) === 'block' || !next || !isText(next)) return false;
   const t = squash(ctx.idx.visibleText(n));
   return t.length > 0 && t.length <= 40 && /^\s*[\p{Ll},.;:)]/u.test(String(next.text ?? ''));
+}
+
+/**
+ * A button whose whole text is a rating ("4.4 out of 5 stars", often screen-reader text next to an
+ * aria-hidden star picture): a control that carries a value, not an action.
+ * @param {PageNode} n
+ * @param {InlineCtx} ctx
+ * @returns {boolean}
+ */
+export function isValueButton(n, ctx) {
+  if (isText(n) || !isButton(n) || tagOf(n) === 'input') return false;
+  const t = squash(ctx.idx.text(n));
+  return t.length > 0 && t.length <= 40 && classify(t) === 'rating';
 }
 
 /** Text that ends waiting for a name ("… payments of $68.75 with"). */

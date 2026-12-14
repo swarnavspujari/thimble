@@ -6,9 +6,9 @@ import {
   TreeIndex, attr, classTokens, find, headingLevel, isBlockBox, isBox, isButton, isField,
   isText, kidsOf, nameOf, roleOf, sameLine, tagOf, walk, SKIP_TAGS,
 } from './tree.js';
-import { emitList, inlineOf, linkTarget, mathTex, plainText, stripTracking, tidy } from './inline.js';
+import { emitList, inlineOf, isValueButton, linkTarget, mathTex, plainText, stripTracking, tidy } from './inline.js';
 import {
-  ariaGrid, cardsToBlocks, dlToKv, findCards, kvFromLines, realTable, siblingPairs,
+  ariaGrid, cardsToBlocks, dlToKv, findCards, kvFromLines, looseRecords, realTable, siblingPairs,
 } from './tables.js';
 import { pruneTree } from './prune.js';
 import {
@@ -36,10 +36,20 @@ import { LIMITS } from '../shared/constants.js';
  * @property {boolean} [chromeOnly]
  */
 
+/** The quantity field of a product form. */
+const QUANTITY = /^(quantity|qty)\b/i;
 const ADD_TO_CART = /\b(add to (cart|bag|basket|trolley|order)|buy (it )?now|pre-?order( now)?)\b/i;
 const COPY_LABEL = /^(copy|copy code|copied!?|copy to clipboard)$/i;
 const UNIT_PRICE = /\/\s?\d*\s?(g|kg|ml|cl|l|oz|fl oz|lb|ct|count|each|item|unit|m|ft|sq ft)\b|\bper\s/i;
 const WAS_LABEL = /regular|was|compare|original|list price|before|msrp|rrp|old price/i;
+/** Names of ad frames: "Sponsored ad", "Advertisement", "3rd party ad content", ids like "ad-slot-2". */
+const AD_FRAME_NAME = /(^|[\s_-])(ads?|advert\w*|sponsored)($|[\s_-])/i;
+/** Ad networks that serve frames. */
+const AD_HOST = /(^|\.)(doubleclick\.net|googlesyndication\.com|googleadservices\.com|amazon-adsystem\.com|adnxs\.com|adsrvr\.org|criteo\.(com|net)|taboola\.com|outbrain\.com)$/i;
+/** @param {string} u @returns {string} */
+function hostOf(u) {
+  try { return new URL(u).host; } catch { return ''; }
+}
 const MEDIA_TAGS = new Set(['video', 'audio', 'iframe', 'frame', 'object', 'embed', 'canvas']);
 
 export class Builder {
@@ -164,6 +174,11 @@ export class Builder {
     const idx = this.idx;
     const forms = idx.forms;
     let form = forms.find((f) => hasButton(f, ADD_TO_CART, idx)) ?? null;
+    // A buy box whose cart button sits outside the form (Amazon): a quantity field and a price.
+    if (!form && idx.h1s.length) {
+      form = forms.find((f) => roleOf(f) !== 'search' && find(f, (c) => !isText(c) && isField(c) && QUANTITY.test(nameOf(c))) !== null
+        && find(f, (c) => isText(c) && isPrice(squash(String(c.text ?? '')))) !== null) ?? null;
+    }
     if (!form && this.env.product) form = forms.find((f) => find(f, (c) => this.pickerOf(c) !== null) !== null) ?? null;
     this.productForm = form;
     const h1 = idx.h1s[0];
@@ -213,7 +228,8 @@ export class Builder {
       if (isText(c)) return false;
       if (roleOf(c) === 'img' && RE.rating.test(nameOf(c))) return true;
       if (!this.idx.isInlineContent(c)) return false;
-      const t = this.idx.visibleText(c);
+      // Screen-reader text counts when it is all there is (the visible digits are aria-hidden).
+      const t = this.idx.visibleText(c) || this.idx.text(c);
       return isPrice(t) || RE.rating.test(t);
     }) !== null;
   }
@@ -280,7 +296,8 @@ export class Builder {
           if (RE.rating.test(seg.text)) rating = normalizeRating(seg.text);
           continue;
         }
-        if (seg.sr) { label = seg.text; continue; }
+        // Screen-reader text labels the value after it ("Sale price"), unless it is the value.
+        if (seg.sr && !isPrice(seg.text.trim()) && !RE.rating.test(seg.text.trim())) { label = seg.text; continue; }
         const t = seg.text.trim();
         if (isPrice(t)) {
           if (seg.struck || WAS_LABEL.test(label)) was = was || t;
@@ -445,7 +462,8 @@ export class Builder {
       if (c !== form && this.skip(c)) return false;
       if (isText(c)) return false;
       if (c !== form) {
-        const picker = this.pickerOf(c);
+        // The quantity select is a value ("Quantity: 1"), not an option with choices.
+        const picker = isField(c) && QUANTITY.test(nameOf(c)) ? null : this.pickerOf(c);
         if (picker) {
           options.push(picker);
           this.consumed.add(c);
@@ -671,7 +689,7 @@ export class Builder {
       return this.loneFields(n);
     }
     if (isField(n)) return this.loneFields(n);
-    if (isButton(n)) return [];
+    if (isButton(n)) return isValueButton(n, this.inl) ? [{ k: 'para', inl: [{ t: 'text', s: normalizeRating(this.idx.text(n)) }] }] : [];
     if (role === 'img' && !this.idx.visibleText(n)) {
       const name = nameOf(n);
       return name ? [{ k: 'para', inl: [{ t: 'text', s: normalizeRating(name) }] }] : [];
@@ -716,14 +734,14 @@ export class Builder {
     const open = kidsOf(parent).filter((k) => k !== n && !isText(k) && k.disclosure !== undefined && k.collapsed !== true);
     if (!open.length) return false;
     const seen = open.map((k) => norm(this.idx.text(k))).join('\n');
-    /** @type {string[]} */
+    /** @type {{ node: PageNode, text: string }[]} */
     const items = [];
     walk(n, (c) => {
       if (isText(c) || c === n) return true;
       const tag = tagOf(c);
       if (tag === 'li' || tag === 'tr' || roleOf(c) === 'listitem' || roleOf(c) === 'row') {
         const t = norm(this.idx.text(c));
-        if (t.length >= 12) items.push(t);
+        if (t.length >= 12) items.push({ node: c, text: t });
         return false;
       }
       return true;
@@ -732,7 +750,27 @@ export class Builder {
       const all = norm(this.idx.text(n));
       return all.length >= 40 && seen.includes(all);
     }
-    return items.filter((t) => seen.includes(t)).length >= 0.8 * items.length;
+    // An item repeats when its text is in the open panel, or when most of its pieces of text are:
+    // a status word that one copy shows and the other does not ("Loading") must not make it new.
+    /** @param {PageNode} root @returns {Set<string>} */
+    const pieces = (root) => {
+      /** @type {Set<string>} */
+      const out = new Set();
+      walk(root, (c) => {
+        if (isText(c)) { const t = norm(String(c.text ?? '')); if (t) out.add(t); return false; }
+        return true;
+      });
+      return out;
+    };
+    /** @type {Set<string>} */
+    const openPieces = new Set();
+    for (const k of open) for (const t of pieces(k)) openPieces.add(t);
+    const repeated = items.filter((it) => {
+      if (seen.includes(it.text)) return true;
+      const own = [...pieces(it.node)];
+      return own.length >= 2 && own.filter((t) => openPieces.has(t)).length >= 0.75 * own.length;
+    });
+    return repeated.length >= 0.8 * items.length;
   }
 
   /** @param {PageNode} n @returns {Block[]} */
@@ -816,19 +854,36 @@ export class Builder {
     const blocks = cardsToBlocks(group, this.tctx, header);
     const usedHeader = header !== null && blocks.length === 1 && blocks[0].k === 'table'
       && blocks[0].head.join('|') !== '' && headerMatches(blocks[0].head, header, this.idx);
+    // Siblings with the cards' tag but another shape (results the reader expanded): one record
+    // line each, in place (a run of them is one list).
+    const key = (/** @type {PageNode} */ k) => tagOf(k) + '|' + roleOf(k);
+    const cardKey = key(group.cards[0]);
     /** @type {Block[]} */
     const out = [];
     let emitted = false;
+    /** @type {PageNode[]} */
+    let loose = [];
+    const flushLoose = () => {
+      if (!loose.length) return;
+      const list = looseRecords(loose, this.tctx);
+      if (list) out.push(list);
+      else out.push(...this.flow(loose));
+      loose = [];
+    };
     for (const k of kidsOf(n)) {
       if (this.skip(k)) continue;
       if (group.cards.includes(k)) {
+        flushLoose();
         if (!emitted) out.push(...blocks);
         emitted = true;
         continue;
       }
       if (k === header && usedHeader) continue;
+      if (!isText(k) && key(k) === cardKey && k !== header) { loose.push(k); continue; }
+      flushLoose();
       out.push(...this.flow([k]));
     }
+    flushLoose();
     return out;
   }
 
@@ -1098,7 +1153,13 @@ export class Builder {
   frameBlocks(n) {
     if (n.frame === '') {
       const src = attr(n, 'src') ?? '';
-      return [{ k: 'frame', src, title: nameOf(n) || squash(attr(n, 'title') ?? '') }];
+      const title = nameOf(n) || squash(attr(n, 'title') ?? '');
+      // No note for a frame nobody reads: a tracking pixel or a hidden frame (under 48 px), or an
+      // ad slot (named "Sponsored ad", "Advertisement", or served by an ad network).
+      const box = n.box;
+      if (isBox(box) && (box[2] < 48 || box[3] < 48)) return [];
+      if (AD_FRAME_NAME.test(title) || AD_FRAME_NAME.test(attr(n, 'id') ?? '') || AD_HOST.test(hostOf(src))) return [];
+      return [{ k: 'frame', src, title }];
     }
     return this.flow(kidsOf(n));
   }
@@ -1111,6 +1172,8 @@ export class Builder {
     const vw = Number(this.env.viewport?.width) || 1280;
     const vh = Number(this.env.viewport?.height) || 800;
     if (box[2] * box[3] < 0.1 * vw * vh) return [];
+    // Wider than the page on either side: a backdrop effect (a blurred copy of a video), not a picture.
+    if (box[0] < -1 || box[0] + box[2] > vw + 1) return [];
     return [{ k: 'canvas', width: Math.round(box[2]), height: Math.round(box[3]) }];
   }
 

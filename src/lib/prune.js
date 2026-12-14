@@ -2,7 +2,7 @@
 // Page chrome removal for Copy page (output-format.md §5.1). Part copies skip this module.
 
 import {
-  attr, classTokens, find, isBlockBox, isField, isText, kidsOf, roleOf, tagOf, walk,
+  attr, classTokens, find, isBlockBox, isButton, isField, isText, kidsOf, roleOf, tagOf, walk,
 } from './tree.js';
 import { isPrice } from './classify.js';
 
@@ -34,6 +34,11 @@ const ABOUT_HEADING = /^(about|about this \w+|details|product details|informatio
 const AFFORDANCE_CLASS = /(edit-?section|header-?link|anchor-?link|heading-?anchor|back-?link|back-?ref|cite-backlink|perma-?link)/i;
 /** Account links of the page chrome. */
 const ACCOUNT_LINK = /^(log ?in|sign ?in|login|sign ?up|register|log ?out|sign ?out|my account|create account)$/i;
+/** A greeting with the reader's name ("Hello, Alex", "Hi, sign in", "Welcome back, Sam"). */
+const GREETING = /^((hello|hi|hey),\s*\S|welcome back\b)/i;
+/** The subtotal line and the cart action of a mini cart. */
+const SUBTOTAL = /\bsub-?total\b/i;
+const CART_ACTION = /^(go to|view|see|edit|open|review) (your |my )?(cart|bag|basket|trolley)$|^(check ?out|proceed to checkout)$/i;
 /** A feedback widget's question. */
 const FEEDBACK = /\b(was this (page|article|answer|information|doc(ument)?|content) (helpful|useful)|did (this|you find this) (page|article) help|is this page (useful|helpful)|rate this (page|article)|how helpful was)\b/i;
 /** Hosts of social networks and feeds: a block that only links to them is a social row. */
@@ -227,6 +232,13 @@ export function pruneTree(root, idx, opts) {
     return false;
   };
 
+  /**
+   * The subtree holds the page's title: an h1, and no h1 outside it. A mini cart's "Subtotal"
+   * heading in the site header is an h1 too, but the product's own h1 sits in the main content.
+   * @param {PageNode} n
+   */
+  const ownsTitle = (n) => idx.h1s.some((x) => idx.isInside(x, n)) && idx.h1s.every((x) => idx.isInside(x, n));
+
   walk(root, (n) => {
     if (n === root) return true;
     if (isText(n)) return false;
@@ -241,7 +253,9 @@ export function pruneTree(root, idx, opts) {
       const h = holds(n, idx, opts.protect);
       // A sidebar that describes the page's subject ("About": description, topics, stars) is content.
       const about = lm === 'complementary' && find(n, (c) => !isText(c) && /^h[1-6]$/.test(tagOf(c)) && ABOUT_HEADING.test(idx.text(c).trim())) !== null;
-      const keep = h.h1 || h.table || h.price || h.kv || h.protected || about || (lm === 'search' ? h.values : h.values);
+      // A price in the site header or a menu is a mini cart or a promotion, not the page's data.
+      const siteChrome = lm === 'banner' || lm === 'navigation';
+      const keep = ownsTitle(n) || h.table || (h.price && !siteChrome) || h.kv || h.protected || about || h.values;
       if (!keep) { removed.add(n); return false; }
       if (about) aboutRegions.add(n);
     }
@@ -258,8 +272,10 @@ export function pruneTree(root, idx, opts) {
       const h = holds(n, idx, opts.protect);
       if (!h.h1 && !h.table && !h.protected) { removed.add(n); return false; }
     }
-    // Affordances and chrome links: "[edit]" next to a heading, "^ Jump up to:" back-links, "Log in".
+    // Affordances and chrome links: "[edit]" next to a heading, "^ Jump up to:" back-links, "Log in",
+    // and the account greeting ("Hello, Alex"), which carries the reader's name.
     if ((tagOf(n) === 'a' && text.length <= 24 && (AFFORDANCE.test(text) || ACCOUNT_LINK.test(text)))
+      || ((tagOf(n) === 'a' || isButton(n)) && text.length <= 40 && GREETING.test(text))
       || (text.length <= 40 && AFFORDANCE_CLASS.test(attr(n, 'class') ?? ''))
       || /\bcatlinks\b/i.test(attr(n, 'class') ?? '') || attr(n, 'id') === 'catlinks') {
       removed.add(n);
@@ -269,6 +285,12 @@ export function pruneTree(root, idx, opts) {
     if (isPlayground(n)) {
       removed.add(n);
       return false;
+    }
+    // A mini cart (a side sheet or flyout with the cart's subtotal) outside the page's main content.
+    if (text.length <= 1500 && SUBTOTAL.test(text) && (n.fixed === true || (idx.main !== null && !idx.isInside(n, idx.main)))
+      && find(n, (c) => !isText(c) && (tagOf(c) === 'a' || isButton(c)) && CART_ACTION.test(idx.text(c))) !== null) {
+      const h = holds(n, idx, opts.protect);
+      if (!ownsTitle(n) && !h.protected) { removed.add(n); return false; }
     }
     // A feedback widget ("Was this page helpful? Yes No").
     if (isBlockBox(n) && text.length <= 250 && FEEDBACK.test(text)) {

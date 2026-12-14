@@ -389,7 +389,6 @@
    * @returns {boolean} Visually hidden, but read by screen readers.
    */
   function isSrOnly(el, style, box) {
-    void el;
     const small = box.width <= 2 && box.height <= 2;
     const clip = style.clip;
     const clipPath = style.clipPath;
@@ -399,7 +398,37 @@
       // Entirely left of or above the page by more than 1,000 px (the old "off-left" pattern).
       return true;
     }
+    // Store pages (Amazon's a-offscreen, aok-offscreen, a-icon-alt) hide the copy for screen
+    // readers with opacity 0 or a clip path that clips to nothing, and mark the visible copy (the
+    // price in big digits, the star picture) aria-hidden. Without this the value is lost twice.
+    // Only short text-only elements count, so a hidden block of page text never comes back.
+    if (style.position === 'absolute' && elChildren.call(el).length === 0) {
+      const clipped = clipPath && /^(circle\(\s*0(px|%)?[\s)]|inset\(\s*(50|100)%)/.test(clipPath);
+      const faded = style.opacity === '0' && hasVisualCopy(el);
+      if (clipped || faded) {
+        // A template slot the page left unfilled ("null") is not text.
+        const text = squash(nodeTextContent.call(el) ?? '');
+        return text.length > 0 && text.length <= 300 && !/^(null|undefined|NaN)$/.test(text);
+      }
+    }
     return false;
+  }
+
+  /**
+   * @param {Element} el
+   * @returns {boolean} an aria-hidden element sits next to el, inside its parent: the visible copy
+   *   of el's screen-reader text
+   */
+  function hasVisualCopy(el) {
+    const p = elParent.call(el);
+    if (!p) return false;
+    const tag = elLocalName.call(p);
+    if (tag === 'body' || tag === 'html') return false;
+    try {
+      return elQuery.call(p, '[aria-hidden="true"]') !== null;
+    } catch {
+      return false;
+    }
   }
 
   /**
@@ -412,7 +441,6 @@
   function isVisible(el, style, opts = {}) {
     if (style.display === 'none') return false;
     if (style.visibility === 'hidden' || style.visibility === 'collapse') return false;
-    if (style.opacity === '0') return false;
     if (elHasAttr.call(el, 'hidden')) return false;
     if (!opts.pickRoot && elGetAttr.call(el, 'aria-hidden') === 'true') return false;
     if (style.display !== 'contents' && checkVis) {
@@ -423,12 +451,16 @@
       }
     }
     if (parseFloat(style.fontSize) < 1) return false;
+    // Screen-reader text is checked before opacity: some sites hide it with opacity 0.
     if (style.display !== 'contents') {
       const box = opts.rect ?? elRect.call(el);
       if (isSrOnly(el, style, box)) return true;
+      if (style.opacity === '0') return false;
       if ((box.width === 0 || box.height === 0) && (style.overflow === 'hidden' || style.overflow === 'clip')) {
         return false;
       }
+    } else if (style.opacity === '0') {
+      return false;
     }
     // Colour rules only for elements whose content is all their own text (no child elements):
     // a container's children may set their own colour.

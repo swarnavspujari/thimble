@@ -143,9 +143,12 @@ that heading if the page has no `h1`.
 - Same-origin iframes are inlined where they sit, with no marker.
 - Cross-origin iframes Thimble cannot read: `[Embedded part from maps.example.com: Thimble can't read it]`
   on its own line. Known players (host contains `youtube`, `vimeo`, `loom`, `wistia`) →
-  `[Embedded video: title](src)`.
+  `[Embedded video: title](src)`. No line for a frame nobody reads: under 48 px on a side (a
+  tracking pixel or a hidden frame), named as an ad ("Sponsored ad", "Advertisement", an `ad` id
+  token), or served by an ad network.
 - A canvas without fallback text covering ≥ 10 % of the viewport → `[Picture drawn by the page,
-  1200 × 800, no text]`. Smaller canvases are dropped. SVG: its `title`/`desc`/aria-label as a
+  1200 × 800, no text]`. Smaller canvases are dropped, and so are canvases wider than the page on
+  either side (a backdrop effect, such as a blurred copy of a video). SVG: its `title`/`desc`/aria-label as a
   line, the drawing itself is dropped.
 - MathML: the `annotation[encoding="application/x-tex"]` as `$…$`, else its text.
 
@@ -155,8 +158,9 @@ that heading if the page has no `h1`.
 
 - `table` that is a data table → GFM table. A layout table (`role="presentation"`/`none`, one
   column, or more than half its cells holding block content) renders as normal blocks instead.
-- Header: `thead` rows, else a first row made only of `th`, else a first row that is bold or has a
-  different background. Without a header, column names are never made up: the rows become a list of
+- Header: `thead` rows, else a first row made only of `th` (an empty corner cell over the row
+  names is allowed and keeps an empty name), else a first row that is bold or has a different
+  background. Without a header, column names are never made up: the rows become a list of
   records (one item per row, its non-empty cells joined by " · "; a row whose first cell is empty
   continues the record above it; a rank column "1.", "2." makes it a numbered list).
   Several header rows are merged per column with " / ".
@@ -225,7 +229,9 @@ Columns:
 
 Fallback to repeated blocks: when a card has a text leaf > 200 chars (reviews, articles) or more
 than 12 columns, each card becomes `### <first short leaf>` followed by a key/value list of the
-classified leaves and then its long text as a paragraph.
+named leaves (a leaf without a real name is a plain line, never "Details 2") and then its long text
+as a paragraph. Siblings with the cards' tag but another shape (a result the reader expanded) are one
+record line each, in place.
 
 ### 4.4 Key/value
 
@@ -274,8 +280,9 @@ These become `- **Key:** value` lists:
 Removed, in this order:
 
 1. Landmarks `banner`, `navigation`, `contentinfo`, `search` (except the page's own search form
-   with values, §4.7), `complementary` — **unless** the subtree holds the `h1`, a table, a price, a
-   key/value list or a form with values.
+   with values, §4.7), `complementary` — **unless** the subtree holds the page's `h1` (every
+   `h1` of the page), a table, a price, a key/value list or a form with values. A price does not
+   keep `banner` or `navigation`: there it is a mini cart or a promotion.
 2. Elements whose `class`/`id` tokens contain `cookie`, `consent`, `gdpr`, `newsletter`,
    `subscribe`, `share`, `social`, `related`, `recommend`, `also-like`, `upsell`, `promo`, `advert`,
    `sponsor`, `outbrain`, `taboola`, `skip-link`, `breadcrumb` (moved to front matter), with the
@@ -284,6 +291,9 @@ Removed, in this order:
 4. Blocks with link density > 0.5, ≤ 400 chars of text and no price/table/key-value.
 5. Duplicates: a block whose text equals an earlier block's text (mobile and desktop copies).
 6. Social counters, "Share", "Print", "Back to top", and empty containers.
+7. Account chrome: a link or button with a greeting ("Hello, Alex", "Welcome back"), which carries the
+   reader's name, and a mini cart (a block with a subtotal and a "Go to cart" or "Checkout" action)
+   that is fixed or outside the main content.
 
 `main` (or the element holding the `h1` and most text) is kept whole. A page with no main content
 found keeps everything not removed by rules 1–3.
@@ -294,6 +304,10 @@ Not copied: `display: none`, `visibility: hidden`, opacity 0, `hidden`, `aria-hi
 zero-size clipped boxes, font size below 1 px, transparent text, and text the same colour as its
 background. This is also the main defence against hidden prompt-injection text. The one exception is
 the content of collapsed disclosures (§3.7), which the reader can open on the page.
+
+Screen-reader text is copied. Short text (≤ 300 characters, no child elements) that a page clips
+away (`clip-path: circle(0)`) or fades to opacity 0 next to an `aria-hidden` visible copy counts as
+screen-reader text: stores print the price and the star rating that way, so the value is copied once.
 
 ### 5.3 Characters
 

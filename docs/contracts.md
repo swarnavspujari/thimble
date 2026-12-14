@@ -896,7 +896,11 @@ core.isVisible(el, style)      // false: display none, visibility hidden|collaps
                                // zero box with overflow hidden, font-size < 1, color with alpha 0,
                                // or text color equal (exact rgb) to the nearest opaque ancestor background
 core.isSrOnly(el, style, box)  // clip rect(0..)/clip-path inset(50%|100%) with box ≤ 2×2, or
-                               // position absolute and box entirely at x < -1000 or y < -1000
+                               // position absolute and box entirely at x < -1000 or y < -1000, or
+                               // a short (≤ 300 chars) text-only element with position absolute and
+                               // either clip-path circle(0)/inset(50%|100%) at any size, or opacity 0
+                               // with an aria-hidden element inside its parent (the
+                               // visible copy). isVisible checks this before opacity.
 core.resolveUrl(raw)           // new URL(raw, document.baseURI).href; '' for javascript:, vbscript:,
                                // and data: longer than 0 chars (data: images become '')
 core.implicitRole(el)          // ARIA implicit role of the tag (table subset: the WAI-ARIA in HTML map)

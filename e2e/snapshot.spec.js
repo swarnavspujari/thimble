@@ -95,6 +95,24 @@ const SHADOW_TOP = `<!doctype html><html lang="en"><head><title>Shadow top</titl
   root.append(p, document.createElement('div'));
 </script></body></html>`;
 
+/**
+ * A store page's screen-reader copies (Amazon's a-offscreen, aok-offscreen, a-icon-alt): faded to
+ * opacity 0 or clipped away, with the visible copy aria-hidden. Plus hidden text that must stay out.
+ */
+const STORE_SR = `<!doctype html><html lang="en"><head><title>Store</title><style>
+  .off { position: absolute; opacity: 0; left: 0; }
+  .alt { position: absolute; opacity: 0; clip-path: circle(0); width: 60px; height: 12px; overflow: hidden; }
+  .price, .stars { position: relative; }
+</style></head><body>
+  <h1>Kettle</h1>
+  <span class="stars"><i><span class="alt">4.4 out of 5 stars</span></i><span aria-hidden="true">★★★★☆</span></span>
+  <span class="price"><span class="off" id="p">$143.95</span><span aria-hidden="true">$143<sup>95</sup></span></span>
+  <span class="price"><span class="off" id="unfilled">null</span><span aria-hidden="true">$79.99</span></span>
+  <div class="price"><span class="off" id="lone">FADED_WITHOUT_COPY</span></div>
+  <div class="price"><span class="off" id="block">FADED_BLOCK<b>child</b></span><span aria-hidden="true">x</span></div>
+  <div style="opacity:0">FADED_STATIC</div>
+</body></html>`;
+
 test.beforeAll(async () => {
   extDir = await buildHarnessExtension();
 });
@@ -111,11 +129,26 @@ test.describe('snapshot.take', () => {
       '/medium.html': gen(2_500),
       '/shadow-top.html': SHADOW_TOP,
       '/static-list.html': `<!doctype html><html lang="en"><head><title>References</title></head><body><main><h1>References</h1><ol>${Array.from({ length: 220 }, (_, i) => `<li>Author ${i}. A long reference title number ${i}. Journal of Things, 2020.</li>`).join('')}</ol></main></body></html>`,
+      '/store-sr.html': STORE_SR,
       '/disclosures.html': fs.readFileSync(path.join(REPO_ROOT, 'test', 'fixtures', 'pages', 'disclosures.html'), 'utf8'),
     });
   });
   test.afterEach(async () => {
     await h.close();
+  });
+
+  test('store screen-reader copies faded to opacity 0 or clipped away are kept once; other faded text stays out', async () => {
+    const page = await h.open('store-sr.html');
+    await page.waitForLoadState('load');
+    await h.inject(page);
+    const snap = await h.call(page, 'take', { mode: 'page' });
+    const text = allText(snap.root);
+    expect(text).toContain('4.4 out of 5 stars');
+    expect(text.split('$143').length - 1).toBe(1);
+    expect(find(snap.root, (n) => n.attrs?.id === 'p')?.srOnly).toBe(true);
+    for (const gone of ['null', '$79.99', '★', 'FADED_WITHOUT_COPY', 'FADED_BLOCK', 'FADED_STATIC']) {
+      expect(text, gone).not.toContain(gone);
+    }
   });
 
   test('keeps visible text, closed shadow roots and same-origin frames; drops hidden text and secrets', async () => {
