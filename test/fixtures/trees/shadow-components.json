@@ -1,0 +1,471 @@
+[
+ {
+  "key": "0",
+  "url": "https://components.example.net/shop/lamps",
+  "top": true,
+  "meta": {
+   "title": "Desk lamps – Lumen Components demo",
+   "url": "https://components.example.net/shop/lamps",
+   "meta": {
+    "og:site_name": "Lumen Components"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "site-header",
+     "ref": 1,
+     "shadow": true,
+     "role": "banner",
+     "display": "block",
+     "kids": [
+      {
+       "tag": "nav",
+       "ref": 2,
+       "role": "navigation",
+       "kids": [
+        {
+         "tag": "a",
+         "ref": 3,
+         "attrs": {
+          "href": "https://components.example.net/"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 4,
+           "text": "Home"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "#text",
+         "ref": 5,
+         "text": " "
+        },
+        {
+         "tag": "a",
+         "ref": 6,
+         "attrs": {
+          "href": "https://components.example.net/shop"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 7,
+           "text": "Shop"
+          }
+         ],
+         "display": "inline"
+        }
+       ],
+       "display": "block"
+      }
+     ]
+    },
+    {
+     "tag": "main",
+     "ref": 8,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 9,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 10,
+         "text": "Desk lamps"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "notice-banner",
+       "ref": 11,
+       "shadow": true,
+       "display": "block",
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 12,
+         "role": "status",
+         "attrs": {
+          "class": "notice"
+         },
+         "kids": [
+          {
+           "tag": "strong",
+           "ref": 13,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 14,
+             "text": "Heads up:"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 15,
+           "text": " orders placed after 2 pm ship the next working day."
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "ref": 16,
+       "display": "grid",
+       "attrs": {
+        "class": "tiles"
+       },
+       "kids": [
+        {
+         "tag": "product-tile",
+         "ref": 17,
+         "shadow": true,
+         "display": "block",
+         "box": [
+          40,
+          300,
+          280,
+          360
+         ],
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 18,
+           "attrs": {
+            "class": "tile",
+            "part": "tile"
+           },
+           "kids": [
+            {
+             "tag": "img",
+             "ref": 19,
+             "box": [
+              40,
+              300,
+              280,
+              200
+             ],
+             "attrs": {
+              "src": "https://components.example.net/img/arc-desk-lamp.png",
+              "alt": "Arc Desk Lamp"
+             },
+             "display": "inline"
+            },
+            {
+             "tag": "h3",
+             "ref": 20,
+             "attrs": {
+              "class": "tile__name"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 21,
+               "text": "Arc Desk Lamp"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 22,
+             "role": "img",
+             "name": "4.6 out of 5 stars",
+             "attrs": {
+              "class": "tile__rating"
+             },
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 23,
+             "attrs": {
+              "class": "tile__price"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 24,
+               "text": "$89.00"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "product-tile",
+         "ref": 25,
+         "shadow": true,
+         "display": "block",
+         "box": [
+          340,
+          300,
+          280,
+          360
+         ],
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 26,
+           "attrs": {
+            "class": "tile",
+            "part": "tile"
+           },
+           "kids": [
+            {
+             "tag": "img",
+             "ref": 27,
+             "box": [
+              340,
+              300,
+              280,
+              200
+             ],
+             "attrs": {
+              "src": "https://components.example.net/img/pivot-task-light.png",
+              "alt": "Pivot Task Light"
+             },
+             "display": "inline"
+            },
+            {
+             "tag": "h3",
+             "ref": 28,
+             "attrs": {
+              "class": "tile__name"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 29,
+               "text": "Pivot Task Light"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 30,
+             "role": "img",
+             "name": "4.8 out of 5 stars",
+             "attrs": {
+              "class": "tile__rating"
+             },
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 31,
+             "attrs": {
+              "class": "tile__price"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 32,
+               "text": "$129.00"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "product-tile",
+         "ref": 33,
+         "shadow": true,
+         "display": "block",
+         "box": [
+          640,
+          300,
+          280,
+          360
+         ],
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 34,
+           "attrs": {
+            "class": "tile",
+            "part": "tile"
+           },
+           "kids": [
+            {
+             "tag": "img",
+             "ref": 35,
+             "box": [
+              640,
+              300,
+              280,
+              200
+             ],
+             "attrs": {
+              "src": "https://components.example.net/img/halo-clip-lamp.png",
+              "alt": "Halo Clip Lamp"
+             },
+             "display": "inline"
+            },
+            {
+             "tag": "h3",
+             "ref": 36,
+             "attrs": {
+              "class": "tile__name"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 37,
+               "text": "Halo Clip Lamp"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 38,
+             "role": "img",
+             "name": "4.1 out of 5 stars",
+             "attrs": {
+              "class": "tile__rating"
+             },
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 39,
+             "attrs": {
+              "class": "tile__price"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 40,
+               "text": "$39.00"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "tab-set",
+       "ref": 41,
+       "shadow": true,
+       "display": "block",
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 42,
+         "role": "tablist",
+         "display": "flex",
+         "kids": [
+          {
+           "tag": "button",
+           "ref": 43,
+           "role": "tab",
+           "attrs": {
+            "aria-selected": "true"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 44,
+             "text": "Care"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "button",
+           "ref": 45,
+           "role": "tab",
+           "attrs": {
+            "aria-selected": "false"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 46,
+             "text": "Warranty"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "ref": 47,
+         "role": "tabpanel",
+         "name": "Care",
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 48,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 49,
+             "text": "Wipe with a dry cloth. Do not use sprays on the switch."
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 50,
+   "textChars": 209,
+   "hiddenSkipped": 0,
+   "shadowRoots": 5,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

@@ -1,0 +1,116 @@
+/* Settings: a 720 px column of cards. Tokens and n- components only. */
+
+.options {
+  --page-max: 768px;
+}
+
+.page {
+  display: grid;
+  gap: var(--space-8);
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: var(--space-10) var(--gutter) var(--space-12);
+}
+
+.section {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.section .n-card {
+  overflow: hidden;
+}
+
+/* Rows that are a whole switch: the label is the click target */
+.n-row-choice {
+  gap: var(--space-4);
+  padding-top: var(--space-3);
+  padding-bottom: var(--space-3);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.n-row-choice:hover {
+  background: var(--hover);
+}
+
+.n-row-choice:has(.n-switch:disabled) {
+  background: transparent;
+  cursor: not-allowed;
+}
+
+.n-row-choice:has(.n-switch:disabled) .n-row-text {
+  opacity: 0.6;
+}
+
+.options .n-row-meta {
+  white-space: normal;
+}
+
+.n-row-trail {
+  gap: var(--space-2);
+}
+
+.section-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.section-foot .n-caption {
+  margin: 0;
+}
+
+.access-pill {
+  padding: 0 var(--space-2);
+}
+
+.access-pill[data-tone='success'] {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.access-pill[data-tone='muted'] {
+  background: var(--sunken);
+  color: var(--muted);
+}
+
+.privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.privacy p {
+  margin: 0;
+  padding-top: var(--space-1);
+}
+
+.privacy-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius);
+  background: var(--accent-tint);
+  color: var(--accent-text);
+}
+
+.options-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: calc(-1 * var(--space-4));
+}
+
+.options-foot .n-btn-quiet {
+  margin-left: calc(-1 * var(--space-3));
+}
+
+.not-set {
+  color: var(--muted);
+}

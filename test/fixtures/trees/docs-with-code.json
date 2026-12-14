@@ -1,0 +1,1507 @@
+[
+ {
+  "key": "0",
+  "url": "https://docs.tidewire.dev/guides/retries#configure",
+  "top": true,
+  "meta": {
+   "title": "Retries and backoff – Tidewire Docs",
+   "url": "https://docs.tidewire.dev/guides/retries#configure",
+   "meta": {
+    "description": "Configure automatic retries with exponential backoff in the Tidewire client.",
+    "og:site_name": "Tidewire Docs"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "header",
+     "ref": 1,
+     "role": "banner",
+     "fixed": true,
+     "box": [
+      0,
+      0,
+      1280,
+      60
+     ],
+     "attrs": {
+      "class": "navbar"
+     },
+     "kids": [
+      {
+       "tag": "a",
+       "ref": 2,
+       "attrs": {
+        "href": "https://docs.tidewire.dev/",
+        "class": "navbar__brand"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "Tidewire"
+        }
+       ],
+       "display": "inline"
+      },
+      {
+       "tag": "div",
+       "ref": 4,
+       "role": "search",
+       "attrs": {
+        "class": "navbar__search"
+       },
+       "kids": [
+        {
+         "tag": "input",
+         "ref": 5,
+         "name": "Search docs",
+         "form": {
+          "kind": "text",
+          "value": ""
+         },
+         "attrs": {
+          "type": "search"
+         },
+         "display": "inline-block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "div",
+     "ref": 6,
+     "display": "flex",
+     "attrs": {
+      "class": "docs-layout"
+     },
+     "kids": [
+      {
+       "tag": "aside",
+       "ref": 7,
+       "role": "complementary",
+       "attrs": {
+        "class": "sidebar"
+       },
+       "kids": [
+        {
+         "tag": "nav",
+         "ref": 8,
+         "role": "navigation",
+         "name": "Docs",
+         "kids": [
+          {
+           "tag": "ul",
+           "ref": 9,
+           "attrs": {
+            "class": "menu"
+           },
+           "kids": [
+            {
+             "tag": "li",
+             "ref": 10,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 11,
+               "attrs": {
+                "href": "https://docs.tidewire.dev/start"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 12,
+                 "text": "Getting started"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 13,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 14,
+               "attrs": {
+                "href": "https://docs.tidewire.dev/guides/auth"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 15,
+                 "text": "Authentication"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 16,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 17,
+               "attrs": {
+                "href": "https://docs.tidewire.dev/guides/retries",
+                "aria-current": "page"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 18,
+                 "text": "Retries and backoff"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 19,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 20,
+               "attrs": {
+                "href": "https://docs.tidewire.dev/guides/webhooks"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 21,
+                 "text": "Webhooks"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "main",
+       "ref": 22,
+       "role": "main",
+       "attrs": {
+        "class": "docs-main"
+       },
+       "kids": [
+        {
+         "tag": "nav",
+         "ref": 23,
+         "role": "navigation",
+         "name": "Breadcrumbs",
+         "attrs": {
+          "class": "breadcrumbs"
+         },
+         "kids": [
+          {
+           "tag": "ul",
+           "ref": 24,
+           "kids": [
+            {
+             "tag": "li",
+             "ref": 25,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 26,
+               "attrs": {
+                "href": "https://docs.tidewire.dev/"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 27,
+                 "text": "Docs"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 28,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 29,
+               "attrs": {
+                "href": "https://docs.tidewire.dev/guides"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 30,
+                 "text": "Guides"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 31,
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 32,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 33,
+                 "text": "Retries and backoff"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "article",
+         "ref": 34,
+         "attrs": {
+          "class": "markdown"
+         },
+         "kids": [
+          {
+           "tag": "h1",
+           "ref": 35,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 36,
+             "text": "Retries and backoff"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 37,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 38,
+             "text": "The client retries failed requests for you. Pass "
+            },
+            {
+             "tag": "code",
+             "ref": 39,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 40,
+               "text": "retries"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 41,
+             "text": " to "
+            },
+            {
+             "tag": "code",
+             "ref": 42,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 43,
+               "text": "createClient()"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 44,
+             "text": " to change how often, and set "
+            },
+            {
+             "tag": "code",
+             "ref": 45,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 46,
+               "text": "backoff"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 47,
+             "text": " to "
+            },
+            {
+             "tag": "code",
+             "ref": 48,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 49,
+               "text": "'exponential'"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 50,
+             "text": " for busy APIs."
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "h2",
+           "ref": 51,
+           "attrs": {
+            "id": "configure"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 52,
+             "text": "Configure retries"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 53,
+           "attrs": {
+            "class": "code-block language-js"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 54,
+             "display": "flex",
+             "attrs": {
+              "class": "code-block__toolbar"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 55,
+               "attrs": {
+                "class": "code-block__title"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 56,
+                 "text": "client.js"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "button",
+               "ref": 57,
+               "name": "Copy code",
+               "attrs": {
+                "type": "button",
+                "class": "copy-button"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 58,
+                 "text": "Copy"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "pre",
+             "ref": 59,
+             "pre": true,
+             "attrs": {
+              "class": "prism-code language-js"
+             },
+             "kids": [
+              {
+               "tag": "code",
+               "ref": 60,
+               "pre": true,
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 61,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 62,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 63,
+                     "text": "1"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 64,
+                   "attrs": {
+                    "class": "token keyword"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 65,
+                     "text": "import"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 66,
+                   "text": " { createClient } "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 67,
+                   "attrs": {
+                    "class": "token keyword"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 68,
+                     "text": "from"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 69,
+                   "text": " "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 70,
+                   "attrs": {
+                    "class": "token string"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 71,
+                     "text": "'tidewire'"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 72,
+                   "text": ";"
+                  }
+                 ]
+                },
+                {
+                 "tag": "span",
+                 "ref": 73,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 74,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 75,
+                     "text": "2"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 76,
+                   "text": ""
+                  }
+                 ]
+                },
+                {
+                 "tag": "span",
+                 "ref": 77,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 78,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 79,
+                     "text": "3"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 80,
+                   "attrs": {
+                    "class": "token keyword"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 81,
+                     "text": "const"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 82,
+                   "text": " client = createClient({"
+                  }
+                 ]
+                },
+                {
+                 "tag": "span",
+                 "ref": 83,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 84,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 85,
+                     "text": "4"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 86,
+                   "text": "\tretries: "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 87,
+                   "attrs": {
+                    "class": "token number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 88,
+                     "text": "5"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 89,
+                   "text": ","
+                  }
+                 ]
+                },
+                {
+                 "tag": "span",
+                 "ref": 90,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 91,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 92,
+                     "text": "5"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 93,
+                   "text": "\tbackoff: "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 94,
+                   "attrs": {
+                    "class": "token string"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 95,
+                     "text": "'exponential'"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 96,
+                   "text": ", "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 97,
+                   "attrs": {
+                    "class": "token comment"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 98,
+                     "text": "// 200 ms, 400 ms, 800 ms …"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ]
+                },
+                {
+                 "tag": "span",
+                 "ref": 99,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 100,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 101,
+                     "text": "6"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 102,
+                   "text": "\tretryOn: ["
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 103,
+                   "attrs": {
+                    "class": "token number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 104,
+                     "text": "429"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 105,
+                   "text": ", "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 106,
+                   "attrs": {
+                    "class": "token number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 107,
+                     "text": "503"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 108,
+                   "text": "],"
+                  }
+                 ]
+                },
+                {
+                 "tag": "span",
+                 "ref": 109,
+                 "display": "block",
+                 "attrs": {
+                  "class": "line"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 110,
+                   "attrs": {
+                    "class": "line-number"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 111,
+                     "text": "7"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 112,
+                   "text": "});"
+                  }
+                 ]
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "h2",
+           "ref": 113,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 114,
+             "text": "Options"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "table",
+           "ref": 115,
+           "attrs": {
+            "class": "options-table"
+           },
+           "kids": [
+            {
+             "tag": "thead",
+             "ref": 116,
+             "kids": [
+              {
+               "tag": "tr",
+               "ref": 117,
+               "kids": [
+                {
+                 "tag": "th",
+                 "ref": 118,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 119,
+                   "text": "Option"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "th",
+                 "ref": 120,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 121,
+                   "text": "Type"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "th",
+                 "ref": 122,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 123,
+                   "text": "Default"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "th",
+                 "ref": 124,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 125,
+                   "text": "Description"
+                  }
+                 ],
+                 "display": "cell"
+                }
+               ],
+               "display": "row"
+              }
+             ],
+             "display": "other"
+            },
+            {
+             "tag": "tbody",
+             "ref": 126,
+             "kids": [
+              {
+               "tag": "tr",
+               "ref": 127,
+               "kids": [
+                {
+                 "tag": "td",
+                 "ref": 128,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 129,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 130,
+                     "text": "retries"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 131,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 132,
+                   "text": "number"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 133,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 134,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 135,
+                     "text": "3"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 136,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 137,
+                   "text": "How many times to retry. "
+                  },
+                  {
+                   "tag": "code",
+                   "ref": 138,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 139,
+                     "text": "0"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 140,
+                   "text": " turns retries off."
+                  }
+                 ],
+                 "display": "cell"
+                }
+               ],
+               "display": "row"
+              },
+              {
+               "tag": "tr",
+               "ref": 141,
+               "kids": [
+                {
+                 "tag": "td",
+                 "ref": 142,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 143,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 144,
+                     "text": "backoff"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 145,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 146,
+                   "text": "string"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 147,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 148,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 149,
+                     "text": "'linear'"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 150,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 151,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 152,
+                     "text": "'linear'"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 153,
+                   "text": " or "
+                  },
+                  {
+                   "tag": "code",
+                   "ref": 154,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 155,
+                     "text": "'exponential'"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 156,
+                   "text": "."
+                  }
+                 ],
+                 "display": "cell"
+                }
+               ],
+               "display": "row"
+              },
+              {
+               "tag": "tr",
+               "ref": 157,
+               "kids": [
+                {
+                 "tag": "td",
+                 "ref": 158,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 159,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 160,
+                     "text": "retryOn"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 161,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 162,
+                   "text": "number[]"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 163,
+                 "kids": [
+                  {
+                   "tag": "code",
+                   "ref": 164,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 165,
+                     "text": "[503]"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "cell"
+                },
+                {
+                 "tag": "td",
+                 "ref": 166,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 167,
+                   "text": "Status codes that trigger a retry. Use "
+                  },
+                  {
+                   "tag": "code",
+                   "ref": 168,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 169,
+                     "text": "|"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 170,
+                   "text": " never."
+                  }
+                 ],
+                 "display": "cell"
+                }
+               ],
+               "display": "row"
+              }
+             ],
+             "display": "other"
+            }
+           ],
+           "display": "table"
+          },
+          {
+           "tag": "div",
+           "ref": 171,
+           "role": "note",
+           "attrs": {
+            "class": "admonition admonition-note"
+           },
+           "kids": [
+            {
+             "tag": "p",
+             "ref": 172,
+             "font": {
+              "size": 16,
+              "weight": 700
+             },
+             "attrs": {
+              "class": "admonition__title"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 173,
+               "text": "Note"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 174,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 175,
+               "text": "Requests with a body are retried only when you set "
+              },
+              {
+               "tag": "code",
+               "ref": 176,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 177,
+                 "text": "idempotencyKey"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 178,
+               "text": "."
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "details",
+           "ref": 179,
+           "attrs": {
+            "open": ""
+           },
+           "kids": [
+            {
+             "tag": "summary",
+             "ref": 180,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 181,
+               "text": "Retry a single request"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "pre",
+             "ref": 182,
+             "pre": true,
+             "attrs": {
+              "class": "language-bash"
+             },
+             "kids": [
+              {
+               "tag": "code",
+               "ref": 183,
+               "pre": true,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 184,
+                 "text": "curl -X POST \"https://api.tidewire.dev/v2/messages\" \\\n  -H \"Idempotency-Key: 7d1c\" \\\n  --retry 3"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 185,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 186,
+             "text": "Press "
+            },
+            {
+             "tag": "kbd",
+             "ref": 187,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 188,
+               "text": "Ctrl"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 189,
+             "text": " + "
+            },
+            {
+             "tag": "kbd",
+             "ref": 190,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 191,
+               "text": "C"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 192,
+             "text": " to stop a long retry loop in the CLI."
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "nav",
+         "ref": 193,
+         "name": "Docs pages",
+         "role": "navigation",
+         "attrs": {
+          "class": "pagination-nav"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 194,
+           "attrs": {
+            "href": "https://docs.tidewire.dev/guides/auth",
+            "class": "pagination-nav__link"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 195,
+             "text": "Previous: Authentication"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "a",
+           "ref": 196,
+           "attrs": {
+            "href": "https://docs.tidewire.dev/guides/webhooks",
+            "class": "pagination-nav__link"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 197,
+             "text": "Next: Webhooks"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "aside",
+       "ref": 198,
+       "role": "complementary",
+       "name": "On this page",
+       "attrs": {
+        "class": "toc"
+       },
+       "kids": [
+        {
+         "tag": "ul",
+         "ref": 199,
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 200,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 201,
+             "attrs": {
+              "href": "https://docs.tidewire.dev/guides/retries#configure"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 202,
+               "text": "Configure retries"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 203,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 204,
+             "attrs": {
+              "href": "https://docs.tidewire.dev/guides/retries#options"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 205,
+               "text": "Options"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ]
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 206,
+   "textChars": 959,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

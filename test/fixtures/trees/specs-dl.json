@@ -1,0 +1,480 @@
+[
+ {
+  "key": "0",
+  "url": "https://www.lumacam.com/cameras/x200/specs",
+  "top": true,
+  "meta": {
+   "title": "Lumacam X200 specifications",
+   "url": "https://www.lumacam.com/cameras/x200/specs",
+   "meta": {
+    "og:site_name": "Lumacam"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en-US"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "main",
+     "ref": 1,
+     "role": "main",
+     "attrs": {
+      "class": "spec-page"
+     },
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 2,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "Lumacam X200 specifications"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 4,
+       "attrs": {
+        "class": "spec-group"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 5,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 6,
+           "text": "Sensor"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "dl",
+         "ref": 7,
+         "attrs": {
+          "class": "spec-list"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 8,
+           "attrs": {
+            "class": "spec-list__row"
+           },
+           "kids": [
+            {
+             "tag": "dt",
+             "ref": 9,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 10,
+               "text": "Type"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "dd",
+             "ref": 11,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 12,
+               "text": "Full-frame BSI CMOS"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 13,
+           "attrs": {
+            "class": "spec-list__row"
+           },
+           "kids": [
+            {
+             "tag": "dt",
+             "ref": 14,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 15,
+               "text": "Resolution"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "dd",
+             "ref": 16,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 17,
+               "text": "24.2 MP"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 18,
+           "attrs": {
+            "class": "spec-list__row"
+           },
+           "kids": [
+            {
+             "tag": "dt",
+             "ref": 19,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 20,
+               "text": "ISO range"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "dd",
+             "ref": 21,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 22,
+               "text": "100–51,200"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "dd",
+             "ref": 23,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 24,
+               "text": "Expanded: 50–204,800"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 25,
+       "attrs": {
+        "class": "spec-group"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 26,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 27,
+           "text": "Video"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "dl",
+         "ref": 28,
+         "kids": [
+          {
+           "tag": "dt",
+           "ref": 29,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 30,
+             "text": "Formats"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "dd",
+           "ref": 31,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 32,
+             "text": "4K 60p (10-bit 4:2:2)"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "dd",
+           "ref": 33,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 34,
+             "text": "1080p 240p"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "dt",
+           "ref": 35,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 36,
+             "text": "Codecs"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "dd",
+           "ref": 37,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 38,
+             "text": "H.265, "
+            },
+            {
+             "tag": "abbr",
+             "ref": 39,
+             "attrs": {
+              "title": "Apple ProRes"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 40,
+               "text": "ProRes"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 41,
+             "text": " RAW"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 42,
+       "attrs": {
+        "class": "spec-group"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 43,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 44,
+           "text": "Body"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "ul",
+         "ref": 45,
+         "attrs": {
+          "class": "spec-bullets"
+         },
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 46,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 47,
+             "text": "Weight: 658 g with battery"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 48,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 49,
+             "text": "Dimensions: 134 × 98 × 81 mm"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 50,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 51,
+             "text": "Weather sealing: Yes"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 52,
+       "attrs": {
+        "class": "spec-group"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 53,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 54,
+           "text": "In the box"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "p",
+         "ref": 55,
+         "kids": [
+          {
+           "tag": "b",
+           "ref": 56,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 57,
+             "text": "Battery:"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 58,
+           "text": " LB-90 (2,280 mAh)"
+          },
+          {
+           "tag": "br",
+           "ref": 59,
+           "display": "inline"
+          },
+          {
+           "tag": "b",
+           "ref": 60,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 61,
+             "text": "Charger:"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 62,
+           "text": " USB-C, 30 W"
+          },
+          {
+           "tag": "br",
+           "ref": 63,
+           "display": "inline"
+          },
+          {
+           "tag": "b",
+           "ref": 64,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 65,
+             "text": "Strap:"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 66,
+           "text": " Leather neck strap"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 67,
+   "textChars": 337,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

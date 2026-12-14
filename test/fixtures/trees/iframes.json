@@ -1,0 +1,373 @@
+[
+ {
+  "key": "0",
+  "url": "https://travel.example.com/guides/porto",
+  "top": true,
+  "meta": {
+   "title": "A weekend in Porto",
+   "url": "https://travel.example.com/guides/porto",
+   "meta": {
+    "og:site_name": "Example Travel"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "main",
+     "ref": 1,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 2,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "A weekend in Porto"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "p",
+       "ref": 4,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 5,
+         "text": "Start at the river and walk up through Ribeira."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "iframe",
+       "ref": 6,
+       "name": "Map notes",
+       "box": [
+        40,
+        200,
+        800,
+        120
+       ],
+       "attrs": {
+        "src": "https://travel.example.com/embed/map-notes"
+       },
+       "kids": [
+        {
+         "tag": "body",
+         "ref": 7,
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 8,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 9,
+             "text": "Meet at the Luís I bridge, upper deck, at 10:00."
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "inline"
+      },
+      {
+       "tag": "iframe",
+       "ref": 10,
+       "name": "Weather",
+       "frame": "",
+       "box": [
+        40,
+        340,
+        800,
+        200
+       ],
+       "attrs": {
+        "src": "https://widgets.example.org/weather?city=porto"
+       },
+       "display": "inline"
+      },
+      {
+       "tag": "iframe",
+       "ref": 11,
+       "name": "Map",
+       "frame": "",
+       "box": [
+        40,
+        560,
+        800,
+        400
+       ],
+       "attrs": {
+        "src": "https://maps.example.net/embed?q=porto"
+       },
+       "display": "inline"
+      },
+      {
+       "tag": "iframe",
+       "ref": 12,
+       "name": "Porto in 60 seconds",
+       "frame": "",
+       "box": [
+        40,
+        980,
+        800,
+        450
+       ],
+       "attrs": {
+        "src": "https://www.youtube.com/embed/abc123XYZ"
+       },
+       "display": "inline"
+      },
+      {
+       "tag": "p",
+       "ref": 13,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 14,
+         "text": "Finish with dinner in Foz."
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 15,
+   "textChars": 139,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 1,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ },
+ {
+  "key": "7",
+  "url": "https://widgets.example.org/weather?city=porto",
+  "top": false,
+  "meta": {
+   "title": "Porto weather",
+   "url": "https://widgets.example.org/weather?city=porto",
+   "meta": {},
+   "jsonLd": [],
+   "microdata": []
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "h2",
+     "ref": 1,
+     "kids": [
+      {
+       "tag": "#text",
+       "ref": 2,
+       "text": "Porto this week"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "table",
+     "ref": 3,
+     "kids": [
+      {
+       "tag": "thead",
+       "ref": 4,
+       "kids": [
+        {
+         "tag": "tr",
+         "ref": 5,
+         "kids": [
+          {
+           "tag": "th",
+           "ref": 6,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 7,
+             "text": "Day"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "th",
+           "ref": 8,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 9,
+             "text": "High"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "th",
+           "ref": 10,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 11,
+             "text": "Low"
+            }
+           ],
+           "display": "cell"
+          }
+         ],
+         "display": "row"
+        }
+       ],
+       "display": "other"
+      },
+      {
+       "tag": "tbody",
+       "ref": 12,
+       "kids": [
+        {
+         "tag": "tr",
+         "ref": 13,
+         "kids": [
+          {
+           "tag": "td",
+           "ref": 14,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 15,
+             "text": "Mon"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "td",
+           "ref": 16,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 17,
+             "text": "17 °C"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "td",
+           "ref": 18,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 19,
+             "text": "9 °C"
+            }
+           ],
+           "display": "cell"
+          }
+         ],
+         "display": "row"
+        },
+        {
+         "tag": "tr",
+         "ref": 20,
+         "kids": [
+          {
+           "tag": "td",
+           "ref": 21,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 22,
+             "text": "Tue"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "td",
+           "ref": 23,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 24,
+             "text": "15 °C"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "td",
+           "ref": 25,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 26,
+             "text": "8 °C"
+            }
+           ],
+           "display": "cell"
+          }
+         ],
+         "display": "row"
+        }
+       ],
+       "display": "other"
+      }
+     ],
+     "display": "table"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 27,
+   "textChars": 49,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

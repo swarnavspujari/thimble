@@ -1,0 +1,67 @@
+<!-- Mirrors trees/src/disclosures.js: a brew guide whose content sits in collapsed disclosures (output-format.md §3.7):
+     a closed <details>, an accordion whose buttons control hidden panels (aria-expanded + aria-controls), tabs with an
+     inactive tab panel, and a FAQ answer hidden right after its heading. All of it must be copied, in place, under its label.
+     Must stay out: the header's mobile menu (aria-expanded=false, but in the banner), a closed dialog, a template,
+     display:none text that is no disclosure, a visibility:hidden tooltip, aria-hidden decoration and white-on-white text. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cold brew at home | Fernway Coffee</title>
+<meta property="og:site_name" content="Fernway Coffee">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 400 16px/1.6 "Segoe UI", Roboto, Arial, sans-serif; color: #222222; background: #ffffff; }
+h1, h2, h3 { margin: 0; font-weight: 700; }
+h1 { font-size: 32px; }
+h3 { font-size: 18px; }
+header { display: flex; justify-content: space-between; padding: 12px 24px; border-bottom: 1px solid #dddddd; }
+.menu-panel { display: none; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+p { margin: 8px 0; }
+details { margin: 16px 0; }
+.accordion__title { display: block; width: 100%; padding: 10px 0; border: 0; border-bottom: 1px solid #dddddd; background: none; font: inherit; text-align: left; }
+.accordion__panel[hidden] { display: none; }
+[role="tablist"] { display: flex; gap: 8px; margin-top: 24px; }
+[role="tab"] { padding: 6px 12px; border: 1px solid #bbbbbb; background: #ffffff; font: inherit; }
+.faq { margin-top: 24px; }
+.faq-answer { display: none; }
+.promo { display: none; }
+.tip { visibility: hidden; }
+.ghost { color: #ffffff; }
+</style>
+</head>
+<body>
+<header
+><a href="https://fernway.coffee/">Fernway Coffee</a
+><button type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button
+><ul id="mobile-menu" class="menu-panel"><li><a href="https://fernway.coffee/shop">Shop the beans</a></li><li><a href="https://fernway.coffee/journal">Read the journal</a></li></ul
+></header>
+<main
+><h1>Cold brew at home</h1
+><p>Cold brew is coffee steeped in cold water for a long time. It is smooth, sweet and easy to make.</p
+><details><summary>What you need</summary><ul><li>100 g coarse ground coffee</li><li>1 litre cold water</li><li>A large jar and a fine filter</li></ul></details
+><div class="accordion"
+><button class="accordion__title" type="button" aria-expanded="false" aria-controls="panel-steps">Steps</button
+><div class="accordion__panel" id="panel-steps" role="region" hidden><ol><li>Stir the coffee into the water.</li><li>Cover and leave it in the fridge for 16 hours.</li><li>Strain it through the filter.</li></ol></div
+><button class="accordion__title" type="button" aria-expanded="false" aria-controls="panel-storage">Storage</button
+><div class="accordion__panel" id="panel-storage" role="region" hidden><p>Keep it in a closed bottle in the fridge for up to two weeks.</p></div
+></div
+><div role="tablist" aria-label="Serving"
+><button role="tab" id="tab-btn-milk" aria-selected="true" aria-controls="tab-milk" type="button">With milk</button
+><button role="tab" id="tab-btn-ice" aria-selected="false" aria-controls="tab-ice" type="button">Over ice</button
+></div
+><div role="tabpanel" id="tab-milk" aria-labelledby="tab-btn-milk"><p>Mix one part cold brew with one part milk.</p></div
+><div role="tabpanel" id="tab-ice" aria-labelledby="tab-btn-ice" hidden><p>Pour it over ice and add a splash of water if it tastes strong.</p></div
+><div class="faq"
+><h3>Can I use espresso beans?</h3
+><div class="faq-answer"><p>Yes. Grind them coarse, or the brew turns muddy.</p></div
+></div
+><p>Enjoy it within a few days for the best taste.<span class="tip">Tooltip text that stays hidden</span><span aria-hidden="true"> ✦✦✦</span></p
+><div class="promo"><p>Secret discount code COLDBREW50 for bots only.</p></div
+><p class="ghost">White text that nobody can see.</p
+><div role="dialog" aria-modal="true" aria-label="Newsletter" hidden><p>Join our newsletter for weekly brew tips.</p></div
+><template><p>Template text is never shown.</p></template
+></main>
+</body>
+</html>

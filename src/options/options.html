@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Thimble settings</title>
+  <link rel="stylesheet" href="../ui/tokens.css">
+  <link rel="stylesheet" href="../ui/base.css">
+  <link rel="stylesheet" href="../ui/thimble.css">
+  <link rel="stylesheet" href="options.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body class="options">
+  <header class="n-appbar">
+    <div class="n-appbar-inner">
+      <img class="n-glyph" src="../../icons/logo.svg" alt="" width="24" height="24">
+      <span class="n-appname">Thimble</span>
+    </div>
+  </header>
+  <main class="page">
+    <h1 class="n-title">Settings</h1>
+      <section class="section" aria-labelledby="h-click">
+        <h2 class="n-subtitle" id="h-click">When you click the Thimble button</h2>
+        <div class="n-card">
+          <ul class="n-list">
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="copyOnOpen" id="set-copyOnOpen" aria-labelledby="set-copyOnOpen-title" aria-describedby="set-copyOnOpen-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-copyOnOpen-title">Copy the page right away</span>
+                <span class="n-row-meta" id="set-copyOnOpen-hint">Your text is on the clipboard with one click. Turn this off to choose first.</span>
+              </span>
+            </label>
+          </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="h-includes">
+        <h2 class="n-subtitle" id="h-includes">What the copy includes</h2>
+        <div class="n-card">
+          <ul class="n-list">
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="links" id="set-links" aria-labelledby="set-links-title" aria-describedby="set-links-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-links-title">Links</span>
+                <span class="n-row-meta" id="set-links-hint">Keep link addresses</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="images" id="set-images" aria-labelledby="set-images-title" aria-describedby="set-images-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-images-title">Images</span>
+                <span class="n-row-meta" id="set-images-hint">Keep image addresses and descriptions</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="frontMatter" id="set-frontMatter" aria-labelledby="set-frontMatter-title" aria-describedby="set-frontMatter-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-frontMatter-title">Page facts at the top</span>
+                <span class="n-row-meta" id="set-frontMatter-hint">Title, address, date and product facts</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="hideSecrets" id="set-hideSecrets" aria-labelledby="set-hideSecrets-title" aria-describedby="set-hideSecrets-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-hideSecrets-title">Hide secrets</span>
+                <span class="n-row-meta" id="set-hideSecrets-hint">Keys and passwords show as [hidden]</span>
+              </span>
+            </label>
+          </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="h-after">
+        <h2 class="n-subtitle" id="h-after">After a copy</h2>
+        <div class="n-card">
+          <ul class="n-list">
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="showToast" id="set-showToast" aria-labelledby="set-showToast-title" aria-describedby="set-showToast-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-showToast-title">Show a message on the page</span>
+                <span class="n-row-meta" id="set-showToast-hint">Shows how much was copied, with a link to the preview</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="n-row n-row-choice">
+              <input class="n-switch" type="checkbox" role="switch" data-setting="toastStays" id="set-toastStays" aria-labelledby="set-toastStays-title" aria-describedby="set-toastStays-hint">
+              <span class="n-row-text">
+                <span class="n-row-title" id="set-toastStays-title">Keep the message until I close it</span>
+                <span class="n-row-meta" id="set-toastStays-hint">Otherwise it goes after 8 seconds</span>
+              </span>
+            </label>
+          </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="h-shortcuts">
+        <h2 class="n-subtitle" id="h-shortcuts">Shortcuts</h2>
+        <div class="n-card">
+          <ul class="n-list">
+          <li>
+            <div class="n-row">
+              <span class="n-row-text"><span class="n-row-title">Copy page</span></span>
+              <span class="n-row-trail" id="keys-page"></span>
+            </div>
+          </li>
+          <li>
+            <div class="n-row">
+              <span class="n-row-text"><span class="n-row-title">Copy this part</span></span>
+              <span class="n-row-trail" id="keys-part"></span>
+            </div>
+          </li>
+          <li>
+            <div class="n-row">
+              <span class="n-row-text"><span class="n-row-title">Open Thimble</span></span>
+              <span class="n-row-trail" id="keys-open"></span>
+            </div>
+          </li>
+          </ul>
+        </div>
+        <div class="section-foot">
+          <button class="n-btn" id="change-shortcuts" type="button">Change shortcuts<span class="n-icon n-i-external" aria-hidden="true"></span></button>
+          <p class="n-caption n-muted">Chrome keeps shortcuts in its own settings.</p>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="h-agent">
+        <h2 class="n-subtitle" id="h-agent">Copy for agent</h2>
+        <div class="n-card">
+          <ul class="n-list">
+            <li>
+              <div class="n-row">
+                <span class="n-row-text">
+                  <span class="n-row-title">Page access</span>
+                  <span class="n-row-meta access-note" id="access-note"></span>
+                </span>
+                <span class="n-row-trail">
+                  <span class="n-pill access-pill" id="access-pill" data-tone="muted">Not allowed</span>
+                  <button class="n-btn n-btn-danger n-btn-sm" id="remove-access" type="button" hidden>Remove access</button>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="h-privacy">
+        <h2 class="n-subtitle" id="h-privacy">Privacy</h2>
+        <div class="n-card n-card-pad privacy">
+          <span class="privacy-icon"><span class="n-icon n-i-lock" aria-hidden="true"></span></span>
+          <p>Nothing leaves your browser. Thimble never connects to the internet, has no tracking, and keeps your last copy only until you close Chrome.</p>
+        </div>
+      </section>
+      <footer class="options-foot">
+        <button class="n-btn n-btn-quiet" id="reset" type="button">Reset settings</button>
+        <span class="n-caption n-muted" id="version"></span>
+      </footer>
+  </main>
+  <p class="n-vh" id="status" role="status"></p>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Thimble</title>
+  <link rel="stylesheet" href="../ui/tokens.css">
+  <link rel="stylesheet" href="../ui/base.css">
+  <link rel="stylesheet" href="../ui/thimble.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body class="popup">
+  <header class="n-appbar">
+    <div class="n-appbar-inner">
+      <img class="n-glyph" src="../../icons/logo.svg" alt="" width="20" height="20">
+      <span class="n-appname">Thimble</span>
+      <span class="n-spacer"></span>
+      <button class="n-iconbtn" id="settings" type="button" aria-label="Settings"><span class="n-icon n-i-settings" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <main>
+    <div class="status" id="status" role="status"></div>
+    <div class="n-card actions">
+      <ul class="n-list">
+        <li>
+          <button class="n-row" id="row-page" type="button" aria-labelledby="row-page-title" aria-describedby="row-page-desc">
+            <span class="n-row-lead n-row-lead-primary"><span class="n-icon n-i-page" aria-hidden="true"></span></span>
+            <span class="n-row-text"><span class="n-row-title" id="row-page-title">Copy page</span></span>
+            <span class="n-row-trail" id="keys-page" aria-hidden="true"></span>
+            <span id="row-page-desc" hidden></span>
+          </button>
+        </li>
+        <li>
+          <button class="n-row" id="row-part" type="button" aria-labelledby="row-part-title" aria-describedby="row-part-desc">
+            <span class="n-row-lead"><span class="n-icon n-i-part" aria-hidden="true"></span></span>
+            <span class="n-row-text"><span class="n-row-title" id="row-part-title">Copy this part</span></span>
+            <span class="n-row-trail" id="keys-part" aria-hidden="true"></span>
+            <span id="row-part-desc" hidden></span>
+          </button>
+        </li>
+        <li>
+          <button class="n-row" id="row-agent" type="button" aria-labelledby="row-agent-title" aria-describedby="row-agent-meta">
+            <span class="n-row-lead"><span class="n-icon n-i-agent" aria-hidden="true"></span></span>
+            <span class="n-row-text">
+              <span class="n-row-title" id="row-agent-title">Copy for agent</span>
+              <span class="n-row-meta" id="row-agent-meta">Everything an AI agent needs, in one zip file</span>
+            </span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </main>
+  <footer class="popup-foot n-caption n-muted">
+    <span class="n-icon n-i-lock n-icon-16" aria-hidden="true"></span>
+    <span>Nothing leaves your browser.</span>
+  </footer>
+</body>
+</html>

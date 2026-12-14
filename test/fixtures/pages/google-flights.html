@@ -1,0 +1,349 @@
+<!-- Mirrors trees/src/google-flights.js: Google Flights results. Pure div/span soup with obfuscated classes and flex layout
+     (no table): flights are flex-row cards in ul[role=list]; the "+1" day marker is a raised span glued to the arrival time;
+     a flex row of two notes that must stay on one line; a canvas price graph.
+     Traps: display:none mobile nav, aria-hidden loader text, visibility:hidden tooltip. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New York to Mumbai | Google Flights</title>
+<meta name="description" content="Find the best flights fast, track prices, and book with confidence.">
+<meta property="og:site_name" content="Google Flights">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; }
+body { margin: 0; padding-top: 64px; font: 400 16px/1.4 Roboto, "Google Sans", Arial, sans-serif; color: #202124; background: #ffffff; }
+h2 { margin: 0; font-size: 22px; font-weight: 400; }
+button, input { font: inherit; color: inherit; }
+a { color: #1a73e8; text-decoration: none; }
+ul { margin: 0; padding: 0; list-style: none; }
+
+.gb_Ia { position: fixed; top: 0; left: 0; right: 0; height: 64px; background: #ffffff; border-bottom: 1px solid #dadce0; z-index: 10; }
+.gb_Ld { display: flex; align-items: center; height: 64px; padding: 0 24px; gap: 32px; }
+.gb_6d { color: #5f6368; font-size: 16px; }
+.gb_Pc { display: flex; gap: 24px; margin-right: auto; }
+.gb_Pc a { color: #5f6368; padding: 6px 0; }
+.gb_Ea { padding: 8px 16px; border-radius: 4px; background: #1a73e8; color: #ffffff; }
+.gb_mobile { display: none; }
+.gb_mobile a { display: block; padding: 12px; }
+
+.Ma6Kgb { max-width: 1040px; margin: 16px auto 0; padding: 16px 0; }
+.RLVa8 { display: flex; gap: 16px; align-items: center; height: 40px; }
+.VfPpkd-TkwUic { padding: 8px 12px; border: 1px solid #dadce0; border-radius: 4px; }
+.zQ0aEc { display: flex; gap: 12px; }
+.zDA5kc { padding: 6px 10px; border-radius: 16px; border: 1px solid #dadce0; }
+.cQnuXe { display: flex; gap: 8px; margin-top: 12px; align-items: center; height: 56px; }
+.e5F5td, .GYgkab { flex: 1; }
+.II2One, .TP4Lpb { width: 100%; height: 48px; padding: 0 12px; border: 1px solid #80868b; border-radius: 4px; }
+.VfPpkd-Bz112c-LgbsSe { width: 40px; height: 40px; border: 1px solid #dadce0; border-radius: 50%; background: #ffffff; }
+.VfPpkd-LgbsSe { padding: 8px 16px; border: 1px solid #dadce0; border-radius: 18px; background: #ffffff; cursor: pointer; }
+.VfPpkd-LgbsSe-OWXEXe-k8QpJ { margin-top: 12px; background: #1a73e8; color: #ffffff; border-color: #1a73e8; }
+
+.gws-flights__main { max-width: 1040px; margin: 0 auto; padding: 16px 0 40px; }
+.zISZ5c { display: block; }
+.zISZ5c:first-child { display: flex; gap: 8px; }
+.frOi8 { margin: 16px 0; }
+.gOatQ { font-weight: 600; color: #188038; }
+div.Rk10dc { text-align: center; }
+.ixdbse { display: flex; justify-content: center; gap: 8px; margin-bottom: 8px; }
+.TjZBkd { background: #f1f3f4; }
+.QB2Jof { margin-top: 28px; }
+.zBTtmb { margin-bottom: 8px; }
+.m8WDmb { display: flex; gap: 16px; margin-bottom: 12px; color: #5f6368; font-size: inherit; white-space: nowrap; }
+.pIav2d { margin-bottom: 8px; border: 1px solid #dadce0; border-radius: 8px; }
+.yR1fYc { display: flex; align-items: center; height: 92px; padding: 0 16px; }
+.mxvQLc { width: 35px; height: 35px; margin-right: 25px; }
+.EbY4Pc { width: 35px; height: 35px; }
+.Ir0Voe { width: 260px; margin-right: 20px; }
+.Ak5kof { width: 140px; margin-right: 20px; }
+.BbR8Ec { width: 160px; margin-right: 20px; }
+.y0NSEe { width: 140px; margin-right: 20px; }
+.U3gSDe { width: 140px; margin-right: 20px; }
+.vJccne { width: 40px; }
+.vJccne button { width: 40px; height: 40px; padding: 0; border-radius: 50%; }
+.sSHqwe { color: #5f6368; }
+.Ir0Voe .sSHqwe { display: flex; gap: 12px; }
+.bOzv6 { position: relative; top: -5px; margin-left: 1px; font-size: 11px; font-weight: 400; color: #5f6368; }
+.ZVk93d { text-align: left; }
+.QB2Jof > .ZVk93d { text-align: center; margin: 16px 0 0; }
+
+.Gsj7nd { max-width: 1040px; margin: 0 auto; padding: 24px 0; border-top: 1px solid #dadce0; }
+.xVJnF, .xmvUEd { display: flex; gap: 16px; margin-bottom: 12px; }
+
+.gf-tooltip { position: absolute; visibility: hidden; top: 80px; left: 600px; padding: 6px 10px; background: #202124; color: #ffffff; }
+.gf-loader { position: absolute; top: 90px; right: 24px; color: #5f6368; font-size: 12px; }
+</style>
+</head>
+<body class="gb_Ve"
+><header class="gb_Ia gb_8a gb_Za" role="banner"
+><div class="gb_Ld gb_Pd"
+><a class="gb_6d" href="https://www.google.com/travel/" aria-label="Google"><span>Travel</span></a
+><nav class="gb_Pc" role="navigation" aria-label="Travel"
+><a href="https://www.google.com/travel/explore">Explore</a
+><a href="https://www.google.com/travel/flights" aria-current="page">Flights</a
+><a href="https://www.google.com/travel/search">Hotels</a
+><a href="https://www.google.com/travel/search?ts=CAEaHBIaEhQKBwjqDxABGAoSBwjqDxABGBEYBzIECAAQAA">Vacation rentals</a
+></nav
+><a class="gb_Ea gb_od" href="https://accounts.google.com/ServiceLogin">Sign in</a
+><div class="gb_mobile" id="gb_mobile_menu"
+><a href="https://www.google.com/travel/trips">Trips (mobile menu)</a
+><a href="https://www.google.com/travel/saved">Saved (mobile menu)</a
+></div
+></div
+></header
+><div class="Ma6Kgb" role="search" aria-label="Flight search"
+><div class="RLVa8 GeHXyb"
+><div class="VfPpkd-TkwUic" role="combobox" aria-label="Trip" aria-expanded="false"><span class="VfPpkd-uusGie-fmcmS">One way</span></div
+><div class="VfPpkd-TkwUic" role="combobox" aria-label="Passengers" aria-expanded="false"><span class="VfPpkd-uusGie-fmcmS">1</span></div
+><div class="zQ0aEc" role="radiogroup" aria-label="Class"
+><div class="zDA5kc" role="radio" aria-checked="true">Economy</div
+><div class="zDA5kc" role="radio" aria-checked="false">Premium economy</div
+><div class="zDA5kc" role="radio" aria-checked="false">Business</div
+><div class="zDA5kc" role="radio" aria-checked="false">First</div
+></div
+></div
+><div class="cQnuXe k0gFV"
+><div class="e5F5td BGeFcf"><input class="II2One j0Ppje zmMKJ LbIaRd" type="text" role="combobox" aria-label="Where from?" value="New York"></div
+><button class="VfPpkd-Bz112c-LgbsSe" type="button" aria-label="Swap origin and destination."></button
+><div class="e5F5td vxNK6d"><input class="II2One j0Ppje zmMKJ LbIaRd" type="text" role="combobox" aria-label="Where to?" value="Mumbai"></div
+><div class="GYgkab YICvqf kStSsc"><input class="TP4Lpb eoY5cb j0Ppje" type="text" aria-label="Departure" value="Sat, Jan 10"></div
+></div
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-k8QpJ" type="button" aria-label="Search"><span>Search</span></button
+><div class="gf-loader" aria-hidden="true">Loading more fares…</div
+><div class="gf-tooltip" role="tooltip">Fares update every few minutes</div
+></div
+><main class="gws-flights__main" role="main"
+><div class="zISZ5c"
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg" type="button" aria-label="Stops, Not selected"><span>Stops</span></button
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg" type="button" aria-label="Airlines, Not selected"><span>Airlines</span></button
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg" type="button" aria-label="Bags, Not selected"><span>Bags</span></button
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg" type="button" aria-label="Price, Not selected"><span>Price</span></button
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg" type="button" aria-label="Times, Not selected"><span>Times</span></button
+><button class="VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg" type="button" aria-label="Emissions, Not selected"><span>Emissions</span></button
+><button class="VfPpkd-LgbsSe" type="button"><span>All filters</span></button
+></div
+><div class="frOi8 AdWm1c fVSoi"><span>Prices are currently <span class="gOatQ">typical</span> for your search.</span> <span>Flights like this usually cost $850–$1,350.</span></div
+><div class="Rk10dc"
+><div class="ixdbse"
+><button type="button" class="VfPpkd-LgbsSe">Date grid</button
+><button type="button" class="VfPpkd-LgbsSe">Price graph</button
+></div
+><canvas class="TjZBkd" width="600" height="100"></canvas
+></div
+><div class="zISZ5c QB2Jof"
+><h2 class="zBTtmb ZSxxwc">Top departing flights</h2
+><div class="m8WDmb"
+><div class="pmHsUc">Ranked based on price and convenience.</div
+><div class="ofW3ue">Prices include required taxes + fees for 1 adult.</div
+></div
+><ul class="Rk10dc" role="list"
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/EM.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>5:30 PM</span></span> – <span><span>10:35 PM<span class="bOzv6">+1</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">Emirates</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">18 hr 35 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">JFK</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">1 stop</span></div
+><div class="sSHqwe tPgKwe ogfYpf">2 hr 30 min DXB</div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">948 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$989</span></div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/AI.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>8:45 PM</span></span> – <span><span>11:05 PM<span class="bOzv6">+1</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">Air India</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">15 hr 50 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">JFK</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">Nonstop</span></div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">845 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$1,312</span></div
+><div class="N872Rd sSHqwe">89,000 pts</div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/UN.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>10:10 PM</span></span> – <span><span>11:55 PM<span class="bOzv6">+1</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">United</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">15 hr 15 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">EWR</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">Nonstop</span></div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">820 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$1,276</span></div
+><div class="N872Rd sSHqwe">82,500 pts</div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/VI.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>7:05 PM</span></span> – <span><span>6:50 AM<span class="bOzv6">+2</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">Virgin Atlantic</span><span class="h1fkLb">Delta</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">25 hr 15 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">JFK</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">1 stop</span></div
+><div class="sSHqwe tPgKwe ogfYpf">9 hr 20 min LHR</div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">1,104 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$1,148</span></div
+><div class="N872Rd sSHqwe">68,000 pts</div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+></ul
+></div
+><div class="zISZ5c QB2Jof"
+><h2 class="zBTtmb ZSxxwc">Other departing flights</h2
+><ul class="Rk10dc" role="list"
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/QA.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>11:00 PM</span></span> – <span><span>3:40 AM<span class="bOzv6">+2</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">Qatar Airways</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">18 hr 10 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">JFK</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">1 stop</span></div
+><div class="sSHqwe tPgKwe ogfYpf">2 hr 10 min DOH</div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">912 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$942</span></div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/LU.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>9:55 PM</span></span> – <span><span>4:15 AM<span class="bOzv6">+2</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">Lufthansa</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">19 hr 50 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">JFK</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">1 stop</span></div
+><div class="sSHqwe tPgKwe ogfYpf">3 hr 25 min FRA</div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">1,020 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$1,034</span></div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+><li class="pIav2d"
+><div class="JMc5Xc"
+><div class="yR1fYc"
+><div class="mxvQLc ZVk93d"><img class="EbY4Pc" src="https://www.gstatic.com/flights/airline_logos/70px/BR.png" alt=""></div
+><div class="Ir0Voe"
+><div class="zxVSec YMlIz tPgKwe ogfYpf"><span class="mv1WYe"><span><span>6:20 PM</span></span> – <span><span>3:35 AM<span class="bOzv6">+2</span></span></span></span></div
+><div class="sSHqwe tPgKwe ogfYpf"><span class="h1fkLb">British Airways</span></div
+></div
+><div class="Ak5kof"
+><div class="gvkrdb AdWm1c tPgKwe ogfYpf">22 hr 45 min</div
+><div class="PTuQse sSHqwe tPgKwe ogfYpf"><span class="eoY5cb">JFK</span>–<span class="eoY5cb">BOM</span></div
+></div
+><div class="BbR8Ec"
+><div class="EfT7Ae AdWm1c tPgKwe"><span class="ogfYpf">1 stop</span></div
+><div class="sSHqwe tPgKwe ogfYpf">6 hr 50 min LHR</div
+></div
+><div class="y0NSEe V1iAHe tPgKwe ogfYpf"
+><div class="O7CXue">1,066 kg CO2e</div
+></div
+><div class="U3gSDe ETvUZc"
+><div class="FpEdX"><span data-gs="CjRIa" class="YMlIz FpEdX">$1,121</span></div
+><div class="N872Rd sSHqwe">74,000 Avios</div
+></div
+><div class="vJccne trZjtf"><button class="VfPpkd-LgbsSe" aria-label="Flight details" aria-expanded="false" type="button"></button></div
+></div
+></div
+></li
+></ul
+><div class="ZVk93d"
+><button class="VfPpkd-LgbsSe" type="button"><span>View more flights</span></button
+></div
+></div
+></main
+><footer class="Gsj7nd" role="contentinfo"
+><div class="xVJnF"
+><button class="VfPpkd-LgbsSe" type="button">Language · English (United States)</button
+><button class="VfPpkd-LgbsSe" type="button">Location · United States</button
+><button class="VfPpkd-LgbsSe" type="button">Currency · USD</button
+></div
+><div class="xmvUEd"
+><a href="https://www.google.com/about/">About</a
+><a href="https://www.google.com/policies/privacy/">Privacy</a
+><a href="https://www.google.com/policies/terms/">Terms</a
+></div
+></footer
+></body
+></html>

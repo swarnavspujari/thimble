@@ -1,0 +1,388 @@
+[
+ {
+  "key": "0",
+  "url": "https://fernway.coffee/journal/cold-brew-at-home",
+  "top": true,
+  "meta": {
+   "title": "Cold brew at home | Fernway Coffee",
+   "url": "https://fernway.coffee/journal/cold-brew-at-home",
+   "meta": {
+    "og:site_name": "Fernway Coffee"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "header",
+     "ref": 1,
+     "role": "banner",
+     "display": "flex",
+     "kids": [
+      {
+       "tag": "a",
+       "ref": 2,
+       "attrs": {
+        "href": "https://fernway.coffee/"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "Fernway Coffee"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "button",
+       "ref": 4,
+       "attrs": {
+        "type": "button",
+        "aria-expanded": "false"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 5,
+         "text": "Menu"
+        }
+       ],
+       "display": "block"
+      }
+     ]
+    },
+    {
+     "tag": "main",
+     "ref": 6,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 7,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 8,
+         "text": "Cold brew at home"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "p",
+       "ref": 9,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 10,
+         "text": "Cold brew is coffee steeped in cold water for a long time. It is smooth, sweet and easy to make."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "details",
+       "ref": 11,
+       "role": "group",
+       "kids": [
+        {
+         "tag": "summary",
+         "ref": 12,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 13,
+           "text": "What you need"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "ul",
+         "ref": 14,
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 15,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 16,
+             "text": "100 g coarse ground coffee"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 17,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 18,
+             "text": "1 litre cold water"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 19,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 20,
+             "text": "A large jar and a fine filter"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 21,
+       "attrs": {
+        "class": "accordion"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 22,
+         "role": "region",
+         "disclosure": "Steps",
+         "collapsed": true,
+         "attrs": {
+          "class": "accordion__panel",
+          "id": "panel-steps",
+          "hidden": ""
+         },
+         "kids": [
+          {
+           "tag": "ol",
+           "ref": 23,
+           "kids": [
+            {
+             "tag": "li",
+             "ref": 24,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 25,
+               "text": "Stir the coffee into the water."
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 26,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 27,
+               "text": "Cover and leave it in the fridge for 16 hours."
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 28,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 29,
+               "text": "Strain it through the filter."
+              }
+             ],
+             "display": "list-item"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 30,
+         "role": "region",
+         "disclosure": "Storage",
+         "collapsed": true,
+         "attrs": {
+          "class": "accordion__panel",
+          "id": "panel-storage",
+          "hidden": ""
+         },
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 31,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 32,
+             "text": "Keep it in a closed bottle in the fridge for up to two weeks."
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 33,
+       "role": "tablist",
+       "name": "Serving",
+       "display": "flex"
+      },
+      {
+       "tag": "div",
+       "ref": 34,
+       "role": "tabpanel",
+       "disclosure": "With milk",
+       "attrs": {
+        "id": "tab-milk"
+       },
+       "kids": [
+        {
+         "tag": "p",
+         "ref": 35,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 36,
+           "text": "Mix one part cold brew with one part milk."
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 37,
+       "role": "tabpanel",
+       "disclosure": "Over ice",
+       "collapsed": true,
+       "attrs": {
+        "id": "tab-ice",
+        "hidden": ""
+       },
+       "kids": [
+        {
+         "tag": "p",
+         "ref": 38,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 39,
+           "text": "Pour it over ice and add a splash of water if it tastes strong."
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 40,
+       "attrs": {
+        "class": "faq"
+       },
+       "kids": [
+        {
+         "tag": "h3",
+         "ref": 41,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 42,
+           "text": "Can I use espresso beans?"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 43,
+         "disclosure": "",
+         "collapsed": true,
+         "attrs": {
+          "class": "faq-answer"
+         },
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 44,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 45,
+             "text": "Yes. Grind them coarse, or the brew turns muddy."
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "p",
+       "ref": 46,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 47,
+         "text": "Enjoy it within a few days for the best taste."
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 48,
+   "textChars": 608,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

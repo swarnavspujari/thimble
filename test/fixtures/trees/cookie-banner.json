@@ -1,0 +1,371 @@
+[
+ {
+  "key": "0",
+  "url": "https://www.example-kitchen.com/recipes/lemon-orzo",
+  "top": true,
+  "meta": {
+   "title": "One-pot lemon orzo | Example Kitchen",
+   "url": "https://www.example-kitchen.com/recipes/lemon-orzo",
+   "meta": {
+    "og:site_name": "Example Kitchen"
+   },
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "Recipe",
+     "name": "One-pot lemon orzo",
+     "author": {
+      "@type": "Person",
+      "name": "Mira Chen"
+     },
+     "datePublished": "2026-05-14"
+    }
+   ],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "div",
+     "ref": 1,
+     "fixed": true,
+     "box": [
+      0,
+      0,
+      1280,
+      800
+     ],
+     "role": "dialog",
+     "name": "We value your privacy",
+     "attrs": {
+      "class": "qc-cmp2-container"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 2,
+       "attrs": {
+        "class": "qc-cmp2-summary-section"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 3,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 4,
+           "text": "We value your privacy"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "p",
+         "ref": 5,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 6,
+           "text": "We and our 812 partners store and access information on your device, such as cookies, to show you personalised ads and content."
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 7,
+         "display": "flex",
+         "kids": [
+          {
+           "tag": "button",
+           "ref": 8,
+           "attrs": {
+            "type": "button"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 9,
+             "text": "Accept all"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "button",
+           "ref": 10,
+           "attrs": {
+            "type": "button"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 11,
+             "text": "More options"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "div",
+     "ref": 12,
+     "fixed": true,
+     "box": [
+      0,
+      720,
+      1280,
+      80
+     ],
+     "attrs": {
+      "class": "sticky-bar xY7kq"
+     },
+     "kids": [
+      {
+       "tag": "p",
+       "ref": 13,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 14,
+         "text": "Get a new recipe every week. Sign up for free."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "a",
+       "ref": 15,
+       "attrs": {
+        "href": "https://www.example-kitchen.com/join"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 16,
+         "text": "Join"
+        }
+       ],
+       "display": "inline"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "main",
+     "ref": 17,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 18,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 19,
+         "text": "One-pot lemon orzo"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "p",
+       "ref": 20,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 21,
+         "text": "Ready in 25 minutes. Serves 4."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 22,
+       "box": [
+        140,
+        300,
+        1000,
+        120
+       ],
+       "attrs": {
+        "class": "ad-slot advert-leaderboard"
+       },
+       "kids": [
+        {
+         "tag": "p",
+         "ref": 23,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 24,
+           "text": "Advertisement"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "h2",
+       "ref": 25,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 26,
+         "text": "Ingredients"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "ul",
+       "ref": 27,
+       "kids": [
+        {
+         "tag": "li",
+         "ref": 28,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 29,
+           "text": "300 g orzo"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 30,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 31,
+           "text": "1 litre vegetable stock"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 32,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 33,
+           "text": "2 lemons, zest and juice"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 34,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 35,
+           "text": "60 g parmesan, grated"
+          }
+         ],
+         "display": "list-item"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "h2",
+       "ref": 36,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 37,
+         "text": "Method"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "ol",
+       "ref": 38,
+       "kids": [
+        {
+         "tag": "li",
+         "ref": 39,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 40,
+           "text": "Toast the orzo in a little oil for 2 minutes."
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 41,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 42,
+           "text": "Add the stock and simmer for 12 minutes, stirring often."
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 43,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 44,
+           "text": "Stir in the lemon and parmesan and serve at once."
+          }
+         ],
+         "display": "list-item"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 45,
+   "textChars": 526,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

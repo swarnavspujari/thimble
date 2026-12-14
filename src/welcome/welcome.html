@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Welcome to Thimble</title>
+  <link rel="stylesheet" href="../ui/tokens.css">
+  <link rel="stylesheet" href="../ui/base.css">
+  <link rel="stylesheet" href="../ui/thimble.css">
+  <link rel="stylesheet" href="welcome.css">
+  <script type="module" src="welcome.js"></script>
+</head>
+<body class="welcome">
+  <main class="page">
+    <header class="hero">
+      <img class="hero-logo" src="../../icons/logo.svg" alt="" width="48" height="48">
+      <h1 class="n-display">Point. Click. Paste.</h1>
+      <p class="n-body-lg n-muted">Thimble turns any web page into clean text for your AI in one click. Nothing leaves your browser.</p>
+    </header>
+
+    <div class="notices" id="notices"></div>
+
+    <ol class="n-list n-card steps">
+      <li>
+        <div class="n-row step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="n-row-text">
+            <span class="step-title">Pin Thimble</span>
+            <span class="step-desc">Click the puzzle piece next to the address bar, then the pin next to Thimble.</span>
+          </span>
+        </div>
+      </li>
+      <li>
+        <div class="n-row step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="n-row-text">
+            <span class="step-title">Copy a page</span>
+            <span class="step-desc">Click the Thimble button<span data-set="page" hidden>, or press <span data-keys="page"></span></span>. The text is on your clipboard.</span>
+          </span>
+        </div>
+      </li>
+      <li>
+        <div class="n-row step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="n-row-text">
+            <span class="step-title">Copy just a part</span>
+            <span class="step-desc"><span data-set="part" hidden>Press <span data-keys="part"></span></span><span data-unset="part">Choose Copy this part in the Thimble button</span>, point at the part you want and click. Arrow keys make it wider or smaller. Shift-click adds more.</span>
+          </span>
+        </div>
+      </li>
+      <li>
+        <div class="n-row step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="n-row-text">
+            <span class="step-title">Give an agent everything</span>
+            <span class="step-desc">Copy for agent saves a zip file with the page, what it loaded and a screenshot, and puts a short index on your clipboard.</span>
+          </span>
+        </div>
+      </li>
+    </ol>
+
+    <div class="n-card n-card-pad privacy">
+      <span class="privacy-icon"><span class="n-icon n-i-lock" aria-hidden="true"></span></span>
+      <div class="privacy-text">
+        <p class="n-strong">Nothing leaves your browser.</p>
+        <p class="n-muted">Thimble has no account, no tracking and never connects to the internet. Your settings stay on this computer.</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="n-btn n-btn-primary n-btn-lg" id="got-it" type="button">Got it</button>
+      <button class="n-btn n-btn-lg" id="open-settings" type="button">Open settings</button>
+    </div>
+  </main>
+</body>
+</html>

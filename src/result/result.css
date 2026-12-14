@@ -1,0 +1,278 @@
+/* Result page ("What was copied"): a 960 px column. Tokens and n- components only. */
+
+/* The app bar lines up with the 960 px column (960 + two 24 px gutters) */
+.result {
+  --page-max: 1008px;
+}
+
+.page {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--gutter) var(--space-12);
+}
+
+.page > * {
+  min-width: 0;
+}
+
+/* Header ---------------------------------------------------------------------------------- */
+
+.head {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.head .n-title {
+  margin-bottom: var(--space-1);
+}
+
+.page-title {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.head-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-2);
+  margin: 0;
+}
+
+.source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: min(60ch, 100%);
+}
+
+.source-link > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.source-link .n-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Notices ---------------------------------------------------------------------------------- */
+
+.notices {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.notices:empty {
+  display: none;
+}
+
+.notices .n-notice {
+  align-items: center;
+  animation: notice-in var(--dur-base) var(--ease-out);
+}
+
+.notices .n-notice > span:not(.n-icon) {
+  flex: 1;
+}
+
+.notices .n-notice .n-btn {
+  margin-left: auto;
+}
+
+@keyframes notice-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Choices ---------------------------------------------------------------------------------- */
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-8);
+  padding: var(--space-4) var(--space-5);
+}
+
+.choices .n-choice {
+  align-items: center;
+}
+
+.choices .n-choice-label {
+  font-weight: var(--fw-strong);
+}
+
+.choice-note {
+  margin: calc(-1 * var(--space-2)) 0 0;
+}
+
+.n-choice:has(.n-switch:disabled) {
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .choices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Preview ---------------------------------------------------------------------------------- */
+
+.result .n-preview {
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: calc(100vh - 360px);
+  min-height: 320px;
+  max-height: none;
+}
+
+/* The body and the fold line above it are one grid row */
+.preview-main {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-height: 0;
+}
+
+/* Page facts at the top: one line, folded; the text itself is unchanged */
+.fold {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.fold-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 40px;
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  text-align: left;
+  cursor: pointer;
+}
+
+.fold-toggle:hover {
+  background: var(--sunken);
+}
+
+.fold-toggle:focus-visible {
+  outline-offset: -2px;
+}
+
+.fold-toggle .n-icon {
+  flex: none;
+  color: var(--muted);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.fold[data-open] .fold-toggle .n-icon {
+  transform: rotate(90deg);
+}
+
+.fold-label {
+  flex: none;
+}
+
+.fold-keys {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fold-action {
+  flex: none;
+  color: var(--accent-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fold-toggle .n-icon {
+    transition: none;
+  }
+}
+
+.preview-sub {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.result .n-preview-body {
+  min-height: 0;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.result .n-preview-body:focus-visible {
+  outline-offset: -2px;
+}
+
+/* The structure marks are painted on the one text node, so the text itself never changes */
+::highlight(n-mark) {
+  color: var(--accent-text);
+}
+
+.result .n-preview-foot {
+  flex-wrap: wrap;
+}
+
+.result .n-preview-stats {
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+}
+
+.preview-empty {
+  display: grid;
+  place-items: center;
+  padding: var(--space-10) var(--space-6);
+  background: var(--bg);
+  color: var(--muted);
+  text-align: center;
+}
+
+/* More ------------------------------------------------------------------------------------- */
+
+.more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.more > .n-btn-quiet:first-child {
+  margin-left: calc(-1 * var(--space-3));
+}
+
+.flash {
+  margin: 0 0 0 auto;
+}
+
+/* Nothing copied yet ------------------------------------------------------------------------ */
+
+.nothing {
+  padding-top: var(--space-16);
+}
+
+.nothing .n-empty-body {
+  max-width: 44ch;
+  line-height: var(--lh-body-lg);
+}
+
+.nothing .nowrap {
+  white-space: nowrap;
+}
+
+.nothing .n-empty-body .n-keys {
+  vertical-align: middle;
+}

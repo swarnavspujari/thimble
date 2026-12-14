@@ -1,0 +1,1121 @@
+[
+ {
+  "key": "0",
+  "url": "https://www.harborledger.com/climate/2026/11/02/tidal-barrier-vote?utm_source=twitter&fbclid=IwAR2x",
+  "top": true,
+  "meta": {
+   "title": "City council approves $1.2bn tidal barrier after six-hour debate | The Harbor Ledger",
+   "url": "https://www.harborledger.com/climate/2026/11/02/tidal-barrier-vote?utm_source=twitter&fbclid=IwAR2x",
+   "meta": {
+    "description": "The barrier will protect 40,000 homes from storm surges by 2032, but opponents say the cost estimate is too low.",
+    "og:site_name": "The Harbor Ledger",
+    "og:type": "article",
+    "og:title": "City council approves $1.2bn tidal barrier after six-hour debate",
+    "article:published_time": "2026-11-02T18:40:00Z"
+   },
+   "jsonLd": [
+    {
+     "@context": "https://schema.org",
+     "@type": "NewsArticle",
+     "headline": "City council approves $1.2bn tidal barrier after six-hour debate",
+     "datePublished": "2026-11-02T18:40:00Z",
+     "dateModified": "2026-11-03T07:15:00Z",
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Amara Osei"
+      },
+      {
+       "@type": "Person",
+       "name": "Tom Whitfield"
+      }
+     ],
+     "publisher": {
+      "@type": "Organization",
+      "name": "The Harbor Ledger"
+     }
+    }
+   ],
+   "microdata": [],
+   "canonical": "https://www.harborledger.com/climate/2026/11/02/tidal-barrier-vote",
+   "lang": "en-GB"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "attrs": {
+    "class": "article-page"
+   },
+   "kids": [
+    {
+     "tag": "header",
+     "ref": 1,
+     "role": "banner",
+     "attrs": {
+      "class": "site-header"
+     },
+     "kids": [
+      {
+       "tag": "a",
+       "ref": 2,
+       "attrs": {
+        "class": "site-header__logo",
+        "href": "https://www.harborledger.com/"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "The Harbor Ledger"
+        }
+       ],
+       "display": "inline"
+      },
+      {
+       "tag": "nav",
+       "ref": 4,
+       "role": "navigation",
+       "name": "Sections",
+       "attrs": {
+        "class": "site-nav"
+       },
+       "kids": [
+        {
+         "tag": "ul",
+         "ref": 5,
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 6,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 7,
+             "attrs": {
+              "href": "https://www.harborledger.com/news"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 8,
+               "text": "News"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 9,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 10,
+             "attrs": {
+              "href": "https://www.harborledger.com/climate"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 11,
+               "text": "Climate"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 12,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 13,
+             "attrs": {
+              "href": "https://www.harborledger.com/business"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 14,
+               "text": "Business"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 15,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 16,
+             "attrs": {
+              "href": "https://www.harborledger.com/opinion"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 17,
+               "text": "Opinion"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "main",
+     "ref": 18,
+     "role": "main",
+     "attrs": {
+      "class": "layout"
+     },
+     "kids": [
+      {
+       "tag": "article",
+       "ref": 19,
+       "attrs": {
+        "class": "story"
+       },
+       "kids": [
+        {
+         "tag": "header",
+         "ref": 20,
+         "attrs": {
+          "class": "story__header"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 21,
+           "attrs": {
+            "class": "story__kicker",
+            "href": "https://www.harborledger.com/climate"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 22,
+             "text": "Climate"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "h1",
+           "ref": 23,
+           "font": {
+            "size": 40,
+            "weight": 700
+           },
+           "attrs": {
+            "class": "story__headline"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 24,
+             "text": "City council approves $1.2bn tidal barrier after six-hour debate"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 25,
+           "font": {
+            "size": 20,
+            "weight": 400
+           },
+           "attrs": {
+            "class": "story__standfirst"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 26,
+             "text": "The barrier will protect 40,000 homes from storm surges by 2032, but opponents say the cost estimate is too low."
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 27,
+           "display": "flex",
+           "box": [
+            120,
+            420,
+            600,
+            24
+           ],
+           "attrs": {
+            "class": "byline"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 28,
+             "box": [
+              120,
+              420,
+              260,
+              24
+             ],
+             "attrs": {
+              "class": "byline__authors"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 29,
+               "text": "By "
+              },
+              {
+               "tag": "a",
+               "ref": 30,
+               "attrs": {
+                "href": "https://www.harborledger.com/profile/amara-osei"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 31,
+                 "text": "Amara Osei"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 32,
+               "text": " and "
+              },
+              {
+               "tag": "a",
+               "ref": 33,
+               "attrs": {
+                "href": "https://www.harborledger.com/profile/tom-whitfield"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 34,
+                 "text": "Tom Whitfield"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "time",
+             "ref": 35,
+             "box": [
+              400,
+              420,
+              200,
+              24
+             ],
+             "attrs": {
+              "class": "byline__date",
+              "datetime": "2026-11-02T18:40:00Z"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 36,
+               "text": "Mon 2 Nov 2026 18.40 GMT"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 37,
+         "display": "flex",
+         "attrs": {
+          "class": "share-bar"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 38,
+           "attrs": {
+            "class": "share-bar__link",
+            "href": "https://twitter.com/intent/tweet?url=x"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 39,
+             "text": "Share on X"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "a",
+           "ref": 40,
+           "attrs": {
+            "class": "share-bar__link",
+            "href": "https://www.facebook.com/sharer.php?u=x"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 41,
+             "text": "Share on Facebook"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "button",
+           "ref": 42,
+           "attrs": {
+            "type": "button"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 43,
+             "text": "Copy link"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "figure",
+         "ref": 44,
+         "attrs": {
+          "class": "story__figure"
+         },
+         "kids": [
+          {
+           "tag": "img",
+           "ref": 45,
+           "box": [
+            120,
+            480,
+            800,
+            450
+           ],
+           "attrs": {
+            "src": "https://www.harborledger.com/img/barrier-render.jpg?w=640",
+            "srcset-best": "https://www.harborledger.com/img/barrier-render.jpg?w=1600",
+            "alt": "An artist’s impression of the barrier gates closed across the estuary"
+           },
+           "display": "inline"
+          },
+          {
+           "tag": "figcaption",
+           "ref": 46,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 47,
+             "text": "The gates would close about 12 times a year. Illustration: Harbor Port Authority"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 48,
+         "attrs": {
+          "class": "story__body"
+         },
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 49,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 50,
+             "text": "The city council voted 31 to 14 on Monday night to build a tidal barrier across the Wren estuary, ending a decade of argument over how to protect the lower town from storm surges."
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 51,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 52,
+             "text": "The barrier, a line of "
+            },
+            {
+             "tag": "a",
+             "ref": 53,
+             "attrs": {
+              "href": "https://www.harborledger.com/climate/2025/06/10/barrier-design"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 54,
+               "text": "eight rising sector gates"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 55,
+             "text": ", is expected to cost $1.2bn and to be finished by 2032. The port authority will pay a third of the cost."
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "h2",
+           "ref": 56,
+           "font": {
+            "size": 24,
+            "weight": 700
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 57,
+             "text": "What the vote means"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "ul",
+           "ref": 58,
+           "kids": [
+            {
+             "tag": "li",
+             "ref": 59,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 60,
+               "text": "Construction starts in spring 2027."
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 61,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 62,
+               "text": "Property taxes rise by 1.5% for ten years."
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 63,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 64,
+               "text": "A citizens’ panel will review costs every year."
+              }
+             ],
+             "display": "list-item"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "blockquote",
+           "ref": 65,
+           "attrs": {
+            "class": "pull-quote"
+           },
+           "kids": [
+            {
+             "tag": "p",
+             "ref": 66,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 67,
+               "text": "“We cannot keep pumping out basements every winter and calling it a plan.”"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "footer",
+             "ref": 68,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 69,
+               "text": "— Councillor Rosa Delgado"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 70,
+           "box": [
+            120,
+            1600,
+            800,
+            160
+           ],
+           "attrs": {
+            "class": "newsletter-signup"
+           },
+           "kids": [
+            {
+             "tag": "h3",
+             "ref": 71,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 72,
+               "text": "Get the Climate Ledger every Friday"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 73,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 74,
+               "text": "Sign up for our weekly newsletter. You can unsubscribe at any time."
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "form",
+             "ref": 75,
+             "kids": [
+              {
+               "tag": "input",
+               "ref": 76,
+               "name": "Email address",
+               "form": {
+                "kind": "text",
+                "value": ""
+               },
+               "attrs": {
+                "type": "email"
+               },
+               "display": "inline-block"
+              },
+              {
+               "tag": "button",
+               "ref": 77,
+               "attrs": {
+                "type": "submit"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 78,
+                 "text": "Sign up"
+                }
+               ],
+               "display": "inline-block"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "h2",
+           "ref": 79,
+           "font": {
+            "size": 24,
+            "weight": 700
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 80,
+             "text": "Opponents question the cost"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 81,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 82,
+             "text": "Critics said the estimate leaves out the cost of dredging the channel, which an independent review put at $180m. “The real number starts with a 1.4,” said "
+            },
+            {
+             "tag": "em",
+             "ref": 83,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 84,
+               "text": "Wren Taxpayers Alliance"
+              }
+             ],
+             "display": "inline"
+            },
+            {
+             "tag": "#text",
+             "ref": 85,
+             "text": " chair Gary Holt."
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 86,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 87,
+             "text": "The council will publish the full contract in January."
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 88,
+         "attrs": {
+          "class": "story__tags"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 89,
+           "attrs": {
+            "href": "https://www.harborledger.com/tags/flooding"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 90,
+             "text": "Flooding"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 91,
+           "text": " "
+          },
+          {
+           "tag": "a",
+           "ref": 92,
+           "attrs": {
+            "href": "https://www.harborledger.com/tags/infrastructure"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 93,
+             "text": "Infrastructure"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 94,
+           "text": " "
+          },
+          {
+           "tag": "a",
+           "ref": 95,
+           "attrs": {
+            "href": "https://www.harborledger.com/tags/city-council"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 96,
+             "text": "City council"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "aside",
+       "ref": 97,
+       "role": "complementary",
+       "name": "Most read",
+       "attrs": {
+        "class": "rail"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 98,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 99,
+           "text": "Most read"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "ol",
+         "ref": 100,
+         "attrs": {
+          "class": "rail__list"
+         },
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 101,
+           "attrs": {
+            "class": "rail__item"
+           },
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 102,
+             "attrs": {
+              "class": "rail__link",
+              "href": "https://www.harborledger.com/travel/ferry-fares"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 103,
+               "text": "Ferry fares to rise 8% from January"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 104,
+           "attrs": {
+            "class": "rail__item"
+           },
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 105,
+             "attrs": {
+              "class": "rail__link",
+              "href": "https://www.harborledger.com/food/bakery-floods"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 106,
+               "text": "The bakery that survived three floods"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 107,
+           "attrs": {
+            "class": "rail__item"
+           },
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 108,
+             "attrs": {
+              "class": "rail__link",
+              "href": "https://www.harborledger.com/opinion/barrier-bet"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 109,
+               "text": "Opinion: the barrier is a bet on the past"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 110,
+           "attrs": {
+            "class": "rail__item"
+           },
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 111,
+             "attrs": {
+              "class": "rail__link",
+              "href": "https://www.harborledger.com/weather/storm-ivo"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 112,
+               "text": "Storm Ivo: what we know so far"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 113,
+           "attrs": {
+            "class": "rail__item"
+           },
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 114,
+             "attrs": {
+              "class": "rail__link",
+              "href": "https://www.harborledger.com/education/heat-pumps"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 115,
+               "text": "Harbor schools to get heat pumps"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "div",
+     "ref": 116,
+     "attrs": {
+      "class": "related-stories"
+     },
+     "kids": [
+      {
+       "tag": "h2",
+       "ref": 117,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 118,
+         "text": "More on this story"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "ul",
+       "ref": 119,
+       "kids": [
+        {
+         "tag": "li",
+         "ref": 120,
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 121,
+           "attrs": {
+            "href": "https://www.harborledger.com/climate/barrier-explained"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 122,
+             "text": "The barrier explained in five charts"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 123,
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 124,
+           "attrs": {
+            "href": "https://www.harborledger.com/climate/barrier-history"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 125,
+             "text": "A decade of flood plans"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "footer",
+     "ref": 126,
+     "role": "contentinfo",
+     "attrs": {
+      "class": "site-footer"
+     },
+     "kids": [
+      {
+       "tag": "p",
+       "ref": 127,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 128,
+         "text": "© 2026 The Harbor Ledger. "
+        },
+        {
+         "tag": "a",
+         "ref": 129,
+         "attrs": {
+          "href": "https://www.harborledger.com/terms"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 130,
+           "text": "Terms"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "#text",
+         "ref": 131,
+         "text": " · "
+        },
+        {
+         "tag": "a",
+         "ref": 132,
+         "attrs": {
+          "href": "https://www.harborledger.com/privacy"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 133,
+           "text": "Privacy"
+          }
+         ],
+         "display": "inline"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 134,
+   "textChars": 1694,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

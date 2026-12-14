@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Thimble",
+  "short_name": "Thimble",
+  "version": "0.1.0",
+  "description": "Thimble turns any web page into clean text for your AI in one click. Nothing leaves your browser.",
+  "minimum_chrome_version": "120",
+  "incognito": "not_allowed",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Thimble: copy this page",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/sw/sw.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "src/options/options.html",
+    "open_in_tab": true
+  },
+  "permissions": ["activeTab", "clipboardWrite", "downloads", "scripting", "storage"],
+  "optional_permissions": ["debugger"],
+  "commands": {
+    "copy-page": {
+      "suggested_key": { "default": "Alt+Shift+C" },
+      "description": "Copy page"
+    },
+    "copy-part": {
+      "suggested_key": { "default": "Alt+Shift+X" },
+      "description": "Copy this part"
+    },
+    "_execute_action": {
+      "description": "Open Thimble"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
+  }
+}

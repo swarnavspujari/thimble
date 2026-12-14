@@ -1,0 +1,525 @@
+[
+ {
+  "key": "0",
+  "url": "https://www.saltmarsh-inn.co.uk/book?room=garden",
+  "top": true,
+  "meta": {
+   "title": "Book a room — Saltmarsh Inn",
+   "url": "https://www.saltmarsh-inn.co.uk/book?room=garden",
+   "meta": {
+    "og:site_name": "Saltmarsh Inn"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en-GB"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "header",
+     "ref": 1,
+     "role": "banner",
+     "kids": [
+      {
+       "tag": "form",
+       "ref": 2,
+       "role": "search",
+       "name": "Site search",
+       "kids": [
+        {
+         "tag": "input",
+         "ref": 3,
+         "name": "Search the site",
+         "form": {
+          "kind": "text",
+          "value": "dog friendly rooms"
+         },
+         "attrs": {
+          "type": "search"
+         },
+         "display": "inline-block"
+        },
+        {
+         "tag": "button",
+         "ref": 4,
+         "attrs": {
+          "type": "submit"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 5,
+           "text": "Search"
+          }
+         ],
+         "display": "inline-block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "main",
+     "ref": 6,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 7,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 8,
+         "text": "Book a room"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "p",
+       "ref": 9,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 10,
+         "text": "Garden room, 2 nights. We hold your room for 15 minutes."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "label",
+       "ref": 11,
+       "attrs": {
+        "class": "filter"
+       },
+       "kids": [
+        {
+         "tag": "input",
+         "ref": 12,
+         "name": "Show only rooms with a sea view",
+         "form": {
+          "kind": "checkbox",
+          "checked": true
+         },
+         "attrs": {
+          "type": "checkbox"
+         },
+         "display": "inline-block"
+        },
+        {
+         "tag": "#text",
+         "ref": 13,
+         "text": " Show only rooms with a sea view"
+        }
+       ],
+       "display": "inline"
+      },
+      {
+       "tag": "form",
+       "ref": 14,
+       "name": "Your booking",
+       "attrs": {
+        "class": "booking-form"
+       },
+       "kids": [
+        {
+         "tag": "fieldset",
+         "ref": 15,
+         "kids": [
+          {
+           "tag": "legend",
+           "ref": 16,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 17,
+             "text": "Your details"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "label",
+           "ref": 18,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 19,
+             "text": "Full name"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "input",
+           "ref": 20,
+           "name": "Full name",
+           "form": {
+            "kind": "text",
+            "value": "Ines Duarte"
+           },
+           "attrs": {
+            "type": "text"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "label",
+           "ref": 21,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 22,
+             "text": "Email"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "input",
+           "ref": 23,
+           "name": "Email",
+           "form": {
+            "kind": "text",
+            "value": "ines.duarte@example.com"
+           },
+           "attrs": {
+            "type": "email"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "label",
+           "ref": 24,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 25,
+             "text": "Phone"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "input",
+           "ref": 26,
+           "name": "Phone",
+           "form": {
+            "kind": "text",
+            "value": "",
+            "placeholder": "+44 …"
+           },
+           "attrs": {
+            "type": "tel"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "label",
+           "ref": 27,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 28,
+             "text": "Create a password"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "input",
+           "ref": 29,
+           "name": "Create a password",
+           "form": {
+            "kind": "secret"
+           },
+           "attrs": {
+            "type": "password"
+           },
+           "display": "inline-block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "fieldset",
+         "ref": 30,
+         "role": "radiogroup",
+         "name": "Room type",
+         "kids": [
+          {
+           "tag": "legend",
+           "ref": 31,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 32,
+             "text": "Room type"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "input",
+           "ref": 33,
+           "name": "Garden room",
+           "form": {
+            "kind": "radio",
+            "checked": true
+           },
+           "attrs": {
+            "type": "radio"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "label",
+           "ref": 34,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 35,
+             "text": "Garden room"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "input",
+           "ref": 36,
+           "name": "Sea view room",
+           "form": {
+            "kind": "radio",
+            "checked": false
+           },
+           "attrs": {
+            "type": "radio"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "label",
+           "ref": 37,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 38,
+             "text": "Sea view room"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "label",
+         "ref": 39,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 40,
+           "text": "Arrival"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "input",
+         "ref": 41,
+         "name": "Arrival",
+         "form": {
+          "kind": "date",
+          "value": "2027-03-12"
+         },
+         "attrs": {
+          "type": "date"
+         },
+         "display": "inline-block"
+        },
+        {
+         "tag": "label",
+         "ref": 42,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 43,
+           "text": "Guests"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "select",
+         "ref": 44,
+         "name": "Guests",
+         "form": {
+          "kind": "select",
+          "options": [
+           {
+            "text": "1",
+            "selected": false,
+            "disabled": false
+           },
+           {
+            "text": "2",
+            "selected": true,
+            "disabled": false
+           },
+           {
+            "text": "3",
+            "selected": false,
+            "disabled": false
+           }
+          ]
+         },
+         "display": "inline-block"
+        },
+        {
+         "tag": "label",
+         "ref": 45,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 46,
+           "text": "Budget per night"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "input",
+         "ref": 47,
+         "name": "Budget per night",
+         "form": {
+          "kind": "range",
+          "value": "140"
+         },
+         "attrs": {
+          "type": "range"
+         },
+         "display": "inline-block"
+        },
+        {
+         "tag": "label",
+         "ref": 48,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 49,
+           "text": "Message"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "textarea",
+         "ref": 50,
+         "name": "Message",
+         "form": {
+          "kind": "textarea",
+          "value": "We are a group of six and two of us use wheelchairs, so we need step-free access from the car park to the rooms and to the breakfast room. Please also tell us whether the hotel can store two folding bikes overnight, and whether late check-in after 11 pm is possible on the first night. We would also like a quiet room away from the bar if one is free. Thank you!"
+         },
+         "display": "inline-block"
+        },
+        {
+         "tag": "label",
+         "ref": 51,
+         "kids": [
+          {
+           "tag": "input",
+           "ref": 52,
+           "name": "Breakfast included",
+           "form": {
+            "kind": "checkbox",
+            "checked": true
+           },
+           "attrs": {
+            "type": "checkbox"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "#text",
+           "ref": 53,
+           "text": " Breakfast included"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "label",
+         "ref": 54,
+         "kids": [
+          {
+           "tag": "input",
+           "ref": 55,
+           "name": "Send me offers by email",
+           "form": {
+            "kind": "checkbox",
+            "checked": false
+           },
+           "attrs": {
+            "type": "checkbox"
+           },
+           "display": "inline-block"
+          },
+          {
+           "tag": "#text",
+           "ref": 56,
+           "text": " Send me offers by email"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "button",
+         "ref": 57,
+         "attrs": {
+          "type": "submit"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 58,
+           "text": "Book now"
+          }
+         ],
+         "display": "inline-block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 59,
+   "textChars": 273,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

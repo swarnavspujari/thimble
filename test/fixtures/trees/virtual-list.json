@@ -1,0 +1,710 @@
+[
+ {
+  "key": "0",
+  "url": "https://jobs.example.io/search?q=engineer&loc=europe",
+  "top": true,
+  "meta": {
+   "title": "Jobs in Europe | Example Jobs",
+   "url": "https://jobs.example.io/search?q=engineer&loc=europe",
+   "meta": {
+    "og:site_name": "Example Jobs"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "main",
+     "ref": 1,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 2,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "480 jobs in Europe"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "ul",
+       "ref": 4,
+       "role": "list",
+       "attrs": {
+        "class": "job-list"
+       },
+       "kids": [
+        {
+         "tag": "li",
+         "ref": 5,
+         "box": [
+          200,
+          280,
+          880,
+          72
+         ],
+         "attrs": {
+          "class": "job-row",
+          "aria-setsize": "480",
+          "aria-posinset": "1"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 6,
+           "attrs": {
+            "class": "job-row__title",
+            "href": "https://jobs.example.io/jobs/1"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 7,
+             "text": "Senior Backend Engineer"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "div",
+           "ref": 8,
+           "display": "flex",
+           "attrs": {
+            "class": "job-row__meta"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 9,
+             "attrs": {
+              "class": "job-row__company"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 10,
+               "text": "Kelp Labs"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 11,
+             "attrs": {
+              "class": "job-row__place"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 12,
+               "text": "Remote (EU)"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 13,
+             "attrs": {
+              "class": "job-row__salary"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 14,
+               "text": "€85,000–€100,000"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "time",
+           "ref": 15,
+           "attrs": {
+            "class": "job-row__posted",
+            "datetime": "2026-12-10"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 16,
+             "text": "2 days ago"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 17,
+         "box": [
+          200,
+          360,
+          880,
+          72
+         ],
+         "attrs": {
+          "class": "job-row",
+          "aria-setsize": "480",
+          "aria-posinset": "2"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 18,
+           "attrs": {
+            "class": "job-row__title",
+            "href": "https://jobs.example.io/jobs/2"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 19,
+             "text": "Product Designer"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "div",
+           "ref": 20,
+           "display": "flex",
+           "attrs": {
+            "class": "job-row__meta"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 21,
+             "attrs": {
+              "class": "job-row__company"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 22,
+               "text": "Atlas Freight"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 23,
+             "attrs": {
+              "class": "job-row__place"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 24,
+               "text": "Berlin"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 25,
+             "attrs": {
+              "class": "job-row__salary"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 26,
+               "text": "€65,000–€78,000"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "time",
+           "ref": 27,
+           "attrs": {
+            "class": "job-row__posted",
+            "datetime": "2026-12-10"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 28,
+             "text": "3 days ago"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 29,
+         "box": [
+          200,
+          440,
+          880,
+          72
+         ],
+         "attrs": {
+          "class": "job-row",
+          "aria-setsize": "480",
+          "aria-posinset": "3"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 30,
+           "attrs": {
+            "class": "job-row__title",
+            "href": "https://jobs.example.io/jobs/3"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 31,
+             "text": "Data Analyst"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "div",
+           "ref": 32,
+           "display": "flex",
+           "attrs": {
+            "class": "job-row__meta"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 33,
+             "attrs": {
+              "class": "job-row__company"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 34,
+               "text": "Orchard Health"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 35,
+             "attrs": {
+              "class": "job-row__place"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 36,
+               "text": "Lisbon"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 37,
+             "attrs": {
+              "class": "job-row__salary"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 38,
+               "text": "€42,000–€50,000"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "time",
+           "ref": 39,
+           "attrs": {
+            "class": "job-row__posted",
+            "datetime": "2026-12-10"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 40,
+             "text": "3 days ago"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 41,
+         "box": [
+          200,
+          520,
+          880,
+          72
+         ],
+         "attrs": {
+          "class": "job-row",
+          "aria-setsize": "480",
+          "aria-posinset": "4"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 42,
+           "attrs": {
+            "class": "job-row__title",
+            "href": "https://jobs.example.io/jobs/4"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 43,
+             "text": "Site Reliability Engineer"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "div",
+           "ref": 44,
+           "display": "flex",
+           "attrs": {
+            "class": "job-row__meta"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 45,
+             "attrs": {
+              "class": "job-row__company"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 46,
+               "text": "Kelp Labs"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 47,
+             "attrs": {
+              "class": "job-row__place"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 48,
+               "text": "Remote (EU)"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 49,
+             "attrs": {
+              "class": "job-row__salary"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 50,
+               "text": "€90,000–€110,000"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "time",
+           "ref": 51,
+           "attrs": {
+            "class": "job-row__posted",
+            "datetime": "2026-12-10"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 52,
+             "text": "4 days ago"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 53,
+         "box": [
+          200,
+          600,
+          880,
+          72
+         ],
+         "attrs": {
+          "class": "job-row",
+          "aria-setsize": "480",
+          "aria-posinset": "5"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 54,
+           "attrs": {
+            "class": "job-row__title",
+            "href": "https://jobs.example.io/jobs/5"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 55,
+             "text": "Technical Writer"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "div",
+           "ref": 56,
+           "display": "flex",
+           "attrs": {
+            "class": "job-row__meta"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 57,
+             "attrs": {
+              "class": "job-row__company"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 58,
+               "text": "Ferrous"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 59,
+             "attrs": {
+              "class": "job-row__place"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 60,
+               "text": "Amsterdam"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 61,
+             "attrs": {
+              "class": "job-row__salary"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 62,
+               "text": "€55,000–€62,000"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "time",
+           "ref": 63,
+           "attrs": {
+            "class": "job-row__posted",
+            "datetime": "2026-12-10"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 64,
+             "text": "5 days ago"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        },
+        {
+         "tag": "li",
+         "ref": 65,
+         "box": [
+          200,
+          680,
+          880,
+          72
+         ],
+         "attrs": {
+          "class": "job-row",
+          "aria-setsize": "480",
+          "aria-posinset": "6"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 66,
+           "attrs": {
+            "class": "job-row__title",
+            "href": "https://jobs.example.io/jobs/6"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 67,
+             "text": "iOS Engineer"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "div",
+           "ref": 68,
+           "display": "flex",
+           "attrs": {
+            "class": "job-row__meta"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 69,
+             "attrs": {
+              "class": "job-row__company"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 70,
+               "text": "Atlas Freight"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 71,
+             "attrs": {
+              "class": "job-row__place"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 72,
+               "text": "Berlin"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 73,
+             "attrs": {
+              "class": "job-row__salary"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 74,
+               "text": "€70,000–€84,000"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "time",
+           "ref": 75,
+           "attrs": {
+            "class": "job-row__posted",
+            "datetime": "2026-12-10"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 76,
+             "text": "6 days ago"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "list-item"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 77,
+   "textChars": 388,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": {
+   "ref": 3,
+   "rows": 6,
+   "expected": 480,
+   "reason": "aria-count"
+  },
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

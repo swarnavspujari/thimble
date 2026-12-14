@@ -1,0 +1,1395 @@
+[
+ {
+  "key": "0",
+  "url": "https://www.staybird.com/search?city=lisbon&checkin=2027-03-12&checkout=2027-03-14&adults=2",
+  "top": true,
+  "meta": {
+   "title": "Lisbon hotels · 2 adults · 12–14 Mar | Staybird",
+   "url": "https://www.staybird.com/search?city=lisbon&checkin=2027-03-12&checkout=2027-03-14&adults=2",
+   "meta": {
+    "og:site_name": "Staybird"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "header",
+     "ref": 1,
+     "role": "banner",
+     "kids": [
+      {
+       "tag": "a",
+       "ref": 2,
+       "attrs": {
+        "href": "https://www.staybird.com/"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "Staybird"
+        }
+       ],
+       "display": "inline"
+      },
+      {
+       "tag": "a",
+       "ref": 4,
+       "attrs": {
+        "href": "https://www.staybird.com/signin"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 5,
+         "text": "Sign in"
+        }
+       ],
+       "display": "inline"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "div",
+     "ref": 6,
+     "display": "flex",
+     "attrs": {
+      "class": "sr-layout"
+     },
+     "kids": [
+      {
+       "tag": "aside",
+       "ref": 7,
+       "role": "complementary",
+       "name": "Filters",
+       "attrs": {
+        "class": "filters"
+       },
+       "kids": [
+        {
+         "tag": "form",
+         "ref": 8,
+         "name": "Filters",
+         "kids": [
+          {
+           "tag": "h2",
+           "ref": 9,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 10,
+             "text": "Filter by"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "label",
+           "ref": 11,
+           "kids": [
+            {
+             "tag": "input",
+             "ref": 12,
+             "name": "Free cancellation",
+             "form": {
+              "kind": "checkbox",
+              "checked": true
+             },
+             "attrs": {
+              "type": "checkbox"
+             },
+             "display": "inline-block"
+            },
+            {
+             "tag": "#text",
+             "ref": 13,
+             "text": " Free cancellation"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "label",
+           "ref": 14,
+           "kids": [
+            {
+             "tag": "input",
+             "ref": 15,
+             "name": "Breakfast included",
+             "form": {
+              "kind": "checkbox",
+              "checked": false
+             },
+             "attrs": {
+              "type": "checkbox"
+             },
+             "display": "inline-block"
+            },
+            {
+             "tag": "#text",
+             "ref": 16,
+             "text": " Breakfast included"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "label",
+           "ref": 17,
+           "kids": [
+            {
+             "tag": "input",
+             "ref": 18,
+             "name": "Score 8+",
+             "form": {
+              "kind": "checkbox",
+              "checked": true
+             },
+             "attrs": {
+              "type": "checkbox"
+             },
+             "display": "inline-block"
+            },
+            {
+             "tag": "#text",
+             "ref": 19,
+             "text": " Score 8+"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "main",
+       "ref": 20,
+       "role": "main",
+       "attrs": {
+        "class": "sr-main"
+       },
+       "kids": [
+        {
+         "tag": "h1",
+         "ref": 21,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 22,
+           "text": "Lisbon: 214 places found"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 23,
+         "role": "list",
+         "attrs": {
+          "class": "sr-list"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 24,
+           "box": [
+            300,
+            200,
+            900,
+            200
+           ],
+           "attrs": {
+            "class": "sr-card",
+            "data-testid": "property-card"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 25,
+             "box": [
+              300,
+              200,
+              240,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__media"
+             },
+             "kids": [
+              {
+               "tag": "img",
+               "ref": 26,
+               "box": [
+                300,
+                200,
+                240,
+                200
+               ],
+               "attrs": {
+                "src": "https://www.staybird.com/images/casa-do-largo.jpg?w=240",
+                "srcset-best": "https://www.staybird.com/images/casa-do-largo.jpg?w=480",
+                "alt": "Casa do Largo"
+               },
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 27,
+             "box": [
+              560,
+              200,
+              440,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__body"
+             },
+             "kids": [
+              {
+               "tag": "h3",
+               "ref": 28,
+               "attrs": {
+                "class": "sr-card__title"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 29,
+                 "attrs": {
+                  "href": "https://www.staybird.com/hotel/casa-do-largo"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 30,
+                   "text": "Casa do Largo"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "span",
+               "ref": 31,
+               "attrs": {
+                "class": "sr-card__area"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 32,
+                 "text": "Alfama, Lisbon"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "div",
+               "ref": 33,
+               "display": "flex",
+               "attrs": {
+                "class": "sr-card__score"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 34,
+                 "name": "Scored 9.1",
+                 "attrs": {
+                  "class": "score-badge"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 35,
+                   "text": "9.1/10"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 36,
+                 "attrs": {
+                  "class": "score-word"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 37,
+                   "text": "Superb"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 38,
+                 "attrs": {
+                  "class": "score-count"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 39,
+                   "text": "1,204 reviews"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              },
+              {
+               "tag": "ul",
+               "ref": 40,
+               "attrs": {
+                "class": "sr-card__amenities"
+               },
+               "kids": [
+                {
+                 "tag": "li",
+                 "ref": 41,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 42,
+                   "text": "Free WiFi"
+                  }
+                 ],
+                 "display": "list-item"
+                },
+                {
+                 "tag": "li",
+                 "ref": 43,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 44,
+                   "text": "Breakfast"
+                  }
+                 ],
+                 "display": "list-item"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 45,
+             "box": [
+              1010,
+              200,
+              190,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__price"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 46,
+               "attrs": {
+                "class": "price-display"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 47,
+                 "text": "€168"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 48,
+               "text": " "
+              },
+              {
+               "tag": "span",
+               "ref": 49,
+               "attrs": {
+                "class": "price-unit"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 50,
+                 "text": "per night"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "p",
+               "ref": 51,
+               "attrs": {
+                "class": "sr-card__perk"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 52,
+                 "text": "Free cancellation"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "a",
+               "ref": 53,
+               "attrs": {
+                "class": "btn btn-primary",
+                "href": "https://www.staybird.com/hotel/casa-do-largo#availability"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 54,
+                 "text": "See availability"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 55,
+           "box": [
+            300,
+            420,
+            900,
+            200
+           ],
+           "attrs": {
+            "class": "sr-card",
+            "data-testid": "property-card"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 56,
+             "box": [
+              300,
+              420,
+              240,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__media"
+             },
+             "kids": [
+              {
+               "tag": "img",
+               "ref": 57,
+               "box": [
+                300,
+                420,
+                240,
+                200
+               ],
+               "attrs": {
+                "src": "https://www.staybird.com/images/hotel-miradouro.jpg?w=240",
+                "srcset-best": "https://www.staybird.com/images/hotel-miradouro.jpg?w=480",
+                "alt": "Hotel Miradouro"
+               },
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 58,
+             "box": [
+              560,
+              420,
+              440,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__body"
+             },
+             "kids": [
+              {
+               "tag": "h3",
+               "ref": 59,
+               "attrs": {
+                "class": "sr-card__title"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 60,
+                 "attrs": {
+                  "href": "https://www.staybird.com/hotel/hotel-miradouro"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 61,
+                   "text": "Hotel Miradouro"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "span",
+               "ref": 62,
+               "attrs": {
+                "class": "sr-card__area"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 63,
+                 "text": "Chiado, Lisbon"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "div",
+               "ref": 64,
+               "display": "flex",
+               "attrs": {
+                "class": "sr-card__score"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 65,
+                 "name": "Scored 8.6",
+                 "attrs": {
+                  "class": "score-badge"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 66,
+                   "text": "8.6/10"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 67,
+                 "attrs": {
+                  "class": "score-word"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 68,
+                   "text": "Excellent"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 69,
+                 "attrs": {
+                  "class": "score-count"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 70,
+                   "text": "3,977 reviews"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              },
+              {
+               "tag": "ul",
+               "ref": 71,
+               "attrs": {
+                "class": "sr-card__amenities"
+               },
+               "kids": [
+                {
+                 "tag": "li",
+                 "ref": 72,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 73,
+                   "text": "Free WiFi"
+                  }
+                 ],
+                 "display": "list-item"
+                },
+                {
+                 "tag": "li",
+                 "ref": 74,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 75,
+                   "text": "Bar"
+                  }
+                 ],
+                 "display": "list-item"
+                },
+                {
+                 "tag": "li",
+                 "ref": 76,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 77,
+                   "text": "Lift"
+                  }
+                 ],
+                 "display": "list-item"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 78,
+             "box": [
+              1010,
+              420,
+              190,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__price"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 79,
+               "attrs": {
+                "class": "price-display"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 80,
+                 "text": "€214"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 81,
+               "text": " "
+              },
+              {
+               "tag": "span",
+               "ref": 82,
+               "attrs": {
+                "class": "price-unit"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 83,
+                 "text": "per night"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "a",
+               "ref": 84,
+               "attrs": {
+                "class": "btn btn-primary",
+                "href": "https://www.staybird.com/hotel/hotel-miradouro#availability"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 85,
+                 "text": "See availability"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 86,
+           "box": [
+            300,
+            640,
+            900,
+            200
+           ],
+           "attrs": {
+            "class": "sr-card",
+            "data-testid": "property-card"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 87,
+             "box": [
+              300,
+              640,
+              240,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__media"
+             },
+             "kids": [
+              {
+               "tag": "img",
+               "ref": 88,
+               "box": [
+                300,
+                640,
+                240,
+                200
+               ],
+               "attrs": {
+                "src": "https://www.staybird.com/images/tejo-riverside.jpg?w=240",
+                "srcset-best": "https://www.staybird.com/images/tejo-riverside.jpg?w=480",
+                "alt": "Tejo Riverside Suites"
+               },
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 89,
+             "box": [
+              560,
+              640,
+              440,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__body"
+             },
+             "kids": [
+              {
+               "tag": "h3",
+               "ref": 90,
+               "attrs": {
+                "class": "sr-card__title"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 91,
+                 "attrs": {
+                  "href": "https://www.staybird.com/hotel/tejo-riverside"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 92,
+                   "text": "Tejo Riverside Suites"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "span",
+               "ref": 93,
+               "attrs": {
+                "class": "sr-card__area"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 94,
+                 "text": "Cais do Sodré, Lisbon"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "div",
+               "ref": 95,
+               "display": "flex",
+               "attrs": {
+                "class": "sr-card__score"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 96,
+                 "name": "Scored 8.9",
+                 "attrs": {
+                  "class": "score-badge"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 97,
+                   "text": "8.9/10"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 98,
+                 "attrs": {
+                  "class": "score-word"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 99,
+                   "text": "Fabulous"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 100,
+                 "attrs": {
+                  "class": "score-count"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 101,
+                   "text": "640 reviews"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              },
+              {
+               "tag": "ul",
+               "ref": 102,
+               "attrs": {
+                "class": "sr-card__amenities"
+               },
+               "kids": [
+                {
+                 "tag": "li",
+                 "ref": 103,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 104,
+                   "text": "Kitchen"
+                  }
+                 ],
+                 "display": "list-item"
+                },
+                {
+                 "tag": "li",
+                 "ref": 105,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 106,
+                   "text": "Free WiFi"
+                  }
+                 ],
+                 "display": "list-item"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 107,
+             "box": [
+              1010,
+              640,
+              190,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__price"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 108,
+               "attrs": {
+                "class": "price-display"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 109,
+                 "text": "€189"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 110,
+               "text": " "
+              },
+              {
+               "tag": "span",
+               "ref": 111,
+               "attrs": {
+                "class": "price-unit"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 112,
+                 "text": "per night"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "p",
+               "ref": 113,
+               "attrs": {
+                "class": "sr-card__perk"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 114,
+                 "text": "Free cancellation"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "a",
+               "ref": 115,
+               "attrs": {
+                "class": "btn btn-primary",
+                "href": "https://www.staybird.com/hotel/tejo-riverside#availability"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 116,
+                 "text": "See availability"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 117,
+           "box": [
+            300,
+            860,
+            900,
+            200
+           ],
+           "attrs": {
+            "class": "sr-card",
+            "data-testid": "property-card"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 118,
+             "box": [
+              300,
+              860,
+              240,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__media"
+             },
+             "kids": [
+              {
+               "tag": "img",
+               "ref": 119,
+               "box": [
+                300,
+                860,
+                240,
+                200
+               ],
+               "attrs": {
+                "src": "https://www.staybird.com/images/patio-33.jpg?w=240",
+                "srcset-best": "https://www.staybird.com/images/patio-33.jpg?w=480",
+                "alt": "Pátio 33"
+               },
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 120,
+             "box": [
+              560,
+              860,
+              440,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__body"
+             },
+             "kids": [
+              {
+               "tag": "h3",
+               "ref": 121,
+               "attrs": {
+                "class": "sr-card__title"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 122,
+                 "attrs": {
+                  "href": "https://www.staybird.com/hotel/patio-33"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 123,
+                   "text": "Pátio 33"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "span",
+               "ref": 124,
+               "attrs": {
+                "class": "sr-card__area"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 125,
+                 "text": "Graça, Lisbon"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "div",
+               "ref": 126,
+               "display": "flex",
+               "attrs": {
+                "class": "sr-card__score"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 127,
+                 "name": "Scored 9.4",
+                 "attrs": {
+                  "class": "score-badge"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 128,
+                   "text": "9.4/10"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 129,
+                 "attrs": {
+                  "class": "score-word"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 130,
+                   "text": "Exceptional"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 131,
+                 "attrs": {
+                  "class": "score-count"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 132,
+                   "text": "212 reviews"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              },
+              {
+               "tag": "ul",
+               "ref": 133,
+               "attrs": {
+                "class": "sr-card__amenities"
+               },
+               "kids": [
+                {
+                 "tag": "li",
+                 "ref": 134,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 135,
+                   "text": "Garden"
+                  }
+                 ],
+                 "display": "list-item"
+                },
+                {
+                 "tag": "li",
+                 "ref": 136,
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 137,
+                   "text": "Breakfast"
+                  }
+                 ],
+                 "display": "list-item"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 138,
+             "box": [
+              1010,
+              860,
+              190,
+              200
+             ],
+             "attrs": {
+              "class": "sr-card__price"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 139,
+               "attrs": {
+                "class": "price-display"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 140,
+                 "text": "€152"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 141,
+               "text": " "
+              },
+              {
+               "tag": "span",
+               "ref": 142,
+               "attrs": {
+                "class": "price-unit"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 143,
+                 "text": "per night"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "p",
+               "ref": 144,
+               "attrs": {
+                "class": "sr-card__perk"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 145,
+                 "text": "Free cancellation"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "a",
+               "ref": 146,
+               "attrs": {
+                "class": "btn btn-primary",
+                "href": "https://www.staybird.com/hotel/patio-33#availability"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 147,
+                 "text": "See availability"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "nav",
+         "ref": 148,
+         "name": "Pages",
+         "role": "navigation",
+         "attrs": {
+          "class": "pagination"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 149,
+           "attrs": {
+            "href": "https://www.staybird.com/search?city=lisbon&page=2"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 150,
+             "text": "2"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "a",
+           "ref": 151,
+           "attrs": {
+            "href": "https://www.staybird.com/search?city=lisbon&page=3"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 152,
+             "text": "3"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "a",
+           "ref": 153,
+           "attrs": {
+            "href": "https://www.staybird.com/search?city=lisbon&page=2"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 154,
+             "text": "Next"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ]
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 155,
+   "textChars": 561,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

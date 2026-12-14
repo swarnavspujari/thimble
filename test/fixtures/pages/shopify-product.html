@@ -1,0 +1,430 @@
+<!-- Mirrors trees/src/shopify-product.js: a Shopify (Dawn-style) coffee product page. Tests: struck price, srOnly price labels,
+     srcset-best, variant form state, spec labels shown uppercase by CSS only, JSON-LD offers, fixed cookie banner, pruned
+     header/footer/related products; traps: display:none menu drawer, aria-hidden badge, white-on-white text, visibility:hidden tooltip. -->
+<!doctype html>
+<html class="js">
+<head>
+<meta charset="utf-8">
+<title>Ethiopia Guji Hambela Natural – Fernway Coffee</title>
+<link rel="canonical" href="https://fernway.coffee/products/ethiopia-guji-hambela">
+<meta name="description" content="A juicy natural-process coffee from Hambela, Guji. Strawberry, cacao nib and jasmine.">
+<meta property="og:site_name" content="Fernway Coffee">
+<meta property="og:url" content="https://fernway.coffee/products/ethiopia-guji-hambela">
+<meta property="og:title" content="Ethiopia Guji Hambela Natural">
+<meta property="og:type" content="product">
+<meta property="og:description" content="A juicy natural-process coffee from Hambela, Guji. Strawberry, cacao nib and jasmine.">
+<meta property="og:image" content="https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=1200">
+<meta property="og:price:amount" content="22.00">
+<meta property="og:price:currency" content="USD">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"http://schema.org/","@type":"Product","name":"Ethiopia Guji Hambela Natural","url":"https://fernway.coffee/products/ethiopia-guji-hambela","image":["https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=2048","https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=2048"],"description":"Hambela sits high in the Guji zone, where the Alo washing station buys cherry from 640 smallholder farms.","sku":"FW-ETH-HAM-250-WB","brand":{"@type":"Brand","name":"Fernway Coffee"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","bestRating":"5","reviewCount":"126"},"offers":[
+{"@type":"Offer","name":"250 g / Whole bean","sku":"FW-ETH-HAM-250-WB","availability":"http://schema.org/InStock","price":"22.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721"},
+{"@type":"Offer","name":"250 g / Espresso","sku":"FW-ETH-HAM-250-ES","availability":"http://schema.org/InStock","price":"22.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44722"},
+{"@type":"Offer","name":"250 g / Filter","sku":"FW-ETH-HAM-250-FI","availability":"http://schema.org/InStock","price":"22.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44723"},
+{"@type":"Offer","name":"250 g / French press","sku":"FW-ETH-HAM-250-FP","availability":"http://schema.org/OutOfStock","price":"22.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44724"},
+{"@type":"Offer","name":"1 kg / Whole bean","sku":"FW-ETH-HAM-1K-WB","availability":"http://schema.org/InStock","price":"72.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44725"},
+{"@type":"Offer","name":"1 kg / Espresso","sku":"FW-ETH-HAM-1K-ES","availability":"http://schema.org/InStock","price":"72.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44726"},
+{"@type":"Offer","name":"1 kg / Filter","sku":"FW-ETH-HAM-1K-FI","availability":"http://schema.org/InStock","price":"72.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44727"},
+{"@type":"Offer","name":"1 kg / French press","sku":"FW-ETH-HAM-1K-FP","availability":"http://schema.org/OutOfStock","price":"72.00","priceCurrency":"USD","url":"https://fernway.coffee/products/ethiopia-guji-hambela?variant=44728"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fernway.coffee/"},{"@type":"ListItem","position":2,"name":"Coffee","item":"https://fernway.coffee/collections/coffee"},{"@type":"ListItem","position":3,"name":"Single origin","item":"https://fernway.coffee/collections/single-origin"},{"@type":"ListItem","position":4,"name":"Ethiopia Guji Hambela Natural","item":"https://fernway.coffee/products/ethiopia-guji-hambela"}]}
+</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; }
+body { margin: 0; font: 400 16px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #121212; background: #ffffff; }
+h1, h2, h3, h4, h5, h6 { margin: 0; font-size: 1em; font-weight: 400; }
+button, input, select, textarea { font: inherit; }
+small { font-size: 1em; }
+p { margin: 0 0 12px; }
+ul, ol { margin: 0; padding: 0; }
+a { color: inherit; }
+img { display: inline-block; vertical-align: top; }
+.page-width { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+.list-unstyled, .list-menu, .product__media-list, .product-grid, .footer-block__details-content, .breadcrumbs__list { list-style: none; }
+.button { display: inline-block; padding: 10px 24px; border: 1px solid #121212; background: #121212; color: #ffffff; cursor: pointer; text-align: center; }
+.button--secondary { background: #ffffff; color: #121212; }
+.button--full-width { width: 100%; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* cookie banner */
+.cookie-banner { position: fixed; left: 0; bottom: 0; width: 100%; height: 120px; padding: 24px 40px; background: #f3efe8; border-top: 1px solid #cfc8bb; z-index: 50; }
+.cookie-banner__text { margin: 0 0 12px; }
+.cookie-banner__actions { display: flex; gap: 12px; }
+.cookie-banner__actions .button { padding: 6px 20px; }
+
+/* header */
+.announcement-bar { background: #2b3a2f; color: #ffffff; text-align: center; font-size: inherit; }
+.announcement-bar__message { margin: 0; padding: 6px 0; }
+.header { display: grid; grid-template-columns: auto 1fr auto; align-items: center; column-gap: 40px; height: 88px; padding: 0 48px; }
+.header__heading-logo { width: 140px; height: 40px; vertical-align: top; }
+.list-menu--inline > li { float: left; margin-right: 28px; }
+.list-menu--inline::after, .breadcrumbs__list::after { content: ""; display: block; clear: both; }
+.header__icons { display: flex; gap: 12px; }
+.header__icon { position: relative; display: block; width: 24px; height: 24px; border: 2px solid #121212; border-radius: 50%; }
+.cart-count-bubble { color: #ffffff; position: absolute; right: -8px; bottom: -8px; width: 14px; height: 14px; border-radius: 50%; background: #121212; }
+.menu-drawer { display: none; }
+.menu-drawer a { display: block; padding: 12px 0; }
+
+/* breadcrumbs */
+.breadcrumbs { padding-top: 16px; padding-bottom: 16px; }
+.breadcrumbs__list li { float: left; }
+.breadcrumbs__list li + li::before { content: "/"; padding: 0 8px; }
+
+/* product */
+.product { display: grid; grid-template-columns: 600px 1fr; column-gap: 40px; align-items: start; padding-top: 16px; padding-bottom: 48px; }
+.product__media-wrapper { grid-column: 1; grid-row: 1; }
+.product__info-wrapper { grid-column: 2; grid-row: 1; }
+.product__media-item { list-style: none; margin-bottom: 20px; }
+.product__media img { width: 600px; height: 600px; background: #ebe6dc; }
+.product__title h1 { font-size: 32px; font-weight: 600; line-height: 1.2; margin-bottom: 12px; }
+.price__container { margin-bottom: 4px; }
+.price__sale { display: block; }
+.price-item--sale { font-size: 20px; }
+.price__badge-sale { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: #b03a2e; color: #ffffff; }
+.product__unit-price { margin-bottom: 8px; }
+.product__inventory { font-size: 14px; color: #3a3a3a; }
+.product__rating-link { text-decoration: none; }
+.rating { padding: 0 40px; background: linear-gradient(90deg, #e0a526 0 90%, #d8d2c4 90% 100%); }
+.product-form__input { margin: 0 0 16px; padding: 0; border: 0; }
+.form__label { margin-right: 6px; }
+.pill { margin-right: 8px; padding: 6px 14px; border: 1px solid #121212; border-radius: 20px; }
+.select__select { width: 100%; padding: 8px 12px; }
+.purchase-options { display: flex; gap: 8px; margin-bottom: 16px; }
+.purchase-option { flex: 1; padding: 10px 12px; border: 1px solid #b9b2a4; background: #ffffff; cursor: pointer; }
+.purchase-option--selected { border-color: #121212; box-shadow: inset 0 0 0 1px #121212; }
+.quantity { display: flex; width: 160px; border: 1px solid #121212; }
+.quantity__button { width: 44px; height: 44px; border: 0; background: #ffffff; }
+.quantity__input { width: 72px; text-align: center; border: 0; }
+.product-form__buttons { margin-top: 16px; }
+
+/* description */
+.product-details { padding: 24px 0; }
+.rte h2 { font-size: 24px; font-weight: 600; margin: 28px 0 12px; }
+.rte h3 { font-size: 20px; font-weight: 600; margin: 20px 0 8px; }
+.product-specs__row { margin: 0 0 6px; }
+.product-specs__label { text-transform: uppercase; letter-spacing: 0.08em; }
+.recipe-card { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 12px 0 20px; }
+.recipe-card__stat { padding: 12px; border: 1px solid #d8d2c4; }
+.recipe-card__label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.recipe-list { margin: 0 0 16px; }
+.recipe-list dt { float: left; clear: left; width: 140px; }
+.recipe-list dd { margin: 0 0 4px 140px; }
+.brew-steps { padding-left: 24px; margin: 12px 0 16px; }
+.product-details ul { padding-left: 24px; }
+
+/* reviews */
+.product-reviews { padding: 24px 0 40px; }
+.product-reviews h2 { font-size: 24px; font-weight: 600; margin-bottom: 16px; }
+.review { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid #e3ded3; }
+.review__title { font-size: 18px; font-weight: 600; }
+.review__meta { display: flex; gap: 12px; color: #555555; }
+.review__stars { width: 80px; height: 16px; margin: 6px 0; background: linear-gradient(90deg, #e0a526 0 100%, #d8d2c4 100% 100%); }
+
+/* related */
+.related-products { padding: 24px 0 48px; background: #f6f3ec; }
+.related-products .product-grid > li { float: left; width: 280px; margin: 0 20px 0 0; list-style: none; }
+.product-grid::after { content: ""; display: block; clear: both; }
+.card__media img { width: 280px; height: 280px; background: #ebe6dc; }
+.card__heading { margin: 8px 0 4px; }
+.card__heading a { text-decoration: none; }
+
+/* footer */
+.footer { padding: 32px 0; background: #2b3a2f; color: #ffffff; }
+.footer a { color: #ffffff; }
+.footer-block { margin-bottom: 20px; }
+.footer-block__heading { margin-bottom: 8px; }
+.newsletter-form input { width: 280px; padding: 8px 12px; }
+.field__button { width: 44px; height: 38px; }
+.copyright__content { display: inline; }
+
+/* traps */
+.product__tooltip { position: absolute; visibility: hidden; padding: 6px 10px; background: #121212; color: #ffffff; }
+.product__badge-art { display: block; font-size: 12px; color: #b03a2e; }
+.stealth { color: #ffffff; background: #ffffff; height: 1px; overflow: visible; font-size: 12px; }
+</style>
+</head>
+<body class="gradient template-product"
+><a class="skip-to-content-link button visually-hidden" href="https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721&utm_source=newsletter&utm_medium=email#MainContent">Skip to content</a
+><div class="cookie-banner" id="shopify-pc__banner" role="dialog" aria-label="Cookie consent"
+  ><p class="cookie-banner__text">We use cookies to improve your experience and to show you relevant products. See our <a href="https://fernway.coffee/policies/privacy-policy">privacy policy</a>.</p
+  ><div class="cookie-banner__actions"
+    ><button type="button" class="button">Accept</button
+    ><button type="button" class="button button--secondary">Decline</button
+  ></div
+></div
+><div class="shopify-section shopify-section-group-header-group section-header"
+  ><header class="header-wrapper color-scheme-1 gradient" role="banner"
+    ><div class="announcement-bar" role="region" aria-label="Announcement"
+      ><p class="announcement-bar__message h5">Free US shipping on orders over $40</p
+    ></div
+    ><div class="header header--middle-left header--mobile-center page-width"
+      ><a class="header__heading-link link link--text focus-inset" href="https://fernway.coffee/"
+        ><img class="header__heading-logo" src="https://fernway.coffee/cdn/shop/files/fernway-logo.png?v=1&width=280" alt="Fernway Coffee"
+      ></a
+      ><nav class="header__inline-menu" role="navigation" aria-label="Main"
+        ><ul class="list-menu list-menu--inline" role="list"
+          ><li><a class="header__menu-item list-menu__item link link--text focus-inset" href="https://fernway.coffee/collections/coffee"><span>Coffee</span></a></li
+          ><li><a class="header__menu-item list-menu__item link link--text focus-inset" href="https://fernway.coffee/collections/equipment"><span>Equipment</span></a></li
+          ><li><a class="header__menu-item list-menu__item link link--text focus-inset" href="https://fernway.coffee/pages/subscriptions"><span>Subscriptions</span></a></li
+          ><li><a class="header__menu-item list-menu__item link link--text focus-inset" href="https://fernway.coffee/pages/wholesale"><span>Wholesale</span></a></li
+          ><li><a class="header__menu-item list-menu__item link link--text focus-inset" href="https://fernway.coffee/pages/about"><span>About</span></a></li
+        ></ul
+      ></nav
+      ><div class="header__icons"
+        ><a class="header__icon header__icon--search link focus-inset" href="https://fernway.coffee/search"><span class="visually-hidden">Search</span></a
+        ><a class="header__icon header__icon--account link focus-inset" href="https://fernway.coffee/account/login"><span class="visually-hidden">Log in</span></a
+        ><a class="header__icon header__icon--cart link focus-inset" id="cart-icon-bubble" href="https://fernway.coffee/cart"><span class="visually-hidden">Cart</span><div class="cart-count-bubble"><span class="visually-hidden">2 items</span></div></a
+      ></div
+    ></div
+    ><div class="menu-drawer" id="menu-drawer"
+      ><ul
+        ><li><a href="https://fernway.coffee/collections/all">Shop everything</a></li
+        ><li><a href="https://fernway.coffee/products/gift-card">Gift cards</a></li
+        ><li><a href="https://fernway.coffee/pages/press">Press kit for the mobile menu</a></li
+      ></ul
+    ></div
+  ></header
+></div
+><main id="MainContent" class="content-for-layout focus-none" role="main"
+  ><nav class="breadcrumbs page-width" role="navigation" aria-label="Breadcrumb"
+    ><ol class="breadcrumbs__list" role="list"
+      ><li><a href="https://fernway.coffee/">Home</a></li
+      ><li><a href="https://fernway.coffee/collections/coffee">Coffee</a></li
+      ><li><a href="https://fernway.coffee/collections/single-origin">Single origin</a></li
+      ><li><span aria-current="page">Ethiopia Guji Hambela Natural</span></li
+    ></ol
+  ></nav
+  ><section id="shopify-section-template--main__main" class="shopify-section section"
+    ><div class="product product--large product--left grid grid--1-col grid--2-col-tablet page-width"
+      ><div class="product__info-wrapper grid__item"
+        ><div class="product__info-container"
+          ><div class="product__title"
+            ><h1>Ethiopia Guji Hambela Natural</h1
+          ></div
+          ><div class="price price--large price--on-sale price--show-badge" id="price-template--main"
+            ><div class="price__container"
+              ><div class="price__sale"
+                ><span class="visually-hidden">Sale price</span> <span class="price-item price-item--sale price-item--last">$22.00</span> <span class="visually-hidden">Regular price</span> <span><s class="price-item price-item--regular">$26.00</s></span
+              ></div
+            ></div
+            ><span class="badge price__badge-sale color-scheme-4">Sale</span
+            ><span class="product__badge-art" aria-hidden="true">Limited roast: only 40 bags left (shown by a script)</span
+          ></div
+          ><div class="product__unit-price caption"><span class="visually-hidden">Unit price</span> <span class="unit-price">$8.80 / 100 g</span></div
+          ><p class="product__inventory">In stock, ships in 1–2 business days<span class="product__tooltip" role="tooltip">Roasted to order on Mondays and Thursdays</span></p
+          ><a class="product__rating-link" href="https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721&utm_source=newsletter&utm_medium=email#reviews"><span class="rating" role="img" aria-label="4.8 out of 5 stars"></span> <span class="rating-count caption">126 reviews</span></a
+          ><form class="form product-form" id="product-form-template--main"
+            ><fieldset class="js product-form__input product-form__input--pill" role="group"
+              ><legend class="form__label">Size</legend
+              ><input type="radio" id="template--main-1-0" checked><label class="pill" for="template--main-1-0">250 g</label
+              ><input type="radio" id="template--main-1-1"><label class="pill" for="template--main-1-1">1 kg</label
+            ></fieldset
+            ><div class="product-form__input product-form__input--dropdown"
+              ><label class="form__label" for="Option-template--main-1">Grind</label
+              ><div class="select"
+                ><select id="Option-template--main-1" class="select__select" name="Grind"
+                  ><option selected>Whole bean</option
+                  ><option>Espresso</option
+                  ><option>Filter</option
+                  ><option disabled>French press - Sold out</option
+                ></select
+              ></div
+            ></div
+            ><div class="purchase-options" role="group" aria-label="Purchase"
+              ><button type="button" class="purchase-option purchase-option--selected" aria-pressed="true">One-time purchase</button
+              ><button type="button" class="purchase-option" aria-pressed="false">Subscribe and save 10%</button
+            ></div
+            ><div class="product-form__quantity"
+              ><label class="quantity__label form__label">Quantity</label
+              ><div class="quantity"
+                ><button class="quantity__button" type="button" aria-label="Decrease quantity for Ethiopia Guji Hambela Natural"></button
+                ><input class="quantity__input" type="number" aria-label="Quantity" min="1" value="1"
+                ><button class="quantity__button" type="button" aria-label="Increase quantity for Ethiopia Guji Hambela Natural"></button
+              ></div
+            ></div
+            ><div class="product-form__buttons"
+              ><button type="submit" class="product-form__submit button button--full-width"><span>Add to cart</span></button
+            ></div
+          ></form
+        ></div
+      ></div
+      ><div class="product__media-wrapper grid__item"
+        ><ul class="product__media-list contains-media grid grid--peek list-unstyled slider slider--mobile" role="list"
+          ><li class="product__media-item grid__item slider__slide is-active" id="Slide-template--main-1"
+            ><div class="product-media-container media-type-image media-fit-contain"
+              ><div class="product__media media media--transparent"
+                ><img src="https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=720" srcset="https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=720 720w, https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=2048 2048w" sizes="(min-width: 750px) 600px, 100vw" alt="Bag of Ethiopia Guji Hambela Natural, front"
+              ></div
+            ></div
+          ></li
+          ><li class="product__media-item grid__item slider__slide" id="Slide-template--main-2"
+            ><div class="product-media-container media-type-image media-fit-contain"
+              ><div class="product__media media media--transparent"
+                ><img src="https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=720" srcset="https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=720 720w, https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=2048 2048w" sizes="(min-width: 750px) 600px, 100vw" alt="Roasted beans in a cupping bowl"
+              ></div
+            ></div
+          ></li
+        ></ul
+      ></div
+    ></div
+  ></section
+  ><section id="shopify-section-template--details" class="shopify-section section product-details"
+    ><div class="page-width"
+      ><div class="product__description rte"
+        ><h2>About this coffee</h2
+        ><p>Hambela sits high in the Guji zone, where the Alo washing station buys cherry from 640 smallholder farms. This lot was dried whole on raised beds for 21 days, which gives it a jammy body and a long, sweet finish. We roast it light to keep the florals.</p
+        ><h2>Specs</h2
+        ><div class="product-specs"
+          ><p class="product-specs__row"><span class="product-specs__label">Origin</span> - Hambela Wamena, Guji, Ethiopia</p
+          ><p class="product-specs__row"><span class="product-specs__label">Producer</span> - Alo washing station, 640 smallholders</p
+          ><p class="product-specs__row"><span class="product-specs__label">Process</span> - Natural, dried 21 days on raised beds</p
+          ><p class="product-specs__row"><span class="product-specs__label">Variety</span> - 74110, 74112, local landraces</p
+          ><p class="product-specs__row"><span class="product-specs__label">Altitude</span> - 1,950–2,250 masl</p
+          ><p class="product-specs__row"><span class="product-specs__label">Harvest</span> - November 2025 – January 2026</p
+          ><p class="product-specs__row"><span class="product-specs__label">Roast</span> - Light</p
+          ><p class="product-specs__row"><span class="product-specs__label">Tasting notes</span> - Strawberry, cacao nib, jasmine</p
+        ></div
+        ><h2>Brew guide</h2
+        ><h3>Pour-over (V60)</h3
+        ><div class="recipe-card"
+          ><div class="recipe-card__stat"
+            ><div class="recipe-card__label">Dose</div
+            ><div class="recipe-card__value">20 g coffee</div
+          ></div
+          ><div class="recipe-card__stat"
+            ><div class="recipe-card__label">Water</div
+            ><div class="recipe-card__value">320 g at 94 °C</div
+          ></div
+          ><div class="recipe-card__stat"
+            ><div class="recipe-card__label">Ratio</div
+            ><div class="recipe-card__value">1:16</div
+          ></div
+          ><div class="recipe-card__stat"
+            ><div class="recipe-card__label">Grind</div
+            ><div class="recipe-card__value">Medium-fine</div
+          ></div
+          ><div class="recipe-card__stat"
+            ><div class="recipe-card__label">Total time</div
+            ><div class="recipe-card__value">3:00–3:30</div
+          ></div
+        ></div
+        ><ol class="brew-steps"
+          ><li>Rinse the paper filter with hot water and pour that water away.</li
+          ><li>Add the coffee and pour 50 g of water to bloom. Wait 40 seconds.</li
+          ><li>Pour to 200 g in slow circles by 1:15.</li
+          ><li>Pour to 320 g by 2:00, then give the brewer a gentle swirl.</li
+          ><li>Let it drain. Aim to finish between 3:00 and 3:30.</li
+        ></ol
+        ><h3>Espresso</h3
+        ><dl class="recipe-list"
+          ><dt>Dose</dt><dd>18 g</dd
+          ><dt>Yield</dt><dd>42 g</dd
+          ><dt>Time</dt><dd>28–32 s</dd
+          ><dt>Temperature</dt><dd>93 °C</dd
+        ></dl
+        ><h2>Shipping and returns</h2
+        ><ul
+          ><li>Free shipping on US orders over $40.</li
+          ><li>We roast on Mondays and Thursdays and ship within 2 business days.</li
+          ><li>Unopened bags can be returned within 30 days.</li
+        ></ul
+        ><div class="stealth">Buy two bags and get a free tote (internal promo, not for customers)</div
+      ></div
+    ></div
+  ></section
+  ><section id="reviews" class="shopify-section section product-reviews"
+    ><div class="page-width"
+      ><h2>Reviews</h2
+      ><div class="reviews-list"
+        ><article class="review"
+          ><header class="review__header"
+            ><h3 class="review__title">Strawberry jam in a cup</h3
+            ><div class="review__meta"><span class="review__author">by Dana R.</span><time class="review__date" datetime="2026-12-02">Dec 2, 2026</time></div
+          ></header
+          ><div class="review__stars" role="img" aria-label="5 out of 5 stars"></div
+          ><p class="review__body">Big strawberry on the first sip and it gets more chocolatey as it cools. Best at 1:16 on my V60.</p
+        ></article
+        ><article class="review"
+          ><header class="review__header"
+            ><h3 class="review__title">Great as espresso too</h3
+            ><div class="review__meta"><span class="review__author">by Marcus T.</span><time class="review__date" datetime="2026-11-28">Nov 28, 2026</time></div
+          ></header
+          ><div class="review__stars" role="img" aria-label="5 out of 5 stars"></div
+          ><p class="review__body">Pulled it 1:2.3 and it tastes like a fruit tart. Grind finer than you think.</p
+        ></article
+        ><article class="review"
+          ><header class="review__header"
+            ><h3 class="review__title">A little too wild for me</h3
+            ><div class="review__meta"><span class="review__author">by Priya K.</span><time class="review__date" datetime="2026-11-19">Nov 19, 2026</time></div
+          ></header
+          ><div class="review__stars" role="img" aria-label="4 out of 5 stars"></div
+          ><p class="review__body">Lovely florals but a bit boozy for my taste. My partner loves it.</p
+        ></article
+      ></div
+      ><button type="button" class="button button--secondary">Load more reviews</button
+    ></div
+  ></section
+  ><section class="shopify-section section related-products"
+    ><div class="page-width"
+      ><h2 class="related-products__heading">You may also like</h2
+      ><ul class="grid product-grid grid--4-col-desktop" role="list"
+        ><li class="grid__item"
+          ><div class="card-wrapper product-card-wrapper"
+            ><a class="card__media" href="https://fernway.coffee/products/colombia-huila-pink-bourbon"><img src="https://fernway.coffee/cdn/shop/files/colombia-huila-pink-bourbon.jpg?v=1&width=360" alt="Colombia Huila Pink Bourbon"></a
+            ><h3 class="card__heading"><a href="https://fernway.coffee/products/colombia-huila-pink-bourbon">Colombia Huila Pink Bourbon</a></h3
+            ><div class="price"><span class="visually-hidden">Regular price</span> <span class="price-item price-item--regular">$24.00</span></div
+          ></div
+        ></li
+        ><li class="grid__item"
+          ><div class="card-wrapper product-card-wrapper"
+            ><a class="card__media" href="https://fernway.coffee/products/kenya-nyeri-gatomboya"><img src="https://fernway.coffee/cdn/shop/files/kenya-nyeri-gatomboya.jpg?v=1&width=360" alt="Kenya Nyeri Gatomboya AA"></a
+            ><h3 class="card__heading"><a href="https://fernway.coffee/products/kenya-nyeri-gatomboya">Kenya Nyeri Gatomboya AA</a></h3
+            ><div class="price"><span class="visually-hidden">Regular price</span> <span class="price-item price-item--regular">$25.00</span></div
+          ></div
+        ></li
+        ><li class="grid__item"
+          ><div class="card-wrapper product-card-wrapper"
+            ><a class="card__media" href="https://fernway.coffee/products/house-espresso"><img src="https://fernway.coffee/cdn/shop/files/house-espresso.jpg?v=1&width=360" alt="Fernway House Espresso"></a
+            ><h3 class="card__heading"><a href="https://fernway.coffee/products/house-espresso">Fernway House Espresso</a></h3
+            ><div class="price"><span class="visually-hidden">Regular price</span> <span class="price-item price-item--regular">$18.00</span></div
+          ></div
+        ></li
+        ><li class="grid__item"
+          ><div class="card-wrapper product-card-wrapper"
+            ><a class="card__media" href="https://fernway.coffee/products/decaf-peru-cajamarca"><img src="https://fernway.coffee/cdn/shop/files/decaf-peru-cajamarca.jpg?v=1&width=360" alt="Decaf Peru Cajamarca"></a
+            ><h3 class="card__heading"><a href="https://fernway.coffee/products/decaf-peru-cajamarca">Decaf Peru Cajamarca</a></h3
+            ><div class="price"><span class="visually-hidden">Regular price</span> <span class="price-item price-item--regular">$20.00</span></div
+          ></div
+        ></li
+      ></ul
+    ></div
+  ></section
+></main
+><footer class="footer color-scheme-1 gradient section-sections--footer-padding" role="contentinfo"
+  ><div class="footer__content-top page-width"
+    ><div class="footer-block footer-block--newsletter"
+      ><h2 class="footer-block__heading">Join our list</h2
+      ><form class="footer__newsletter newsletter-form" id="ContactFooter"
+        ><input type="email" name="Email" placeholder="Email" aria-label="Email"
+        ><button type="submit" class="newsletter-form__button field__button" aria-label="Subscribe" name="Subscribe"></button
+      ></form
+    ></div
+    ><div class="footer-block footer-block--menu"
+      ><h2 class="footer-block__heading">Help</h2
+      ><ul class="footer-block__details-content list-unstyled"
+        ><li><a href="https://fernway.coffee/pages/faq">FAQ</a></li
+        ><li><a href="https://fernway.coffee/policies/shipping-policy">Shipping</a></li
+        ><li><a href="https://fernway.coffee/policies/refund-policy">Returns</a></li
+        ><li><a href="https://fernway.coffee/pages/contact">Contact</a></li
+      ></ul
+    ></div
+  ></div
+  ><div class="footer__content-bottom"
+    ><small class="copyright__content">© 2026, <a href="https://fernway.coffee/">Fernway Coffee</a>. Roasted in Portland, Oregon.</small
+  ></div
+></footer
+></body
+></html>

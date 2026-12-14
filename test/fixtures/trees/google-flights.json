@@ -1,0 +1,4644 @@
+[
+ {
+  "key": "0",
+  "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhooEgoyMDI3LTAxLTEwagwIAhIIL20vMDJfMjhyDAgCEggvbS8wNHZtcBoAQAFIAXABggELCP___________wGYAQI&gclid=EAIaIQobChMI8x&utm_campaign=winter",
+  "top": true,
+  "meta": {
+   "title": "New York to Mumbai | Google Flights",
+   "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhooEgoyMDI3LTAxLTEwagwIAhIIL20vMDJfMjhyDAgCEggvbS8wNHZtcBoAQAFIAXABggELCP___________wGYAQI&gclid=EAIaIQobChMI8x&utm_campaign=winter",
+   "meta": {
+    "description": "Find the best flights fast, track prices, and book with confidence.",
+    "og:site_name": "Google Flights",
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "attrs": {
+    "class": "gb_Ve"
+   },
+   "kids": [
+    {
+     "tag": "header",
+     "ref": 1,
+     "role": "banner",
+     "fixed": true,
+     "box": [
+      0,
+      0,
+      1280,
+      64
+     ],
+     "attrs": {
+      "class": "gb_Ia gb_8a gb_Za"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 2,
+       "display": "flex",
+       "attrs": {
+        "class": "gb_Ld gb_Pd"
+       },
+       "kids": [
+        {
+         "tag": "a",
+         "ref": 3,
+         "name": "Google",
+         "attrs": {
+          "class": "gb_6d",
+          "href": "https://www.google.com/travel/"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 4,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 5,
+             "text": "Travel"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "nav",
+         "ref": 6,
+         "name": "Travel",
+         "role": "navigation",
+         "display": "flex",
+         "attrs": {
+          "class": "gb_Pc"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 7,
+           "attrs": {
+            "href": "https://www.google.com/travel/explore"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 8,
+             "text": "Explore"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "a",
+           "ref": 9,
+           "attrs": {
+            "href": "https://www.google.com/travel/flights",
+            "aria-current": "page"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 10,
+             "text": "Flights"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "a",
+           "ref": 11,
+           "attrs": {
+            "href": "https://www.google.com/travel/search"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 12,
+             "text": "Hotels"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "a",
+           "ref": 13,
+           "attrs": {
+            "href": "https://www.google.com/travel/search?ts=CAEaHBIaEhQKBwjqDxABGAoSBwjqDxABGBEYBzIECAAQAA"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 14,
+             "text": "Vacation rentals"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "a",
+         "ref": 15,
+         "attrs": {
+          "class": "gb_Ea gb_od",
+          "href": "https://accounts.google.com/ServiceLogin"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 16,
+           "text": "Sign in"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "div",
+     "ref": 17,
+     "role": "search",
+     "name": "Flight search",
+     "box": [
+      0,
+      80,
+      1280,
+      160
+     ],
+     "attrs": {
+      "class": "Ma6Kgb"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 18,
+       "display": "flex",
+       "box": [
+        120,
+        96,
+        1040,
+        40
+       ],
+       "attrs": {
+        "class": "RLVa8 GeHXyb"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 19,
+         "role": "combobox",
+         "name": "Trip",
+         "box": [
+          120,
+          96,
+          120,
+          40
+         ],
+         "attrs": {
+          "class": "VfPpkd-TkwUic",
+          "aria-expanded": "false"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 20,
+           "attrs": {
+            "class": "VfPpkd-uusGie-fmcmS"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 21,
+             "text": "One way"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 22,
+         "role": "combobox",
+         "name": "Passengers",
+         "box": [
+          250,
+          96,
+          80,
+          40
+         ],
+         "attrs": {
+          "class": "VfPpkd-TkwUic",
+          "aria-expanded": "false"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 23,
+           "attrs": {
+            "class": "VfPpkd-uusGie-fmcmS"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 24,
+             "text": "1"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 25,
+         "role": "radiogroup",
+         "name": "Class",
+         "display": "flex",
+         "box": [
+          340,
+          96,
+          420,
+          40
+         ],
+         "attrs": {
+          "class": "zQ0aEc"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 26,
+           "role": "radio",
+           "attrs": {
+            "class": "zDA5kc",
+            "aria-checked": "true"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 27,
+             "text": "Economy"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 28,
+           "role": "radio",
+           "attrs": {
+            "class": "zDA5kc",
+            "aria-checked": "false"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 29,
+             "text": "Premium economy"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 30,
+           "role": "radio",
+           "attrs": {
+            "class": "zDA5kc",
+            "aria-checked": "false"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 31,
+             "text": "Business"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 32,
+           "role": "radio",
+           "attrs": {
+            "class": "zDA5kc",
+            "aria-checked": "false"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 33,
+             "text": "First"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "ref": 34,
+       "display": "flex",
+       "box": [
+        120,
+        150,
+        1040,
+        56
+       ],
+       "attrs": {
+        "class": "cQnuXe k0gFV"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 35,
+         "attrs": {
+          "class": "e5F5td BGeFcf"
+         },
+         "kids": [
+          {
+           "tag": "input",
+           "ref": 36,
+           "name": "Where from?",
+           "role": "combobox",
+           "form": {
+            "kind": "text",
+            "value": "New York"
+           },
+           "attrs": {
+            "class": "II2One j0Ppje zmMKJ LbIaRd",
+            "type": "text"
+           },
+           "display": "inline-block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 37,
+         "name": "Swap origin and destination.",
+         "attrs": {
+          "class": "VfPpkd-Bz112c-LgbsSe",
+          "type": "button"
+         },
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 38,
+         "attrs": {
+          "class": "e5F5td vxNK6d"
+         },
+         "kids": [
+          {
+           "tag": "input",
+           "ref": 39,
+           "name": "Where to?",
+           "role": "combobox",
+           "form": {
+            "kind": "text",
+            "value": "Mumbai"
+           },
+           "attrs": {
+            "class": "II2One j0Ppje zmMKJ LbIaRd",
+            "type": "text"
+           },
+           "display": "inline-block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 40,
+         "attrs": {
+          "class": "GYgkab YICvqf kStSsc"
+         },
+         "kids": [
+          {
+           "tag": "input",
+           "ref": 41,
+           "name": "Departure",
+           "form": {
+            "kind": "text",
+            "value": "Sat, Jan 10"
+           },
+           "attrs": {
+            "class": "TP4Lpb eoY5cb j0Ppje",
+            "type": "text"
+           },
+           "display": "inline-block"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      },
+      {
+       "tag": "button",
+       "ref": 42,
+       "name": "Search",
+       "attrs": {
+        "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-k8QpJ",
+        "type": "button"
+       },
+       "kids": [
+        {
+         "tag": "span",
+         "ref": 43,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 44,
+           "text": "Search"
+          }
+         ],
+         "display": "inline"
+        }
+       ],
+       "display": "inline-block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "main",
+     "ref": 45,
+     "role": "main",
+     "box": [
+      0,
+      240,
+      1280,
+      1400
+     ],
+     "attrs": {
+      "class": "gws-flights__main"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 46,
+       "display": "flex",
+       "box": [
+        120,
+        256,
+        1040,
+        40
+       ],
+       "attrs": {
+        "class": "zISZ5c"
+       },
+       "kids": [
+        {
+         "tag": "button",
+         "ref": 47,
+         "name": "Stops, Not selected",
+         "attrs": {
+          "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 48,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 49,
+             "text": "Stops"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 50,
+         "name": "Airlines, Not selected",
+         "attrs": {
+          "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 51,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 52,
+             "text": "Airlines"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 53,
+         "name": "Bags, Not selected",
+         "attrs": {
+          "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 54,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 55,
+             "text": "Bags"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 56,
+         "name": "Price, Not selected",
+         "attrs": {
+          "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 57,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 58,
+             "text": "Price"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 59,
+         "name": "Times, Not selected",
+         "attrs": {
+          "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 60,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 61,
+             "text": "Times"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 62,
+         "name": "Emissions, Not selected",
+         "attrs": {
+          "class": "VfPpkd-LgbsSe VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 63,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 64,
+             "text": "Emissions"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 65,
+         "attrs": {
+          "class": "VfPpkd-LgbsSe",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "span",
+           "ref": 66,
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 67,
+             "text": "All filters"
+            }
+           ],
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "ref": 68,
+       "box": [
+        120,
+        312,
+        1040,
+        24
+       ],
+       "attrs": {
+        "class": "frOi8 AdWm1c fVSoi"
+       },
+       "kids": [
+        {
+         "tag": "span",
+         "ref": 69,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 70,
+           "text": "Prices are currently "
+          },
+          {
+           "tag": "span",
+           "ref": 71,
+           "font": {
+            "size": 16,
+            "weight": 600
+           },
+           "attrs": {
+            "class": "gOatQ"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 72,
+             "text": "typical"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 73,
+           "text": " for your search."
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "#text",
+         "ref": 74,
+         "text": " "
+        },
+        {
+         "tag": "span",
+         "ref": 75,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 76,
+           "text": "Flights like this usually cost $850–$1,350."
+          }
+         ],
+         "display": "inline"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 77,
+       "box": [
+        120,
+        344,
+        1040,
+        140
+       ],
+       "attrs": {
+        "class": "Rk10dc"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 78,
+         "display": "flex",
+         "attrs": {
+          "class": "ixdbse"
+         },
+         "kids": [
+          {
+           "tag": "button",
+           "ref": 79,
+           "attrs": {
+            "type": "button",
+            "class": "VfPpkd-LgbsSe"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 80,
+             "text": "Date grid"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "button",
+           "ref": 81,
+           "attrs": {
+            "type": "button",
+            "class": "VfPpkd-LgbsSe"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 82,
+             "text": "Price graph"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "canvas",
+         "ref": 83,
+         "box": [
+          340,
+          380,
+          600,
+          100
+         ],
+         "attrs": {
+          "class": "TjZBkd",
+          "width": "600",
+          "height": "100"
+         },
+         "display": "inline"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 84,
+       "box": [
+        120,
+        500,
+        1040,
+        520
+       ],
+       "attrs": {
+        "class": "zISZ5c QB2Jof"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 85,
+         "font": {
+          "size": 22,
+          "weight": 400
+         },
+         "attrs": {
+          "class": "zBTtmb ZSxxwc"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 86,
+           "text": "Top departing flights"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 87,
+         "display": "flex",
+         "box": [
+          120,
+          532,
+          1040,
+          20
+         ],
+         "attrs": {
+          "class": "m8WDmb"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 88,
+           "box": [
+            120,
+            532,
+            270,
+            20
+           ],
+           "attrs": {
+            "class": "pmHsUc"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 89,
+             "text": "Ranked based on price and convenience."
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 90,
+           "box": [
+            396,
+            532,
+            340,
+            20
+           ],
+           "attrs": {
+            "class": "ofW3ue"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 91,
+             "text": "Prices include required taxes + fees for 1 adult."
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "ul",
+         "ref": 92,
+         "role": "list",
+         "attrs": {
+          "class": "Rk10dc"
+         },
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 93,
+           "box": [
+            24,
+            560,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 94,
+             "box": [
+              24,
+              560,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 95,
+               "display": "flex",
+               "box": [
+                24,
+                560,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 96,
+                 "box": [
+                  40,
+                  588,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 97,
+                   "box": [
+                    40,
+                    588,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/EM.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 98,
+                 "box": [
+                  100,
+                  578,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 99,
+                   "box": [
+                    100,
+                    578,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 100,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 101,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 102,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 103,
+                           "text": "5:30 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 104,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 105,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 106,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 107,
+                           "text": "10:35 PM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 108,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 109,
+                             "text": "+1"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 110,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    606,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 111,
+                     "box": [
+                      100,
+                      606,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 112,
+                       "text": "Emirates"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 113,
+                 "box": [
+                  380,
+                  578,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 114,
+                   "box": [
+                    380,
+                    578,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 115,
+                     "text": "18 hr 35 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 116,
+                   "box": [
+                    380,
+                    606,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 117,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 118,
+                       "text": "JFK"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 119,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 120,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 121,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 122,
+                 "box": [
+                  540,
+                  578,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 123,
+                   "box": [
+                    540,
+                    578,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 124,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 125,
+                       "text": "1 stop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 126,
+                   "box": [
+                    540,
+                    606,
+                    160,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 127,
+                     "text": "2 hr 30 min DXB"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 128,
+                 "box": [
+                  720,
+                  578,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 129,
+                   "box": [
+                    720,
+                    578,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 130,
+                     "text": "948 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 131,
+                 "box": [
+                  900,
+                  578,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 132,
+                   "box": [
+                    900,
+                    578,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 133,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 134,
+                       "text": "$989"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 135,
+                 "box": [
+                  1060,
+                  590,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 136,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 137,
+           "box": [
+            24,
+            660,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 138,
+             "box": [
+              24,
+              660,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 139,
+               "display": "flex",
+               "box": [
+                24,
+                660,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 140,
+                 "box": [
+                  40,
+                  688,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 141,
+                   "box": [
+                    40,
+                    688,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 142,
+                 "box": [
+                  100,
+                  678,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 143,
+                   "box": [
+                    100,
+                    678,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 144,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 145,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 146,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 147,
+                           "text": "8:45 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 148,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 149,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 150,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 151,
+                           "text": "11:05 PM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 152,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 153,
+                             "text": "+1"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 154,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    706,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 155,
+                     "box": [
+                      100,
+                      706,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 156,
+                       "text": "Air India"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 157,
+                 "box": [
+                  380,
+                  678,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 158,
+                   "box": [
+                    380,
+                    678,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 159,
+                     "text": "15 hr 50 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 160,
+                   "box": [
+                    380,
+                    706,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 161,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 162,
+                       "text": "JFK"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 163,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 164,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 165,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 166,
+                 "box": [
+                  540,
+                  678,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 167,
+                   "box": [
+                    540,
+                    678,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 168,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 169,
+                       "text": "Nonstop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 170,
+                 "box": [
+                  720,
+                  678,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 171,
+                   "box": [
+                    720,
+                    678,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 172,
+                     "text": "845 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 173,
+                 "box": [
+                  900,
+                  678,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 174,
+                   "box": [
+                    900,
+                    678,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 175,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 176,
+                       "text": "$1,312"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 177,
+                   "box": [
+                    900,
+                    706,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "N872Rd sSHqwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 178,
+                     "text": "89,000 pts"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 179,
+                 "box": [
+                  1060,
+                  690,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 180,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 181,
+           "box": [
+            24,
+            760,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 182,
+             "box": [
+              24,
+              760,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 183,
+               "display": "flex",
+               "box": [
+                24,
+                760,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 184,
+                 "box": [
+                  40,
+                  788,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 185,
+                   "box": [
+                    40,
+                    788,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/UN.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 186,
+                 "box": [
+                  100,
+                  778,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 187,
+                   "box": [
+                    100,
+                    778,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 188,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 189,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 190,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 191,
+                           "text": "10:10 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 192,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 193,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 194,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 195,
+                           "text": "11:55 PM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 196,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 197,
+                             "text": "+1"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 198,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    806,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 199,
+                     "box": [
+                      100,
+                      806,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 200,
+                       "text": "United"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 201,
+                 "box": [
+                  380,
+                  778,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 202,
+                   "box": [
+                    380,
+                    778,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 203,
+                     "text": "15 hr 15 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 204,
+                   "box": [
+                    380,
+                    806,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 205,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 206,
+                       "text": "EWR"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 207,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 208,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 209,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 210,
+                 "box": [
+                  540,
+                  778,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 211,
+                   "box": [
+                    540,
+                    778,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 212,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 213,
+                       "text": "Nonstop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 214,
+                 "box": [
+                  720,
+                  778,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 215,
+                   "box": [
+                    720,
+                    778,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 216,
+                     "text": "820 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 217,
+                 "box": [
+                  900,
+                  778,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 218,
+                   "box": [
+                    900,
+                    778,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 219,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 220,
+                       "text": "$1,276"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 221,
+                   "box": [
+                    900,
+                    806,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "N872Rd sSHqwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 222,
+                     "text": "82,500 pts"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 223,
+                 "box": [
+                  1060,
+                  790,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 224,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 225,
+           "box": [
+            24,
+            860,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 226,
+             "box": [
+              24,
+              860,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 227,
+               "display": "flex",
+               "box": [
+                24,
+                860,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 228,
+                 "box": [
+                  40,
+                  888,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 229,
+                   "box": [
+                    40,
+                    888,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/VI.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 230,
+                 "box": [
+                  100,
+                  878,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 231,
+                   "box": [
+                    100,
+                    878,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 232,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 233,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 234,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 235,
+                           "text": "7:05 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 236,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 237,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 238,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 239,
+                           "text": "6:50 AM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 240,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 241,
+                             "text": "+2"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 242,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    906,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 243,
+                     "box": [
+                      100,
+                      906,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 244,
+                       "text": "Virgin Atlantic"
+                      }
+                     ],
+                     "display": "block"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 245,
+                     "box": [
+                      210,
+                      906,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 246,
+                       "text": "Delta"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 247,
+                 "box": [
+                  380,
+                  878,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 248,
+                   "box": [
+                    380,
+                    878,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 249,
+                     "text": "25 hr 15 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 250,
+                   "box": [
+                    380,
+                    906,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 251,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 252,
+                       "text": "JFK"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 253,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 254,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 255,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 256,
+                 "box": [
+                  540,
+                  878,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 257,
+                   "box": [
+                    540,
+                    878,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 258,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 259,
+                       "text": "1 stop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 260,
+                   "box": [
+                    540,
+                    906,
+                    160,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 261,
+                     "text": "9 hr 20 min LHR"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 262,
+                 "box": [
+                  720,
+                  878,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 263,
+                   "box": [
+                    720,
+                    878,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 264,
+                     "text": "1,104 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 265,
+                 "box": [
+                  900,
+                  878,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 266,
+                   "box": [
+                    900,
+                    878,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 267,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 268,
+                       "text": "$1,148"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 269,
+                   "box": [
+                    900,
+                    906,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "N872Rd sSHqwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 270,
+                     "text": "68,000 pts"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 271,
+                 "box": [
+                  1060,
+                  890,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 272,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 273,
+       "box": [
+        120,
+        1040,
+        1040,
+        400
+       ],
+       "attrs": {
+        "class": "zISZ5c QB2Jof"
+       },
+       "kids": [
+        {
+         "tag": "h2",
+         "ref": 274,
+         "font": {
+          "size": 22,
+          "weight": 400
+         },
+         "attrs": {
+          "class": "zBTtmb ZSxxwc"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 275,
+           "text": "Other departing flights"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "ul",
+         "ref": 276,
+         "role": "list",
+         "attrs": {
+          "class": "Rk10dc"
+         },
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 277,
+           "box": [
+            24,
+            1080,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 278,
+             "box": [
+              24,
+              1080,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 279,
+               "display": "flex",
+               "box": [
+                24,
+                1080,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 280,
+                 "box": [
+                  40,
+                  1108,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 281,
+                   "box": [
+                    40,
+                    1108,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/QA.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 282,
+                 "box": [
+                  100,
+                  1098,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 283,
+                   "box": [
+                    100,
+                    1098,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 284,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 285,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 286,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 287,
+                           "text": "11:00 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 288,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 289,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 290,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 291,
+                           "text": "3:40 AM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 292,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 293,
+                             "text": "+2"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 294,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    1126,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 295,
+                     "box": [
+                      100,
+                      1126,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 296,
+                       "text": "Qatar Airways"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 297,
+                 "box": [
+                  380,
+                  1098,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 298,
+                   "box": [
+                    380,
+                    1098,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 299,
+                     "text": "18 hr 10 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 300,
+                   "box": [
+                    380,
+                    1126,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 301,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 302,
+                       "text": "JFK"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 303,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 304,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 305,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 306,
+                 "box": [
+                  540,
+                  1098,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 307,
+                   "box": [
+                    540,
+                    1098,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 308,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 309,
+                       "text": "1 stop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 310,
+                   "box": [
+                    540,
+                    1126,
+                    160,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 311,
+                     "text": "2 hr 10 min DOH"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 312,
+                 "box": [
+                  720,
+                  1098,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 313,
+                   "box": [
+                    720,
+                    1098,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 314,
+                     "text": "912 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 315,
+                 "box": [
+                  900,
+                  1098,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 316,
+                   "box": [
+                    900,
+                    1098,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 317,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 318,
+                       "text": "$942"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 319,
+                 "box": [
+                  1060,
+                  1110,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 320,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 321,
+           "box": [
+            24,
+            1180,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 322,
+             "box": [
+              24,
+              1180,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 323,
+               "display": "flex",
+               "box": [
+                24,
+                1180,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 324,
+                 "box": [
+                  40,
+                  1208,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 325,
+                   "box": [
+                    40,
+                    1208,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/LU.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 326,
+                 "box": [
+                  100,
+                  1198,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 327,
+                   "box": [
+                    100,
+                    1198,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 328,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 329,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 330,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 331,
+                           "text": "9:55 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 332,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 333,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 334,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 335,
+                           "text": "4:15 AM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 336,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 337,
+                             "text": "+2"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 338,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    1226,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 339,
+                     "box": [
+                      100,
+                      1226,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 340,
+                       "text": "Lufthansa"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 341,
+                 "box": [
+                  380,
+                  1198,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 342,
+                   "box": [
+                    380,
+                    1198,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 343,
+                     "text": "19 hr 50 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 344,
+                   "box": [
+                    380,
+                    1226,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 345,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 346,
+                       "text": "JFK"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 347,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 348,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 349,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 350,
+                 "box": [
+                  540,
+                  1198,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 351,
+                   "box": [
+                    540,
+                    1198,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 352,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 353,
+                       "text": "1 stop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 354,
+                   "box": [
+                    540,
+                    1226,
+                    160,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 355,
+                     "text": "3 hr 25 min FRA"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 356,
+                 "box": [
+                  720,
+                  1198,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 357,
+                   "box": [
+                    720,
+                    1198,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 358,
+                     "text": "1,020 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 359,
+                 "box": [
+                  900,
+                  1198,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 360,
+                   "box": [
+                    900,
+                    1198,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 361,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 362,
+                       "text": "$1,034"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 363,
+                 "box": [
+                  1060,
+                  1210,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 364,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 365,
+           "box": [
+            24,
+            1280,
+            1100,
+            92
+           ],
+           "attrs": {
+            "class": "pIav2d"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 366,
+             "box": [
+              24,
+              1280,
+              1100,
+              92
+             ],
+             "attrs": {
+              "class": "JMc5Xc"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 367,
+               "display": "flex",
+               "box": [
+                24,
+                1280,
+                1100,
+                92
+               ],
+               "attrs": {
+                "class": "yR1fYc"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 368,
+                 "box": [
+                  40,
+                  1308,
+                  35,
+                  35
+                 ],
+                 "attrs": {
+                  "class": "mxvQLc ZVk93d"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 369,
+                   "box": [
+                    40,
+                    1308,
+                    35,
+                    35
+                   ],
+                   "attrs": {
+                    "class": "EbY4Pc",
+                    "src": "https://www.gstatic.com/flights/airline_logos/70px/BR.png",
+                    "alt": ""
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 370,
+                 "box": [
+                  100,
+                  1298,
+                  260,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ir0Voe"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 371,
+                   "box": [
+                    100,
+                    1298,
+                    260,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "zxVSec YMlIz tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 372,
+                     "attrs": {
+                      "class": "mv1WYe"
+                     },
+                     "kids": [
+                      {
+                       "tag": "span",
+                       "ref": 373,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 374,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 375,
+                           "text": "6:20 PM"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      },
+                      {
+                       "tag": "#text",
+                       "ref": 376,
+                       "text": " – "
+                      },
+                      {
+                       "tag": "span",
+                       "ref": 377,
+                       "kids": [
+                        {
+                         "tag": "span",
+                         "ref": 378,
+                         "kids": [
+                          {
+                           "tag": "#text",
+                           "ref": 379,
+                           "text": "3:35 AM"
+                          },
+                          {
+                           "tag": "span",
+                           "ref": 380,
+                           "font": {
+                            "size": 11,
+                            "weight": 400
+                           },
+                           "attrs": {
+                            "class": "bOzv6"
+                           },
+                           "kids": [
+                            {
+                             "tag": "#text",
+                             "ref": 381,
+                             "text": "+2"
+                            }
+                           ],
+                           "display": "inline"
+                          }
+                         ],
+                         "display": "inline"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 382,
+                   "display": "flex",
+                   "box": [
+                    100,
+                    1326,
+                    260,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 383,
+                     "box": [
+                      100,
+                      1326,
+                      100,
+                      20
+                     ],
+                     "attrs": {
+                      "class": "h1fkLb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 384,
+                       "text": "British Airways"
+                      }
+                     ],
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 385,
+                 "box": [
+                  380,
+                  1298,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "Ak5kof"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 386,
+                   "box": [
+                    380,
+                    1298,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "gvkrdb AdWm1c tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 387,
+                     "text": "22 hr 45 min"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 388,
+                   "box": [
+                    380,
+                    1326,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "PTuQse sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 389,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 390,
+                       "text": "JFK"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 391,
+                     "text": "–"
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 392,
+                     "attrs": {
+                      "class": "eoY5cb"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 393,
+                       "text": "BOM"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 394,
+                 "box": [
+                  540,
+                  1298,
+                  160,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "BbR8Ec"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 395,
+                   "box": [
+                    540,
+                    1298,
+                    160,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "EfT7Ae AdWm1c tPgKwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 396,
+                     "attrs": {
+                      "class": "ogfYpf"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 397,
+                       "text": "1 stop"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 398,
+                   "box": [
+                    540,
+                    1326,
+                    160,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "sSHqwe tPgKwe ogfYpf"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 399,
+                     "text": "6 hr 50 min LHR"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 400,
+                 "box": [
+                  720,
+                  1298,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "y0NSEe V1iAHe tPgKwe ogfYpf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 401,
+                   "box": [
+                    720,
+                    1298,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "O7CXue"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 402,
+                     "text": "1,066 kg CO2e"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 403,
+                 "box": [
+                  900,
+                  1298,
+                  140,
+                  56
+                 ],
+                 "attrs": {
+                  "class": "U3gSDe ETvUZc"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 404,
+                   "box": [
+                    900,
+                    1298,
+                    140,
+                    24
+                   ],
+                   "attrs": {
+                    "class": "FpEdX"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 405,
+                     "attrs": {
+                      "data-gs": "CjRIa",
+                      "class": "YMlIz FpEdX"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 406,
+                       "text": "$1,121"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 407,
+                   "box": [
+                    900,
+                    1326,
+                    140,
+                    20
+                   ],
+                   "attrs": {
+                    "class": "N872Rd sSHqwe"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 408,
+                     "text": "74,000 Avios"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 409,
+                 "box": [
+                  1060,
+                  1310,
+                  40,
+                  40
+                 ],
+                 "attrs": {
+                  "class": "vJccne trZjtf"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 410,
+                   "name": "Flight details",
+                   "attrs": {
+                    "class": "VfPpkd-LgbsSe",
+                    "aria-expanded": "false",
+                    "type": "button"
+                   },
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 411,
+         "attrs": {
+          "class": "ZVk93d"
+         },
+         "kids": [
+          {
+           "tag": "button",
+           "ref": 412,
+           "attrs": {
+            "class": "VfPpkd-LgbsSe",
+            "type": "button"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 413,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 414,
+               "text": "View more flights"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "inline-block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "footer",
+     "ref": 415,
+     "role": "contentinfo",
+     "box": [
+      0,
+      1700,
+      1280,
+      120
+     ],
+     "attrs": {
+      "class": "Gsj7nd"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 416,
+       "display": "flex",
+       "attrs": {
+        "class": "xVJnF"
+       },
+       "kids": [
+        {
+         "tag": "button",
+         "ref": 417,
+         "attrs": {
+          "class": "VfPpkd-LgbsSe",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 418,
+           "text": "Language · English (United States)"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 419,
+         "attrs": {
+          "class": "VfPpkd-LgbsSe",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 420,
+           "text": "Location · United States"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 421,
+         "attrs": {
+          "class": "VfPpkd-LgbsSe",
+          "type": "button"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 422,
+           "text": "Currency · USD"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "ref": 423,
+       "display": "flex",
+       "attrs": {
+        "class": "xmvUEd"
+       },
+       "kids": [
+        {
+         "tag": "a",
+         "ref": 424,
+         "attrs": {
+          "href": "https://www.google.com/about/"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 425,
+           "text": "About"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "a",
+         "ref": 426,
+         "attrs": {
+          "href": "https://www.google.com/policies/privacy/"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 427,
+           "text": "Privacy"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "a",
+         "ref": 428,
+         "attrs": {
+          "href": "https://www.google.com/policies/terms/"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 429,
+           "text": "Terms"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 430,
+   "textChars": 1124,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 60000,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

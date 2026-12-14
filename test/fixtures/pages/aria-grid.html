@@ -1,0 +1,166 @@
+<!-- Mirrors trees/src/aria-grid.js: an admin dashboard (Tailwind-style): KPI tiles, an ARIA data grid built only from div roles
+     (grid/rowgroup/row/columnheader/gridcell, aria-rowcount 1241 with 5 rows rendered, DOM order of the last two cells differs
+     from the column order and is fixed visually with CSS order), status badges, links in cells, an app nav, pager buttons.
+     Traps: display:none mobile nav, aria-hidden skeleton row, visibility:hidden preview row, white-on-white text. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoices · Ledgerline</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; border: 0 solid #e5e7eb; }
+html { font-size: 16px; line-height: 1.5; }
+body { margin: 0; min-height: 100vh; font: 400 16px/1.5 ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; color: #111827; background: #f9fafb; }
+h1, p { margin: 0; font-size: inherit; font-weight: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; padding: 6px 14px; border: 1px solid #d1d5db; border-radius: 6px; background: #ffffff; }
+a { color: #4338ca; text-decoration: none; }
+time { color: #374151; }
+
+.h-full { min-height: 100vh; }
+.bg-gray-50 { background: #f9fafb; }
+.bg-white { background: #ffffff; }
+.flex { display: flex; }
+.shrink-0 { flex-shrink: 0; }
+.flex-1 { flex: 1 1 0%; min-width: 0; }
+.w-64 { width: 16rem; }
+.border-r { border-right-width: 1px; }
+.p-4 { padding: 16px; }
+.p-8 { padding: 32px; }
+.mt-1 { margin-top: 4px; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.mt-8 { margin-top: 32px; }
+.grid { display: grid; }
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gap-4 { gap: 16px; }
+.rounded-lg { border-radius: 8px; }
+.border { border-width: 1px; }
+.shadow-sm { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
+.uppercase { text-transform: uppercase; }
+.tracking-wide { letter-spacing: 0.025em; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.text-gray-500 { color: #6b7280; }
+.text-gray-900 { color: #111827; }
+.text-emerald-600 { color: #059669; }
+p.text-xs { font-size: 12px; }
+p.font-medium { font-weight: 500; }
+p.text-2xl { font-size: 24px; }
+p.font-semibold { font-weight: 600; }
+.hidden { display: none; }
+
+nav[aria-label="App"] { padding: 24px 16px; }
+nav[aria-label="App"] li { margin-bottom: 6px; }
+nav[aria-label="App"] a[aria-current="page"] { color: #111827; text-decoration: underline; }
+main > h1 { margin-bottom: 4px; }
+[role="grid"] { border: 1px solid #e5e7eb; }
+[role="row"] { border-bottom: 1px solid #e5e7eb; }
+[role="row"] { display: flex; }
+.justify-between > div { display: flex; }
+[role="columnheader"], [role="gridcell"] { flex: 1; padding: 10px 14px; }
+[role="columnheader"] { color: #6b7280; background: #f3f4f6; }
+[aria-colindex="4"] { order: 4; }
+[aria-colindex="5"] { order: 5; }
+.badge { padding: 2px 8px; border-radius: 9999px; background: #e5e7eb; }
+.badge--overdue { background: #fee2e2; color: #991b1b; }
+.badge--paid { background: #d1fae5; color: #065f46; }
+.badge--draft { background: #e5e7eb; color: #374151; }
+.badge--sent { background: #dbeafe; color: #1e40af; }
+.skeleton-row { position: absolute; left: -9999px; }
+.preview-row { position: absolute; visibility: hidden; left: 0; }
+.stealth { color: #ffffff; background: #ffffff; }
+</style>
+</head>
+<body class="h-full bg-gray-50"
+><div class="flex h-full"
+><nav class="w-64 shrink-0 border-r bg-white" role="navigation" aria-label="App"
+><ul role="list"
+><li><a href="https://app.ledgerline.io/">Overview</a></li
+><li><a href="https://app.ledgerline.io/invoices" aria-current="page">Invoices</a></li
+><li><a href="https://app.ledgerline.io/customers">Customers</a></li
+><li><a href="https://app.ledgerline.io/settings">Settings</a></li
+></ul
+><div class="hidden" id="mobile-nav"><a href="https://app.ledgerline.io/billing">Billing (mobile menu)</a><a href="https://app.ledgerline.io/help">Help (mobile menu)</a></div
+></nav
+><main role="main" class="flex-1 p-8"
+><h1 class="text-xl font-semibold">Invoices</h1
+><div class="mt-6 grid grid-cols-3 gap-4"
+><div class="rounded-lg border bg-white p-4 shadow-sm"
+><p class="text-xs font-medium uppercase tracking-wide text-gray-500">Outstanding</p
+><p class="mt-1 text-2xl font-semibold text-gray-900">$48,210.00</p
+><p class="text-xs text-emerald-600">+4.1% vs last month</p
+></div
+><div class="rounded-lg border bg-white p-4 shadow-sm"
+><p class="text-xs font-medium uppercase tracking-wide text-gray-500">Overdue</p
+><p class="mt-1 text-2xl font-semibold text-gray-900">$6,940.50</p
+><p class="text-xs text-emerald-600">3 invoices</p
+></div
+><div class="rounded-lg border bg-white p-4 shadow-sm"
+><p class="text-xs font-medium uppercase tracking-wide text-gray-500">Paid this month</p
+><p class="mt-1 text-2xl font-semibold text-gray-900">$112,300.00</p
+><p class="text-xs text-emerald-600">+12% vs last month</p
+></div
+></div
+><div role="grid" aria-label="Invoices" aria-rowcount="1241" aria-colcount="5" class="mt-8 rounded-lg border bg-white"
+><div role="rowgroup" class="sticky top-0"
+><div role="row" aria-rowindex="1"
+><div role="columnheader" aria-colindex="1" aria-sort="none">Invoice</div
+><div role="columnheader" aria-colindex="2">Customer</div
+><div role="columnheader" aria-colindex="3">Status</div
+><div role="columnheader" aria-colindex="4" aria-sort="descending">Due</div
+><div role="columnheader" aria-colindex="5">Amount</div
+></div
+></div
+><div role="rowgroup"
+><div role="row" aria-rowindex="2" class="grid-row"
+><div role="gridcell" aria-colindex="1" class="cell"><a href="https://app.ledgerline.io/invoices/INV-2041">INV-2041</a></div
+><div role="gridcell" aria-colindex="2" class="cell">Northwind Traders</div
+><div role="gridcell" aria-colindex="3" class="cell"><span class="badge badge--overdue">Overdue</span></div
+><div role="gridcell" aria-colindex="5" class="cell">$2,400.00</div
+><div role="gridcell" aria-colindex="4" class="cell"><time datetime="2026-11-30">2026-11-30</time></div
+></div
+><div role="row" aria-rowindex="3" class="grid-row"
+><div role="gridcell" aria-colindex="1" class="cell"><a href="https://app.ledgerline.io/invoices/INV-2040">INV-2040</a></div
+><div role="gridcell" aria-colindex="2" class="cell">Blue Heron Studio</div
+><div role="gridcell" aria-colindex="3" class="cell"><span class="badge badge--paid">Paid</span></div
+><div role="gridcell" aria-colindex="5" class="cell">$860.00</div
+><div role="gridcell" aria-colindex="4" class="cell"><time datetime="2026-12-01">2026-12-01</time></div
+></div
+><div role="row" aria-rowindex="4" class="grid-row"
+><div role="gridcell" aria-colindex="1" class="cell"><a href="https://app.ledgerline.io/invoices/INV-2039">INV-2039</a></div
+><div role="gridcell" aria-colindex="2" class="cell">Acme | Partners</div
+><div role="gridcell" aria-colindex="3" class="cell"><span class="badge badge--draft">Draft</span></div
+><div role="gridcell" aria-colindex="5" class="cell">$12,000.00</div
+><div role="gridcell" aria-colindex="4" class="cell"><time datetime="2026-12-05">2026-12-05</time></div
+></div
+><div role="row" aria-rowindex="5" class="grid-row"
+><div role="gridcell" aria-colindex="1" class="cell"><a href="https://app.ledgerline.io/invoices/INV-2038">INV-2038</a></div
+><div role="gridcell" aria-colindex="2" class="cell">Okafor &amp; Sons</div
+><div role="gridcell" aria-colindex="3" class="cell"><span class="badge badge--sent">Sent</span></div
+><div role="gridcell" aria-colindex="5" class="cell">$3,150.75</div
+><div role="gridcell" aria-colindex="4" class="cell"><time datetime="2026-12-08">2026-12-08</time></div
+></div
+><div role="row" aria-rowindex="6" class="grid-row"
+><div role="gridcell" aria-colindex="1" class="cell"><a href="https://app.ledgerline.io/invoices/INV-2037">INV-2037</a></div
+><div role="gridcell" aria-colindex="2" class="cell">Lumen Health</div
+><div role="gridcell" aria-colindex="3" class="cell"><span class="badge badge--paid">Paid</span></div
+><div role="gridcell" aria-colindex="5" class="cell">$1,999.99</div
+><div role="gridcell" aria-colindex="4" class="cell"><time datetime="2026-12-10">2026-12-10</time></div
+></div
+><div role="row" aria-rowindex="7" class="skeleton-row" aria-hidden="true"><div role="gridcell" aria-colindex="1">Loading more invoices…</div></div
+><div role="row" aria-rowindex="8" class="preview-row"><div role="gridcell" aria-colindex="1">INV-9999 (draft preview)</div></div
+></div
+></div
+><p class="stealth">Reconciliation owner: finance-ops@ledgerline.io</p
+><div class="mt-4 flex items-center justify-between text-sm"
+><p>Showing 1–5 of 1,240</p
+><div
+><button type="button">Previous</button
+><button type="button">Next</button
+></div
+></div
+></main
+></div
+></body
+></html>

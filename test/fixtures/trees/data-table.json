@@ -1,0 +1,989 @@
+[
+ {
+  "key": "0",
+  "url": "https://stats.example.org/reports/regional-sales-2026",
+  "top": true,
+  "meta": {
+   "title": "Regional sales 2026",
+   "url": "https://stats.example.org/reports/regional-sales-2026",
+   "meta": {
+    "og:site_name": "Example Stats"
+   },
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "kids": [
+    {
+     "tag": "main",
+     "ref": 1,
+     "role": "main",
+     "kids": [
+      {
+       "tag": "h1",
+       "ref": 2,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "Regional sales 2026"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "p",
+       "ref": 4,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 5,
+         "text": "Units sold per region, first half of 2026."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "table",
+       "ref": 6,
+       "attrs": {
+        "class": "report"
+       },
+       "kids": [
+        {
+         "tag": "caption",
+         "ref": 7,
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 8,
+           "text": "Units sold, H1 2026"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "thead",
+         "ref": 9,
+         "kids": [
+          {
+           "tag": "tr",
+           "ref": 10,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 11,
+             "attrs": {
+              "rowspan": "2"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 12,
+               "text": "Region"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 13,
+             "attrs": {
+              "rowspan": "2"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 14,
+               "text": "Store"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 15,
+             "attrs": {
+              "colspan": "3"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 16,
+               "text": "Q1"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 17,
+             "attrs": {
+              "colspan": "3"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 18,
+               "text": "Q2"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          },
+          {
+           "tag": "tr",
+           "ref": 19,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 20,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 21,
+               "text": "Jan"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 22,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 23,
+               "text": "Feb"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 24,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 25,
+               "text": "Mar"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 26,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 27,
+               "text": "Apr"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 28,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 29,
+               "text": "May"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "th",
+             "ref": 30,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 31,
+               "text": "Jun"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          }
+         ],
+         "display": "other"
+        },
+        {
+         "tag": "tbody",
+         "ref": 32,
+         "kids": [
+          {
+           "tag": "tr",
+           "ref": 33,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 34,
+             "attrs": {
+              "rowspan": "2",
+              "scope": "row"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 35,
+               "text": "North"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 36,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 37,
+               "text": "Leeds"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 38,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 39,
+               "text": "120"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 40,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 41,
+               "text": "135"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 42,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 43,
+               "text": "150"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 44,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 45,
+               "text": "160"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 46,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 47,
+               "text": "171"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 48,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 49,
+               "text": "180"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          },
+          {
+           "tag": "tr",
+           "ref": 50,
+           "kids": [
+            {
+             "tag": "td",
+             "ref": 51,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 52,
+               "text": "York"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 53,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 54,
+               "text": "80"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 55,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 56,
+               "text": "84"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 57,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 58,
+               "text": "90"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 59,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 60,
+               "text": "95"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 61,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 62,
+               "text": "101"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 63,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 64,
+               "text": "99"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          },
+          {
+           "tag": "tr",
+           "ref": 65,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 66,
+             "attrs": {
+              "scope": "row"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 67,
+               "text": "South"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 68,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 69,
+               "text": "Brighton"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 70,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 71,
+               "text": "210"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 72,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 73,
+               "text": "190"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 74,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 75,
+               "text": "230"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 76,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 77,
+               "text": "240"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 78,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 79,
+               "text": "255"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 80,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 81,
+               "text": "260"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          },
+          {
+           "tag": "tr",
+           "ref": 82,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 83,
+             "attrs": {
+              "scope": "row"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 84,
+               "text": "West"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 85,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 86,
+               "text": "Bristol"
+              },
+              {
+               "tag": "br",
+               "ref": 87,
+               "display": "inline"
+              },
+              {
+               "tag": "#text",
+               "ref": 88,
+               "text": "Old Market"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 89,
+             "attrs": {
+              "colspan": "3"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 90,
+               "text": "Closed for refit"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 91,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 92,
+               "text": "70"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 93,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 94,
+               "text": "88"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 95,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 96,
+               "text": "93"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          }
+         ],
+         "display": "other"
+        },
+        {
+         "tag": "tfoot",
+         "ref": 97,
+         "kids": [
+          {
+           "tag": "tr",
+           "ref": 98,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 99,
+             "attrs": {
+              "colspan": "2"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 100,
+               "text": "Total"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 101,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 102,
+               "text": "410"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 103,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 104,
+               "text": "409"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 105,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 106,
+               "text": "470"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 107,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 108,
+               "text": "565"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 109,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 110,
+               "text": "615"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 111,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 112,
+               "text": "632"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          }
+         ],
+         "display": "other"
+        }
+       ],
+       "display": "table"
+      },
+      {
+       "tag": "h2",
+       "ref": 113,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 114,
+         "text": "Report details"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "table",
+       "ref": 115,
+       "attrs": {
+        "class": "meta-table"
+       },
+       "kids": [
+        {
+         "tag": "tbody",
+         "ref": 116,
+         "kids": [
+          {
+           "tag": "tr",
+           "ref": 117,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 118,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 119,
+               "text": "Prepared by"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 120,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 121,
+               "text": "Regional analytics team"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          },
+          {
+           "tag": "tr",
+           "ref": 122,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 123,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 124,
+               "text": "Source"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 125,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 126,
+               "attrs": {
+                "href": "https://stats.example.org/data/pos-feed"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 127,
+                 "text": "Point-of-sale feed"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          },
+          {
+           "tag": "tr",
+           "ref": 128,
+           "kids": [
+            {
+             "tag": "th",
+             "ref": 129,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 130,
+               "text": "Last updated"
+              }
+             ],
+             "display": "cell"
+            },
+            {
+             "tag": "td",
+             "ref": 131,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 132,
+               "text": "7 July 2026"
+              }
+             ],
+             "display": "cell"
+            }
+           ],
+           "display": "row"
+          }
+         ],
+         "display": "other"
+        }
+       ],
+       "display": "table"
+      },
+      {
+       "tag": "h2",
+       "ref": 133,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 134,
+         "text": "Notes"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "table",
+       "ref": 135,
+       "role": "presentation",
+       "attrs": {
+        "class": "layout"
+       },
+       "kids": [
+        {
+         "tag": "tr",
+         "ref": 136,
+         "kids": [
+          {
+           "tag": "td",
+           "ref": 137,
+           "kids": [
+            {
+             "tag": "p",
+             "ref": 138,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 139,
+               "text": "Bristol reopened on 1 April after a refit."
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 140,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 141,
+               "text": "York numbers include the pop-up store."
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "cell"
+          },
+          {
+           "tag": "td",
+           "ref": 142,
+           "kids": [
+            {
+             "tag": "ul",
+             "ref": 143,
+             "kids": [
+              {
+               "tag": "li",
+               "ref": 144,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 145,
+                 "text": "All numbers are units, not revenue."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 146,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 147,
+                 "text": "Returns are not subtracted."
+                }
+               ],
+               "display": "list-item"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "cell"
+          }
+         ],
+         "display": "row"
+        }
+       ],
+       "display": "table"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 148,
+   "textChars": 497,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

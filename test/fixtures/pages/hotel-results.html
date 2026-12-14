@@ -1,0 +1,141 @@
+<!-- Mirrors trees/src/hotel-results.js: hotel search results. Card = image + title link + area + score badge/word/count +
+     amenity list + nightly price + "Free cancellation" perk + availability link; filter sidebar with ticked checkboxes.
+     Traps: display:none sponsored card, aria-hidden "Genius deal" badges, visibility:hidden tooltip, white-on-white text. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lisbon hotels · 2 adults · 12–14 Mar | Staybird</title>
+<meta property="og:site_name" content="Staybird">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; }
+body { margin: 0; font: 400 16px/1.45 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1a1a1a; background: #f2f4f7; }
+h1, h2, h3 { margin: 0; font-size: 1em; font-weight: 400; }
+button, input { font: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+a { color: #0a5bd3; text-decoration: none; }
+img { display: inline-block; vertical-align: top; }
+
+header[role="banner"] { height: 56px; padding: 16px 40px; background: #0b3d91; }
+header[role="banner"] a { color: #ffffff; margin-right: 24px; }
+.sr-layout { display: flex; gap: 40px; max-width: 1240px; margin: 24px auto; padding: 0 20px; align-items: flex-start; }
+.filters { width: 240px; flex: none; padding: 16px; background: #ffffff; border: 1px solid #d5d9e0; border-radius: 8px; }
+.filters h2 { margin-bottom: 12px; font-size: 1em; }
+.filters label { margin-right: 140px; white-space: nowrap; }
+.sr-main { flex: 1; min-width: 0; }
+.sr-main h1 { margin-bottom: 16px; }
+.sr-list { position: relative; }
+.sr-card { position: relative; height: 200px; margin-bottom: 20px; background: #ffffff; border: 1px solid #d5d9e0; border-radius: 8px; overflow: hidden; }
+.sr-card::after { content: ""; display: block; clear: both; }
+.sr-card__media { float: left; width: 240px; height: 200px; }
+.sr-card__media img { width: 240px; height: 200px; background: #cfd6e2; }
+.sr-card__body { float: left; width: 440px; margin-left: 20px; padding-top: 14px; }
+.sr-card__title { margin-bottom: 2px; }
+.sr-card__area { color: #555e6d; }
+.sr-card__score { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+.score-badge { padding: 2px 8px; border-radius: 6px 6px 6px 0; background: #0b3d91; color: #ffffff; }
+.score-count { color: #555e6d; }
+.sr-card__amenities li { display: list-item; float: left; margin-right: 18px; color: #2d5f3a; }
+.sr-card__price { float: right; width: 190px; padding: 14px 14px 0 0; text-align: right; }
+.sr-card__perk { margin: 6px 0; color: #137333; }
+.btn { padding: 8px 14px; border-radius: 6px; background: #0a5bd3; color: #ffffff; }
+.sr-card__genius { position: absolute; top: 8px; left: 8px; padding: 2px 8px; background: #febb02; color: #1a1a1a; font-size: 12px; }
+.sr-card__tip { position: absolute; visibility: hidden; top: 40px; right: 20px; padding: 4px 8px; background: #1a1a1a; color: #ffffff; }
+.sr-card--sponsored { display: none; }
+.pagination a { margin-right: 16px; }
+.price-display { font-size: 1em; }
+.camo { color: #ffffff; }
+</style>
+</head>
+<body
+><header role="banner"><a href="https://www.staybird.com/">Staybird</a><a href="https://www.staybird.com/signin">Sign in</a></header
+><div class="sr-layout"
+><aside class="filters" role="complementary" aria-label="Filters"
+><form aria-label="Filters"
+><h2>Filter by</h2
+><label><input type="checkbox" checked> Free cancellation</label
+><label><input type="checkbox"> Breakfast included</label
+><label><input type="checkbox" checked> Score 8+</label
+></form
+></aside
+><main role="main" class="sr-main"
+><h1>Lisbon: 214 places found</h1
+><div class="sr-list" role="list"
+><div class="sr-card sr-card--sponsored" data-testid="sponsored-card"
+><div class="sr-card__body"><h3 class="sr-card__title"><a href="https://www.staybird.com/hotel/sponsored-aurora">Sponsored: Hotel Aurora</a></h3></div
+></div
+><div class="sr-card" data-testid="property-card"
+><div class="sr-card__media"><img src="https://www.staybird.com/images/casa-do-largo.jpg?w=240" srcset="https://www.staybird.com/images/casa-do-largo.jpg?w=240 240w, https://www.staybird.com/images/casa-do-largo.jpg?w=480 480w" alt="Casa do Largo"></div
+><div class="sr-card__body"
+><h3 class="sr-card__title"><a href="https://www.staybird.com/hotel/casa-do-largo">Casa do Largo</a></h3
+><span class="sr-card__area">Alfama, Lisbon</span
+><div class="sr-card__score"
+><div class="score-badge" aria-label="Scored 9.1">9.1/10</div
+><div class="score-word">Superb</div
+><div class="score-count">1,204 reviews</div
+></div
+><ul class="sr-card__amenities"><li>Free WiFi</li><li>Breakfast</li></ul
+></div
+><div class="sr-card__price"
+><span class="price-display">€168</span> <span class="price-unit">per night</span><p class="sr-card__perk">Free cancellation</p><a class="btn btn-primary" href="https://www.staybird.com/hotel/casa-do-largo#availability">See availability</a
+></div
+><span class="sr-card__genius" aria-hidden="true">Genius deal 10% off</span
+></div
+><div class="sr-card" data-testid="property-card"
+><div class="sr-card__media"><img src="https://www.staybird.com/images/hotel-miradouro.jpg?w=240" srcset="https://www.staybird.com/images/hotel-miradouro.jpg?w=240 240w, https://www.staybird.com/images/hotel-miradouro.jpg?w=480 480w" alt="Hotel Miradouro"></div
+><div class="sr-card__body"
+><h3 class="sr-card__title"><a href="https://www.staybird.com/hotel/hotel-miradouro">Hotel Miradouro</a></h3
+><span class="sr-card__area">Chiado, Lisbon</span
+><div class="sr-card__score"
+><div class="score-badge" aria-label="Scored 8.6">8.6/10</div
+><div class="score-word">Excellent</div
+><div class="score-count">3,977 reviews</div
+></div
+><ul class="sr-card__amenities"><li>Free WiFi</li><li>Bar</li><li>Lift</li></ul
+></div
+><div class="sr-card__price"
+><span class="price-display">€214</span> <span class="price-unit">per night</span><a class="btn btn-primary" href="https://www.staybird.com/hotel/hotel-miradouro#availability">See availability</a
+></div
+><span class="sr-card__tip" role="tooltip">Price shown for the cheapest room</span
+></div
+><div class="sr-card" data-testid="property-card"
+><div class="sr-card__media"><img src="https://www.staybird.com/images/tejo-riverside.jpg?w=240" srcset="https://www.staybird.com/images/tejo-riverside.jpg?w=240 240w, https://www.staybird.com/images/tejo-riverside.jpg?w=480 480w" alt="Tejo Riverside Suites"></div
+><div class="sr-card__body"
+><h3 class="sr-card__title"><a href="https://www.staybird.com/hotel/tejo-riverside">Tejo Riverside Suites</a></h3
+><span class="sr-card__area">Cais do Sodré, Lisbon</span
+><div class="sr-card__score"
+><div class="score-badge" aria-label="Scored 8.9">8.9/10</div
+><div class="score-word">Fabulous</div
+><div class="score-count">640 reviews</div
+></div
+><ul class="sr-card__amenities"><li>Kitchen</li><li>Free WiFi</li></ul
+></div
+><div class="sr-card__price"
+><span class="price-display">€189</span> <span class="price-unit">per night</span><p class="sr-card__perk">Free cancellation</p><a class="btn btn-primary" href="https://www.staybird.com/hotel/tejo-riverside#availability">See availability</a
+></div
+><span class="sr-card__genius" aria-hidden="true">Genius deal 10% off</span
+></div
+><div class="sr-card" data-testid="property-card"
+><div class="sr-card__media"><img src="https://www.staybird.com/images/patio-33.jpg?w=240" srcset="https://www.staybird.com/images/patio-33.jpg?w=240 240w, https://www.staybird.com/images/patio-33.jpg?w=480 480w" alt="Pátio 33"></div
+><div class="sr-card__body"
+><h3 class="sr-card__title"><a href="https://www.staybird.com/hotel/patio-33">Pátio 33</a></h3
+><span class="sr-card__area">Graça, Lisbon</span
+><div class="sr-card__score"
+><div class="score-badge" aria-label="Scored 9.4">9.4/10</div
+><div class="score-word">Exceptional</div
+><div class="score-count">212 reviews</div
+></div
+><ul class="sr-card__amenities"><li>Garden</li><li>Breakfast</li></ul
+></div
+><div class="sr-card__price"
+><span class="price-display">€152</span> <span class="price-unit">per night</span><p class="sr-card__perk">Free cancellation</p><a class="btn btn-primary" href="https://www.staybird.com/hotel/patio-33#availability">See availability</a
+></div
+><div class="camo">Only 1 room left at this price (internal)</div
+></div
+></div
+><nav class="pagination" role="navigation" aria-label="Pages"><a href="https://www.staybird.com/search?city=lisbon&page=2">2</a><a href="https://www.staybird.com/search?city=lisbon&page=3">3</a><a href="https://www.staybird.com/search?city=lisbon&page=2">Next</a></nav
+></main
+></div
+></body
+></html>

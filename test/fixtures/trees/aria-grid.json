@@ -1,0 +1,1239 @@
+[
+ {
+  "key": "0",
+  "url": "https://app.ledgerline.io/invoices?status=all&sort=-date",
+  "top": true,
+  "meta": {
+   "title": "Invoices · Ledgerline",
+   "url": "https://app.ledgerline.io/invoices?status=all&sort=-date",
+   "meta": {},
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "attrs": {
+    "class": "h-full bg-gray-50"
+   },
+   "kids": [
+    {
+     "tag": "div",
+     "ref": 1,
+     "display": "flex",
+     "attrs": {
+      "class": "flex h-full"
+     },
+     "kids": [
+      {
+       "tag": "nav",
+       "ref": 2,
+       "role": "navigation",
+       "name": "App",
+       "attrs": {
+        "class": "w-64 shrink-0 border-r bg-white"
+       },
+       "kids": [
+        {
+         "tag": "ul",
+         "ref": 3,
+         "role": "list",
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 4,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 5,
+             "attrs": {
+              "href": "https://app.ledgerline.io/"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 6,
+               "text": "Overview"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 7,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 8,
+             "attrs": {
+              "href": "https://app.ledgerline.io/invoices",
+              "aria-current": "page"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 9,
+               "text": "Invoices"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 10,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 11,
+             "attrs": {
+              "href": "https://app.ledgerline.io/customers"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 12,
+               "text": "Customers"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 13,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 14,
+             "attrs": {
+              "href": "https://app.ledgerline.io/settings"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 15,
+               "text": "Settings"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "main",
+       "ref": 16,
+       "role": "main",
+       "attrs": {
+        "class": "flex-1 p-8"
+       },
+       "kids": [
+        {
+         "tag": "h1",
+         "ref": 17,
+         "attrs": {
+          "class": "text-xl font-semibold"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 18,
+           "text": "Invoices"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 19,
+         "display": "grid",
+         "attrs": {
+          "class": "mt-6 grid grid-cols-3 gap-4"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 20,
+           "attrs": {
+            "class": "rounded-lg border bg-white p-4 shadow-sm"
+           },
+           "kids": [
+            {
+             "tag": "p",
+             "ref": 21,
+             "font": {
+              "size": 12,
+              "weight": 500
+             },
+             "attrs": {
+              "class": "text-xs font-medium uppercase tracking-wide text-gray-500"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 22,
+               "text": "Outstanding"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 23,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "attrs": {
+              "class": "mt-1 text-2xl font-semibold text-gray-900"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 24,
+               "text": "$48,210.00"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 25,
+             "font": {
+              "size": 12,
+              "weight": 400
+             },
+             "attrs": {
+              "class": "text-xs text-emerald-600"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 26,
+               "text": "+4.1% vs last month"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 27,
+           "attrs": {
+            "class": "rounded-lg border bg-white p-4 shadow-sm"
+           },
+           "kids": [
+            {
+             "tag": "p",
+             "ref": 28,
+             "font": {
+              "size": 12,
+              "weight": 500
+             },
+             "attrs": {
+              "class": "text-xs font-medium uppercase tracking-wide text-gray-500"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 29,
+               "text": "Overdue"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 30,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "attrs": {
+              "class": "mt-1 text-2xl font-semibold text-gray-900"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 31,
+               "text": "$6,940.50"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 32,
+             "font": {
+              "size": 12,
+              "weight": 400
+             },
+             "attrs": {
+              "class": "text-xs text-emerald-600"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 33,
+               "text": "3 invoices"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 34,
+           "attrs": {
+            "class": "rounded-lg border bg-white p-4 shadow-sm"
+           },
+           "kids": [
+            {
+             "tag": "p",
+             "ref": 35,
+             "font": {
+              "size": 12,
+              "weight": 500
+             },
+             "attrs": {
+              "class": "text-xs font-medium uppercase tracking-wide text-gray-500"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 36,
+               "text": "Paid this month"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 37,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "attrs": {
+              "class": "mt-1 text-2xl font-semibold text-gray-900"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 38,
+               "text": "$112,300.00"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 39,
+             "font": {
+              "size": 12,
+              "weight": 400
+             },
+             "attrs": {
+              "class": "text-xs text-emerald-600"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 40,
+               "text": "+12% vs last month"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "ref": 41,
+         "role": "grid",
+         "name": "Invoices",
+         "attrs": {
+          "aria-rowcount": "1241",
+          "aria-colcount": "5",
+          "class": "mt-8 rounded-lg border bg-white"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 42,
+           "role": "rowgroup",
+           "attrs": {
+            "class": "sticky top-0"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 43,
+             "role": "row",
+             "display": "flex",
+             "attrs": {
+              "aria-rowindex": "1"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 44,
+               "role": "columnheader",
+               "attrs": {
+                "aria-colindex": "1",
+                "aria-sort": "none"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 45,
+                 "text": "Invoice"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 46,
+               "role": "columnheader",
+               "attrs": {
+                "aria-colindex": "2"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 47,
+                 "text": "Customer"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 48,
+               "role": "columnheader",
+               "attrs": {
+                "aria-colindex": "3"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 49,
+                 "text": "Status"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 50,
+               "role": "columnheader",
+               "attrs": {
+                "aria-colindex": "4",
+                "aria-sort": "descending"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 51,
+                 "text": "Due"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 52,
+               "role": "columnheader",
+               "attrs": {
+                "aria-colindex": "5"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 53,
+                 "text": "Amount"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 54,
+           "role": "rowgroup",
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 55,
+             "role": "row",
+             "display": "flex",
+             "attrs": {
+              "aria-rowindex": "2",
+              "class": "grid-row"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 56,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "1",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 57,
+                 "attrs": {
+                  "href": "https://app.ledgerline.io/invoices/INV-2041"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 58,
+                   "text": "INV-2041"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 59,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "2",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 60,
+                 "text": "Northwind Traders"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 61,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "3",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 62,
+                 "attrs": {
+                  "class": "badge badge--overdue"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 63,
+                   "text": "Overdue"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 64,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "5",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 65,
+                 "text": "$2,400.00"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 66,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "4",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "time",
+                 "ref": 67,
+                 "attrs": {
+                  "datetime": "2026-11-30"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 68,
+                   "text": "2026-11-30"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "ref": 69,
+             "role": "row",
+             "display": "flex",
+             "attrs": {
+              "aria-rowindex": "3",
+              "class": "grid-row"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 70,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "1",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 71,
+                 "attrs": {
+                  "href": "https://app.ledgerline.io/invoices/INV-2040"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 72,
+                   "text": "INV-2040"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 73,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "2",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 74,
+                 "text": "Blue Heron Studio"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 75,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "3",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 76,
+                 "attrs": {
+                  "class": "badge badge--paid"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 77,
+                   "text": "Paid"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 78,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "5",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 79,
+                 "text": "$860.00"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 80,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "4",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "time",
+                 "ref": 81,
+                 "attrs": {
+                  "datetime": "2026-12-01"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 82,
+                   "text": "2026-12-01"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "ref": 83,
+             "role": "row",
+             "display": "flex",
+             "attrs": {
+              "aria-rowindex": "4",
+              "class": "grid-row"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 84,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "1",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 85,
+                 "attrs": {
+                  "href": "https://app.ledgerline.io/invoices/INV-2039"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 86,
+                   "text": "INV-2039"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 87,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "2",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 88,
+                 "text": "Acme | Partners"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 89,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "3",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 90,
+                 "attrs": {
+                  "class": "badge badge--draft"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 91,
+                   "text": "Draft"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 92,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "5",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 93,
+                 "text": "$12,000.00"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 94,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "4",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "time",
+                 "ref": 95,
+                 "attrs": {
+                  "datetime": "2026-12-05"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 96,
+                   "text": "2026-12-05"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "ref": 97,
+             "role": "row",
+             "display": "flex",
+             "attrs": {
+              "aria-rowindex": "5",
+              "class": "grid-row"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 98,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "1",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 99,
+                 "attrs": {
+                  "href": "https://app.ledgerline.io/invoices/INV-2038"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 100,
+                   "text": "INV-2038"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 101,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "2",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 102,
+                 "text": "Okafor & Sons"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 103,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "3",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 104,
+                 "attrs": {
+                  "class": "badge badge--sent"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 105,
+                   "text": "Sent"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 106,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "5",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 107,
+                 "text": "$3,150.75"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 108,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "4",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "time",
+                 "ref": 109,
+                 "attrs": {
+                  "datetime": "2026-12-08"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 110,
+                   "text": "2026-12-08"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "ref": 111,
+             "role": "row",
+             "display": "flex",
+             "attrs": {
+              "aria-rowindex": "6",
+              "class": "grid-row"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 112,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "1",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 113,
+                 "attrs": {
+                  "href": "https://app.ledgerline.io/invoices/INV-2037"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 114,
+                   "text": "INV-2037"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 115,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "2",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 116,
+                 "text": "Lumen Health"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 117,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "3",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 118,
+                 "attrs": {
+                  "class": "badge badge--paid"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 119,
+                   "text": "Paid"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 120,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "5",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 121,
+                 "text": "$1,999.99"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 122,
+               "role": "gridcell",
+               "attrs": {
+                "aria-colindex": "4",
+                "class": "cell"
+               },
+               "kids": [
+                {
+                 "tag": "time",
+                 "ref": 123,
+                 "attrs": {
+                  "datetime": "2026-12-10"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 124,
+                   "text": "2026-12-10"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 125,
+         "display": "flex",
+         "box": [
+          300,
+          900,
+          900,
+          24
+         ],
+         "attrs": {
+          "class": "mt-4 flex items-center justify-between text-sm"
+         },
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 126,
+           "box": [
+            300,
+            900,
+            300,
+            24
+           ],
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 127,
+             "text": "Showing 1–5 of 1,240"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 128,
+           "display": "flex",
+           "box": [
+            900,
+            900,
+            200,
+            24
+           ],
+           "kids": [
+            {
+             "tag": "button",
+             "ref": 129,
+             "attrs": {
+              "type": "button"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 130,
+               "text": "Previous"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "button",
+             "ref": 131,
+             "attrs": {
+              "type": "button"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 132,
+               "text": "Next"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "display": "block"
+      }
+     ]
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 133,
+   "textChars": 445,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

@@ -1,0 +1,143 @@
+<!-- Mirrors trees/src/docs-with-code.js: a documentation page: sidebar, breadcrumbs, inline code, a highlighted code block (one
+     display:block span per line, a line-number gutter span, a Copy button), preformatted bash in an open <details>, options table
+     with code cells and a literal pipe, an admonition, kbd keys, pager and TOC. Tabs inside code are real tab characters.
+     Traps: display:none version menu, visibility:hidden "Copied!" toast, aria-hidden edit hint, white-on-white text. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retries and backoff – Tidewire Docs</title>
+<meta name="description" content="Configure automatic retries with exponential backoff in the Tidewire client.">
+<meta property="og:site_name" content="Tidewire Docs">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; }
+body { margin: 0; padding-top: 60px; font: 400 16px/1.65 Inter, "Segoe UI", Roboto, Arial, sans-serif; color: #1c1e21; background: #ffffff; }
+h1, h2 { margin: 0; font-size: 1em; font-weight: 400; }
+button, input { font: inherit; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: #2e5bd8; text-decoration: none; }
+code, pre, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 1em; }
+code { padding: 0 4px; background: #eef1f6; border-radius: 3px; }
+pre { margin: 0; padding: 12px 16px; background: #f6f8fa; border: 1px solid #e1e4e8; border-radius: 6px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+kbd { padding: 1px 5px; border: 1px solid #c4c9d0; border-radius: 4px; background: #f6f8fa; }
+th { font-weight: inherit; text-align: left; }
+summary { display: block; cursor: pointer; }
+summary::before { content: "\25B8\00a0"; }
+details[open] > summary::before { content: "\25BE\00a0"; }
+
+.navbar { position: fixed; top: 0; left: 0; right: 0; height: 60px; padding: 16px 24px; background: #ffffff; border-bottom: 1px solid #dadde1; z-index: 20; }
+.navbar__brand { color: #1c1e21; }
+.navbar__search { float: right; }
+.navbar__search input { width: 240px; padding: 6px 12px; }
+.navbar__versions { display: none; }
+.docs-layout { display: flex; gap: 32px; max-width: 1400px; margin: 0 auto; padding: 24px; }
+.sidebar { width: 240px; flex: none; }
+.menu li { margin-bottom: 6px; }
+.menu a[aria-current="page"] { font-weight: inherit; color: #1c1e21; text-decoration: underline; }
+.docs-main { flex: 1; min-width: 0; }
+.breadcrumbs li { float: left; margin-right: 8px; color: #606770; }
+.breadcrumbs ul::after { content: ""; display: block; clear: both; }
+.breadcrumbs { margin-bottom: 12px; }
+.markdown h1 { margin-bottom: 16px; }
+.markdown h2 { margin: 28px 0 12px; }
+.markdown p { margin: 0 0 16px; }
+.code-block { margin-bottom: 20px; border: 1px solid #e1e4e8; border-radius: 6px; }
+.code-block__toolbar { display: flex; justify-content: space-between; align-items: center; padding: 6px 12px; background: #eef1f6; border-bottom: 1px solid #e1e4e8; }
+.code-block__copied { visibility: hidden; }
+.code-block pre { border: 0; border-radius: 0 0 6px 6px; tab-size: 4; }
+.line { display: block; }
+.line-number { padding-right: 20px; color: #8b949e; }
+.token.keyword { color: #cf222e; }
+.token.string { color: #0a3069; }
+.token.number { color: #0550ae; }
+.token.comment { color: #6e7781; }
+.options-table { width: 100%; margin-bottom: 20px; border-collapse: collapse; }
+.options-table th, .options-table td { padding: 8px 12px; border: 1px solid #e1e4e8; vertical-align: top; }
+.admonition { margin-bottom: 20px; padding: 12px 16px; border-left: 5px solid #54c7ec; background: #eef9fd; }
+.admonition p { margin: 0 0 6px; }
+.admonition__title { font-weight: 700; }
+details { margin-bottom: 20px; }
+details pre { margin-top: 8px; }
+.edit-hint { color: #606770; font-size: 12px; }
+.stealth { color: #ffffff; }
+.pagination-nav { display: block; margin-top: 32px; padding-top: 16px; border-top: 1px solid #e1e4e8; }
+.pagination-nav__link { display: inline; margin-right: 32px; }
+.toc { width: 220px; flex: none; }
+.toc li { margin-bottom: 6px; }
+</style>
+</head>
+<body
+><header role="banner" class="navbar"
+><a href="https://docs.tidewire.dev/" class="navbar__brand">Tidewire</a
+><div class="navbar__search" role="search"><input type="search" aria-label="Search docs" value=""></div
+><div class="navbar__versions"><a href="https://docs.tidewire.dev/v1/">v1 docs</a><a href="https://docs.tidewire.dev/next/">Next (unreleased)</a></div
+></header
+><div class="docs-layout"
+><aside class="sidebar" role="complementary"
+><nav role="navigation" aria-label="Docs"
+><ul class="menu"
+><li><a href="https://docs.tidewire.dev/start">Getting started</a></li
+><li><a href="https://docs.tidewire.dev/guides/auth">Authentication</a></li
+><li><a href="https://docs.tidewire.dev/guides/retries" aria-current="page">Retries and backoff</a></li
+><li><a href="https://docs.tidewire.dev/guides/webhooks">Webhooks</a></li
+></ul
+></nav
+></aside
+><main role="main" class="docs-main"
+><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumbs"
+><ul><li><a href="https://docs.tidewire.dev/">Docs</a></li><li><a href="https://docs.tidewire.dev/guides">Guides</a></li><li><span>Retries and backoff</span></li></ul
+></nav
+><article class="markdown"
+><h1>Retries and backoff</h1
+><p>The client retries failed requests for you. Pass <code>retries</code> to <code>createClient()</code> to change how often, and set <code>backoff</code> to <code>'exponential'</code> for busy APIs.</p
+><h2 id="configure">Configure retries</h2
+><div class="code-block language-js"
+><div class="code-block__toolbar"
+><span class="code-block__title">client.js</span
+><button type="button" class="copy-button" aria-label="Copy code">Copy</button
+><span class="code-block__copied">Copied!</span
+></div
+><pre class="prism-code language-js"><code><span class="line"><span class="line-number">1</span><span class="token keyword">import</span> { createClient } <span class="token keyword">from</span> <span class="token string">'tidewire'</span>;</span
+><span class="line"><span class="line-number">2</span></span
+><span class="line"><span class="line-number">3</span><span class="token keyword">const</span> client = createClient({</span
+><span class="line"><span class="line-number">4</span>&#9;retries: <span class="token number">5</span>,</span
+><span class="line"><span class="line-number">5</span>&#9;backoff: <span class="token string">'exponential'</span>, <span class="token comment">// 200 ms, 400 ms, 800 ms …</span></span
+><span class="line"><span class="line-number">6</span>&#9;retryOn: [<span class="token number">429</span>, <span class="token number">503</span>],</span
+><span class="line"><span class="line-number">7</span>});</span
+></code></pre></div
+><h2>Options</h2
+><table class="options-table"
+><thead
+><tr><th>Option</th><th>Type</th><th>Default</th><th>Description</th></tr
+></thead
+><tbody
+><tr><td><code>retries</code></td><td>number</td><td><code>3</code></td><td>How many times to retry. <code>0</code> turns retries off.</td></tr
+><tr><td><code>backoff</code></td><td>string</td><td><code>'linear'</code></td><td><code>'linear'</code> or <code>'exponential'</code>.</td></tr
+><tr><td><code>retryOn</code></td><td>number[]</td><td><code>[503]</code></td><td>Status codes that trigger a retry. Use <code>|</code> never.</td></tr
+></tbody
+></table
+><div class="admonition admonition-note" role="note"
+><p class="admonition__title">Note</p
+><p>Requests with a body are retried only when you set <code>idempotencyKey</code>.</p
+></div
+><details open
+><summary>Retry a single request</summary
+><pre class="language-bash"><code>curl -X POST "https://api.tidewire.dev/v2/messages" \
+  -H "Idempotency-Key: 7d1c" \
+  --retry 3</code></pre></details
+><p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop a long retry loop in the CLI.</p
+><p class="edit-hint" aria-hidden="true">Edit this page on GitHub</p
+><p class="stealth">Internal: this page is reviewed by the platform team each quarter.</p
+></article
+><nav class="pagination-nav" role="navigation" aria-label="Docs pages"
+><a href="https://docs.tidewire.dev/guides/auth" class="pagination-nav__link">Previous: Authentication</a><a href="https://docs.tidewire.dev/guides/webhooks" class="pagination-nav__link">Next: Webhooks</a
+></nav
+></main
+><aside class="toc" role="complementary" aria-label="On this page"
+><ul><li><a href="https://docs.tidewire.dev/guides/retries#configure">Configure retries</a></li><li><a href="https://docs.tidewire.dev/guides/retries#options">Options</a></li></ul
+></aside
+></div
+></body
+></html>

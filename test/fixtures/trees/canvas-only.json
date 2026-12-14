@@ -1,0 +1,94 @@
+[
+ {
+  "key": "0",
+  "url": "https://board.example.app/b/9f3k2",
+  "top": true,
+  "meta": {
+   "title": "Sprint planning – Example Board",
+   "url": "https://board.example.app/b/9f3k2",
+   "meta": {},
+   "jsonLd": [],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "attrs": {
+    "class": "app"
+   },
+   "kids": [
+    {
+     "tag": "div",
+     "ref": 1,
+     "display": "flex",
+     "box": [
+      0,
+      0,
+      1280,
+      40
+     ],
+     "attrs": {
+      "class": "toolbar"
+     },
+     "kids": [
+      {
+       "tag": "button",
+       "ref": 2,
+       "name": "Pen",
+       "attrs": {
+        "type": "button"
+       },
+       "display": "block"
+      },
+      {
+       "tag": "button",
+       "ref": 3,
+       "name": "Sticky note",
+       "attrs": {
+        "type": "button"
+       },
+       "display": "block"
+      }
+     ]
+    },
+    {
+     "tag": "canvas",
+     "ref": 4,
+     "box": [
+      0,
+      40,
+      1280,
+      760
+     ],
+     "attrs": {
+      "width": "2560",
+      "height": "1520"
+     },
+     "display": "inline"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 5,
+   "textChars": 0,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 972800,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

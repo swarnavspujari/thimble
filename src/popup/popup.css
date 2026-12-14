@@ -1,0 +1,231 @@
+/* Popup: 340 px wide, height fits the content. Tokens and n- components only. */
+
+.popup {
+  width: 340px;
+  max-height: 600px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.popup .n-appbar {
+  border-bottom-color: var(--line);
+}
+
+.popup .n-appbar-inner {
+  gap: var(--space-2);
+  max-width: none;
+  height: 48px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+}
+
+.popup .n-glyph {
+  width: 20px;
+  height: 20px;
+}
+
+/* Status card ---------------------------------------------------------------------------- */
+
+.status {
+  margin: var(--space-3) var(--space-3) 0;
+}
+
+.status:empty {
+  display: none;
+}
+
+.status-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  column-gap: var(--space-3);
+  overflow: hidden;
+  animation: status-in var(--dur-base) var(--ease-out);
+}
+
+@keyframes status-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.status-card > .n-progress {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  border-radius: 0;
+}
+
+.status-icon {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--sunken);
+  color: var(--muted);
+}
+
+.status-icon .n-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.status-icon[data-tone='success'] {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.status-icon[data-tone='warn'] {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.status-icon[data-tone='danger'] {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.status-body {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.status-title {
+  margin: 2px 0 0;
+  font-weight: var(--fw-strong);
+  text-wrap: balance;
+}
+
+/* Focus lands here after a copy so the result is read out; it is not a control, so no ring */
+.status-title:focus {
+  outline: none;
+}
+
+.status-card[data-state='error'] .status-title,
+.status-card[data-state='cant-read'] .status-title,
+.status-card[data-state='blocked'] .status-title {
+  font-weight: var(--fw-regular);
+}
+
+.status-card[data-state='copying'] {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.status-card[data-state='copying'] .status-title {
+  margin-top: var(--space-1);
+}
+
+.status-line {
+  margin: 0;
+}
+
+.status-warns {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+.status-warn {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+}
+
+.status-warn .n-icon {
+  margin-top: 0;
+  color: var(--warn);
+}
+
+.status-warn[data-tone='info'] .n-icon {
+  color: var(--accent-text);
+}
+
+.status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.status-actions .n-btn-link {
+  margin-left: calc(-1 * var(--space-1));
+}
+
+.status-actions .n-btn-link .n-icon {
+  margin-left: -4px;
+}
+
+.status-actions .n-btn-sm:not(.n-btn-link) {
+  margin-top: var(--space-1);
+}
+
+/* Actions ---------------------------------------------------------------------------------- */
+
+.actions {
+  margin: var(--space-3);
+}
+
+.actions .n-row {
+  min-height: 56px;
+  padding: var(--space-2) var(--space-4);
+}
+
+.actions .n-row-meta {
+  white-space: normal;
+}
+
+.actions .n-list > li:first-child > .n-row {
+  border-radius: calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px) 0 0;
+}
+
+.actions .n-list > li:last-child > .n-row {
+  border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
+}
+
+/* The rows sit inside the card edge, so the focus ring sits inside the row */
+.actions .n-row:focus-visible {
+  outline-offset: -2px;
+}
+
+.n-row-lead-primary {
+  background: var(--accent-tint);
+  color: var(--accent-text);
+}
+
+.actions .n-row-lead .n-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.actions .n-row[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+.actions .n-row[aria-disabled='true'] > * {
+  opacity: 0.5;
+}
+
+.actions .n-row[aria-disabled='true']:hover {
+  background: transparent;
+}
+
+.popup-foot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+}
+
+@media (forced-colors: active) {
+  .status-icon {
+    border: 1px solid CanvasText;
+  }
+}

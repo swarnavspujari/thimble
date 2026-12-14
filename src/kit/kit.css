@@ -1,0 +1,245 @@
+/* Kit page ("Copy for agent", screens.md S5). Layout only: every component comes from base.css
+ * and thimble.css. */
+
+.k-page {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 440px;
+  margin: 0 auto;
+  padding: var(--space-5);
+}
+
+.k-head {
+  display: grid;
+  gap: var(--space-0);
+  min-width: 0;
+}
+
+.k-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-1);
+}
+
+.k-heading:focus {
+  outline: none;
+}
+
+.k-heading:focus-visible {
+  outline: var(--focus-width) solid var(--focus);
+  outline-offset: var(--focus-offset);
+}
+
+.k-heading .n-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.k-ok {
+  color: var(--success);
+}
+
+.k-warn {
+  color: var(--warn);
+}
+
+.k-page-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.k-stack {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.k-notice-text {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.k-notice-text > .n-btn-link {
+  justify-self: start;
+}
+
+.n-kit-size .n-skeleton-line {
+  display: inline-block;
+  width: 48px;
+}
+
+.n-kit-row[data-empty] .n-check {
+  cursor: default;
+}
+
+/* Access: the promise, the button, then Chrome's own wording */
+
+.k-promise {
+  margin: 0;
+}
+
+.k-chrome {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.k-chrome-title {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* Checklist: tighter rows so the list, the switches and the action share the 680 px window */
+
+.k-page .n-kit-row {
+  min-height: 44px;
+  padding: var(--space-1) var(--space-4);
+}
+
+.k-page .n-kit-name {
+  line-height: 20px;
+}
+
+.k-page .n-kit-text {
+  gap: 0;
+}
+
+/* The primary action and the safety switch stay in view; the list scrolls under them */
+
+html {
+  scroll-padding-bottom: 240px;
+}
+
+.k-page:has(> .k-footer) {
+  padding-bottom: 0;
+}
+
+.k-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 calc(-1 * var(--space-5));
+  padding: var(--space-3) var(--space-5) var(--space-3);
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.k-footer-note {
+  margin: 0;
+  text-align: center;
+}
+
+.k-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.k-actions-end {
+  justify-content: flex-end;
+}
+
+/* Working: the step list */
+
+.k-steps {
+  display: grid;
+  gap: var(--space-1);
+  list-style: none;
+}
+
+.k-step {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 28px;
+}
+
+.k-step-mark {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  color: var(--muted);
+}
+
+.k-step[data-state='done'] .k-step-mark {
+  color: var(--success);
+}
+
+.k-step[data-state='pending'] .k-step-name {
+  color: var(--muted);
+}
+
+.k-step[data-state='current'] .k-step-name {
+  font-weight: var(--fw-strong);
+}
+
+.k-step-meta {
+  color: var(--muted);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  font-variant-numeric: tabular-nums;
+}
+
+.k-spin {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--accent);
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: n-spin 720ms linear infinite;
+}
+
+/* Done: the file card and the summary */
+
+.k-file {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+
+.k-file > .n-icon {
+  color: var(--accent-text);
+}
+
+.k-file-text {
+  display: grid;
+  min-width: 0;
+}
+
+.k-file-name {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.k-summary {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.k-summary .n-row {
+  min-height: 40px;
+}
+
+.k-summary .n-row-trail {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .k-spin {
+    animation: none;
+    border-right-color: var(--accent);
+  }
+}

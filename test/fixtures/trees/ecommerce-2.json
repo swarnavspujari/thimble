@@ -1,0 +1,886 @@
+[
+ {
+  "key": "0",
+  "url": "https://shop.northpeak.eu/en/p/ridge-insulated-jacket?colour=moss",
+  "top": true,
+  "meta": {
+   "title": "Ridge Insulated Jacket | Northpeak",
+   "url": "https://shop.northpeak.eu/en/p/ridge-insulated-jacket?colour=moss",
+   "meta": {
+    "og:site_name": "Northpeak",
+    "og:type": "product"
+   },
+   "jsonLd": [
+    {
+     "@context": "https://schema.org/",
+     "@type": "Product",
+     "name": "Ridge Insulated Jacket",
+     "brand": "Northpeak",
+     "sku": "NP-RIJ-24",
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://shop.northpeak.eu/img/ridge-moss-1.webp"
+     },
+     "offers": {
+      "@type": "AggregateOffer",
+      "lowPrice": 159,
+      "highPrice": 179,
+      "priceCurrency": "EUR",
+      "offerCount": 12,
+      "availability": "https://schema.org/InStock"
+     }
+    }
+   ],
+   "microdata": [],
+   "lang": "en"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "attrs": {
+    "class": "antialiased"
+   },
+   "kids": [
+    {
+     "tag": "div",
+     "ref": 1,
+     "role": "banner",
+     "attrs": {
+      "class": "bg-black text-white text-xs"
+     },
+     "kids": [
+      {
+       "tag": "p",
+       "ref": 2,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 3,
+         "text": "Free returns within 60 days"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "main",
+     "ref": 4,
+     "role": "main",
+     "attrs": {
+      "class": "mx-auto max-w-7xl"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 5,
+       "display": "grid",
+       "attrs": {
+        "class": "grid grid-cols-2 gap-8"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 6,
+         "attrs": {
+          "class": "col-span-1"
+         },
+         "kids": [
+          {
+           "tag": "img",
+           "ref": 7,
+           "box": [
+            40,
+            120,
+            600,
+            720
+           ],
+           "attrs": {
+            "src": "https://shop.northpeak.eu/img/ridge-moss-1.webp?w=800",
+            "srcset-best": "https://shop.northpeak.eu/img/ridge-moss-1.webp?w=1600",
+            "alt": "Ridge Insulated Jacket in moss, front"
+           },
+           "display": "inline"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 8,
+         "display": "flex",
+         "attrs": {
+          "class": "col-span-1 flex flex-col gap-4"
+         },
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 9,
+           "attrs": {
+            "class": "text-sm uppercase tracking-wider text-gray-500"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 10,
+             "text": "Northpeak"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "h1",
+           "ref": 11,
+           "attrs": {
+            "class": "text-3xl font-bold"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 12,
+             "text": "Ridge Insulated Jacket"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 13,
+           "display": "flex",
+           "attrs": {
+            "class": "flex items-baseline gap-3"
+           },
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 14,
+             "attrs": {
+              "class": "text-2xl font-semibold text-red-700"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 15,
+               "text": "€152.15"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 16,
+             "struck": true,
+             "attrs": {
+              "class": "text-gray-500 line-through"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 17,
+               "text": "€179.00"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "span",
+             "ref": 18,
+             "attrs": {
+              "class": "rounded bg-red-100 px-2 text-xs text-red-800"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 19,
+               "text": "Save 15%"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          },
+          {
+           "tag": "p",
+           "ref": 20,
+           "attrs": {
+            "class": "text-sm text-gray-500"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 21,
+             "text": "Incl. VAT, free shipping over €100"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "form",
+           "ref": 22,
+           "name": "Add to bag",
+           "attrs": {
+            "class": "space-y-6"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 23,
+             "kids": [
+              {
+               "tag": "p",
+               "ref": 24,
+               "attrs": {
+                "class": "text-sm font-medium"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 25,
+                 "text": "Colour"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 26,
+               "role": "radiogroup",
+               "name": "Colour",
+               "display": "flex",
+               "attrs": {
+                "class": "flex gap-2"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 27,
+                 "role": "radio",
+                 "name": "Moss",
+                 "box": [
+                  0,
+                  0,
+                  32,
+                  32
+                 ],
+                 "attrs": {
+                  "aria-checked": "true",
+                  "class": "h-8 w-8 rounded-full ring-2"
+                 },
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 28,
+                 "role": "radio",
+                 "name": "Midnight",
+                 "box": [
+                  0,
+                  0,
+                  32,
+                  32
+                 ],
+                 "attrs": {
+                  "aria-checked": "false",
+                  "class": "h-8 w-8 rounded-full ring-2"
+                 },
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 29,
+                 "role": "radio",
+                 "name": "Sand (out of stock)",
+                 "box": [
+                  0,
+                  0,
+                  32,
+                  32
+                 ],
+                 "attrs": {
+                  "aria-checked": "false",
+                  "aria-disabled": "true",
+                  "class": "h-8 w-8 rounded-full ring-2"
+                 },
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 30,
+             "kids": [
+              {
+               "tag": "p",
+               "ref": 31,
+               "attrs": {
+                "class": "text-sm font-medium",
+                "id": "size-label"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 32,
+                 "text": "Size"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 33,
+               "role": "listbox",
+               "name": "Size",
+               "display": "grid",
+               "attrs": {
+                "class": "grid grid-cols-5 gap-2"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 34,
+                 "role": "option",
+                 "attrs": {
+                  "aria-selected": "false"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 35,
+                   "text": "S"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 36,
+                 "role": "option",
+                 "attrs": {
+                  "aria-selected": "true"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 37,
+                   "text": "M"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 38,
+                 "role": "option",
+                 "attrs": {
+                  "aria-selected": "false"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 39,
+                   "text": "L"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 40,
+                 "role": "option",
+                 "attrs": {
+                  "aria-selected": "false",
+                  "aria-disabled": "true"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 41,
+                   "text": "XL"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ]
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "button",
+             "ref": 42,
+             "attrs": {
+              "type": "submit",
+              "class": "w-full rounded-md bg-gray-900 py-3 text-white"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 43,
+               "text": "Add to bag"
+              }
+             ],
+             "display": "inline-block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 44,
+           "attrs": {
+            "class": "border-t pt-4"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 45,
+             "role": "tablist",
+             "display": "flex",
+             "kids": [
+              {
+               "tag": "button",
+               "ref": 46,
+               "role": "tab",
+               "attrs": {
+                "aria-selected": "true"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 47,
+                 "text": "Details"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "button",
+               "ref": 48,
+               "role": "tab",
+               "attrs": {
+                "aria-selected": "false"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 49,
+                 "text": "Care"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "ref": 50,
+             "role": "tabpanel",
+             "name": "Details",
+             "disclosure": "Details",
+             "kids": [
+              {
+               "tag": "p",
+               "ref": 51,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 52,
+                 "text": "A warm, packable jacket for cold, dry days. Recycled synthetic fill keeps you warm when damp."
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "table",
+               "ref": 53,
+               "attrs": {
+                "class": "mt-4 w-full text-sm"
+               },
+               "kids": [
+                {
+                 "tag": "tbody",
+                 "ref": 54,
+                 "kids": [
+                  {
+                   "tag": "tr",
+                   "ref": 55,
+                   "kids": [
+                    {
+                     "tag": "th",
+                     "ref": 56,
+                     "attrs": {
+                      "class": "text-left"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 57,
+                       "text": "Fill"
+                      }
+                     ],
+                     "display": "cell"
+                    },
+                    {
+                     "tag": "td",
+                     "ref": 58,
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 59,
+                       "text": "100 g recycled polyester"
+                      }
+                     ],
+                     "display": "cell"
+                    }
+                   ],
+                   "display": "row"
+                  },
+                  {
+                   "tag": "tr",
+                   "ref": 60,
+                   "kids": [
+                    {
+                     "tag": "th",
+                     "ref": 61,
+                     "attrs": {
+                      "class": "text-left"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 62,
+                       "text": "Shell"
+                      }
+                     ],
+                     "display": "cell"
+                    },
+                    {
+                     "tag": "td",
+                     "ref": 63,
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 64,
+                       "text": "Ripstop nylon, PFC-free DWR"
+                      }
+                     ],
+                     "display": "cell"
+                    }
+                   ],
+                   "display": "row"
+                  },
+                  {
+                   "tag": "tr",
+                   "ref": 65,
+                   "kids": [
+                    {
+                     "tag": "th",
+                     "ref": 66,
+                     "attrs": {
+                      "class": "text-left"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 67,
+                       "text": "Weight"
+                      }
+                     ],
+                     "display": "cell"
+                    },
+                    {
+                     "tag": "td",
+                     "ref": 68,
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 69,
+                       "text": "540 g (size M)"
+                      }
+                     ],
+                     "display": "cell"
+                    }
+                   ],
+                   "display": "row"
+                  }
+                 ],
+                 "display": "other"
+                }
+               ],
+               "display": "table"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "section",
+     "ref": 70,
+     "attrs": {
+      "class": "mt-16 upsell-carousel"
+     },
+     "kids": [
+      {
+       "tag": "h2",
+       "ref": 71,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 72,
+         "text": "Complete the look"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 73,
+       "display": "flex",
+       "attrs": {
+        "class": "flex gap-4 overflow-x-auto"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 74,
+         "attrs": {
+          "class": "w-56 shrink-0"
+         },
+         "kids": [
+          {
+           "tag": "img",
+           "ref": 75,
+           "box": [
+            40,
+            1500,
+            220,
+            220
+           ],
+           "attrs": {
+            "src": "https://shop.northpeak.eu/img/summit-beanie.webp",
+            "alt": "Summit Beanie"
+           },
+           "display": "inline"
+          },
+          {
+           "tag": "p",
+           "ref": 76,
+           "attrs": {
+            "class": "mt-2 text-sm font-medium"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 77,
+             "text": "Summit Beanie"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 78,
+           "attrs": {
+            "class": "text-sm text-gray-600"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 79,
+             "text": "€29.00"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 80,
+         "attrs": {
+          "class": "w-56 shrink-0"
+         },
+         "kids": [
+          {
+           "tag": "img",
+           "ref": 81,
+           "box": [
+            300,
+            1500,
+            220,
+            220
+           ],
+           "attrs": {
+            "src": "https://shop.northpeak.eu/img/trail-gloves.webp",
+            "alt": "Trail Gloves"
+           },
+           "display": "inline"
+          },
+          {
+           "tag": "p",
+           "ref": 82,
+           "attrs": {
+            "class": "mt-2 text-sm font-medium"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 83,
+             "text": "Trail Gloves"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 84,
+           "attrs": {
+            "class": "text-sm text-gray-600"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 85,
+             "text": "€45.00"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 86,
+         "attrs": {
+          "class": "w-56 shrink-0"
+         },
+         "kids": [
+          {
+           "tag": "img",
+           "ref": 87,
+           "box": [
+            560,
+            1500,
+            220,
+            220
+           ],
+           "attrs": {
+            "src": "https://shop.northpeak.eu/img/base-layer-crew.webp",
+            "alt": "Base Layer Crew"
+           },
+           "display": "inline"
+          },
+          {
+           "tag": "p",
+           "ref": 88,
+           "attrs": {
+            "class": "mt-2 text-sm font-medium"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 89,
+             "text": "Base Layer Crew"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "p",
+           "ref": 90,
+           "attrs": {
+            "class": "text-sm text-gray-600"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 91,
+             "text": "€69.00"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "footer",
+     "ref": 92,
+     "role": "contentinfo",
+     "kids": [
+      {
+       "tag": "p",
+       "ref": 93,
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 94,
+         "text": "© Northpeak AB"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "span",
+       "ref": 95,
+       "srOnly": true,
+       "attrs": {
+        "class": "visually-hidden"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 96,
+         "text": "Footer"
+        }
+       ],
+       "display": "inline"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 97,
+   "textChars": 418,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

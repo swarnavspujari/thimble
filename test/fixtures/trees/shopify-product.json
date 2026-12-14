@@ -1,0 +1,3532 @@
+[
+ {
+  "key": "0",
+  "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721&utm_source=newsletter&utm_medium=email",
+  "top": true,
+  "meta": {
+   "title": "Ethiopia Guji Hambela Natural – Fernway Coffee",
+   "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721&utm_source=newsletter&utm_medium=email",
+   "meta": {
+    "description": "A juicy natural-process coffee from Hambela, Guji. Strawberry, cacao nib and jasmine.",
+    "og:site_name": "Fernway Coffee",
+    "og:url": "https://fernway.coffee/products/ethiopia-guji-hambela",
+    "og:title": "Ethiopia Guji Hambela Natural",
+    "og:type": "product",
+    "og:description": "A juicy natural-process coffee from Hambela, Guji. Strawberry, cacao nib and jasmine.",
+    "og:image": "https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=1200",
+    "og:price:amount": "22.00",
+    "og:price:currency": "USD",
+    "twitter:card": "summary_large_image"
+   },
+   "jsonLd": [
+    {
+     "@context": "http://schema.org/",
+     "@type": "Product",
+     "name": "Ethiopia Guji Hambela Natural",
+     "url": "https://fernway.coffee/products/ethiopia-guji-hambela",
+     "image": [
+      "https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=2048",
+      "https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=2048"
+     ],
+     "description": "Hambela sits high in the Guji zone, where the Alo washing station buys cherry from 640 smallholder farms.",
+     "sku": "FW-ETH-HAM-250-WB",
+     "brand": {
+      "@type": "Brand",
+      "name": "Fernway Coffee"
+     },
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "bestRating": "5",
+      "reviewCount": "126"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "250 g / Whole bean",
+       "sku": "FW-ETH-HAM-250-WB",
+       "availability": "http://schema.org/InStock",
+       "price": "22.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721"
+      },
+      {
+       "@type": "Offer",
+       "name": "250 g / Espresso",
+       "sku": "FW-ETH-HAM-250-ES",
+       "availability": "http://schema.org/InStock",
+       "price": "22.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44722"
+      },
+      {
+       "@type": "Offer",
+       "name": "250 g / Filter",
+       "sku": "FW-ETH-HAM-250-FI",
+       "availability": "http://schema.org/InStock",
+       "price": "22.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44723"
+      },
+      {
+       "@type": "Offer",
+       "name": "250 g / French press",
+       "sku": "FW-ETH-HAM-250-FP",
+       "availability": "http://schema.org/OutOfStock",
+       "price": "22.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44724"
+      },
+      {
+       "@type": "Offer",
+       "name": "1 kg / Whole bean",
+       "sku": "FW-ETH-HAM-1K-WB",
+       "availability": "http://schema.org/InStock",
+       "price": "72.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44725"
+      },
+      {
+       "@type": "Offer",
+       "name": "1 kg / Espresso",
+       "sku": "FW-ETH-HAM-1K-ES",
+       "availability": "http://schema.org/InStock",
+       "price": "72.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44726"
+      },
+      {
+       "@type": "Offer",
+       "name": "1 kg / Filter",
+       "sku": "FW-ETH-HAM-1K-FI",
+       "availability": "http://schema.org/InStock",
+       "price": "72.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44727"
+      },
+      {
+       "@type": "Offer",
+       "name": "1 kg / French press",
+       "sku": "FW-ETH-HAM-1K-FP",
+       "availability": "http://schema.org/OutOfStock",
+       "price": "72.00",
+       "priceCurrency": "USD",
+       "url": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44728"
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://fernway.coffee/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Coffee",
+       "item": "https://fernway.coffee/collections/coffee"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Single origin",
+       "item": "https://fernway.coffee/collections/single-origin"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Ethiopia Guji Hambela Natural",
+       "item": "https://fernway.coffee/products/ethiopia-guji-hambela"
+      }
+     ]
+    }
+   ],
+   "microdata": [],
+   "canonical": "https://fernway.coffee/products/ethiopia-guji-hambela"
+  },
+  "root": {
+   "tag": "body",
+   "ref": 0,
+   "attrs": {
+    "class": "gradient template-product"
+   },
+   "kids": [
+    {
+     "tag": "a",
+     "ref": 1,
+     "srOnly": true,
+     "attrs": {
+      "class": "skip-to-content-link button visually-hidden",
+      "href": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721&utm_source=newsletter&utm_medium=email#MainContent"
+     },
+     "kids": [
+      {
+       "tag": "#text",
+       "ref": 2,
+       "text": "Skip to content"
+      }
+     ],
+     "display": "inline"
+    },
+    {
+     "tag": "div",
+     "ref": 3,
+     "role": "dialog",
+     "name": "Cookie consent",
+     "fixed": true,
+     "box": [
+      0,
+      680,
+      1280,
+      120
+     ],
+     "attrs": {
+      "class": "cookie-banner",
+      "id": "shopify-pc__banner"
+     },
+     "kids": [
+      {
+       "tag": "p",
+       "ref": 4,
+       "attrs": {
+        "class": "cookie-banner__text"
+       },
+       "kids": [
+        {
+         "tag": "#text",
+         "ref": 5,
+         "text": "We use cookies to improve your experience and to show you relevant products. See our "
+        },
+        {
+         "tag": "a",
+         "ref": 6,
+         "attrs": {
+          "href": "https://fernway.coffee/policies/privacy-policy"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 7,
+           "text": "privacy policy"
+          }
+         ],
+         "display": "inline"
+        },
+        {
+         "tag": "#text",
+         "ref": 8,
+         "text": "."
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 9,
+       "display": "flex",
+       "attrs": {
+        "class": "cookie-banner__actions"
+       },
+       "kids": [
+        {
+         "tag": "button",
+         "ref": 10,
+         "attrs": {
+          "type": "button",
+          "class": "button"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 11,
+           "text": "Accept"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "button",
+         "ref": 12,
+         "attrs": {
+          "type": "button",
+          "class": "button button--secondary"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 13,
+           "text": "Decline"
+          }
+         ],
+         "display": "block"
+        }
+       ]
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "div",
+     "ref": 14,
+     "attrs": {
+      "class": "shopify-section shopify-section-group-header-group section-header"
+     },
+     "kids": [
+      {
+       "tag": "header",
+       "ref": 15,
+       "role": "banner",
+       "attrs": {
+        "class": "header-wrapper color-scheme-1 gradient"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 16,
+         "role": "region",
+         "name": "Announcement",
+         "attrs": {
+          "class": "announcement-bar"
+         },
+         "kids": [
+          {
+           "tag": "p",
+           "ref": 17,
+           "attrs": {
+            "class": "announcement-bar__message h5"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 18,
+             "text": "Free US shipping on orders over $40"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 19,
+         "display": "grid",
+         "attrs": {
+          "class": "header header--middle-left header--mobile-center page-width"
+         },
+         "kids": [
+          {
+           "tag": "a",
+           "ref": 20,
+           "attrs": {
+            "class": "header__heading-link link link--text focus-inset",
+            "href": "https://fernway.coffee/"
+           },
+           "kids": [
+            {
+             "tag": "img",
+             "ref": 21,
+             "box": [
+              48,
+              24,
+              140,
+              40
+             ],
+             "attrs": {
+              "class": "header__heading-logo",
+              "src": "https://fernway.coffee/cdn/shop/files/fernway-logo.png?v=1&width=280",
+              "alt": "Fernway Coffee"
+             },
+             "display": "inline"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "nav",
+           "ref": 22,
+           "role": "navigation",
+           "name": "Main",
+           "attrs": {
+            "class": "header__inline-menu"
+           },
+           "kids": [
+            {
+             "tag": "ul",
+             "ref": 23,
+             "role": "list",
+             "attrs": {
+              "class": "list-menu list-menu--inline"
+             },
+             "kids": [
+              {
+               "tag": "li",
+               "ref": 24,
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 25,
+                 "attrs": {
+                  "class": "header__menu-item list-menu__item link link--text focus-inset",
+                  "href": "https://fernway.coffee/collections/coffee"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 26,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 27,
+                     "text": "Coffee"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 28,
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 29,
+                 "attrs": {
+                  "class": "header__menu-item list-menu__item link link--text focus-inset",
+                  "href": "https://fernway.coffee/collections/equipment"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 30,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 31,
+                     "text": "Equipment"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 32,
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 33,
+                 "attrs": {
+                  "class": "header__menu-item list-menu__item link link--text focus-inset",
+                  "href": "https://fernway.coffee/pages/subscriptions"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 34,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 35,
+                     "text": "Subscriptions"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 36,
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 37,
+                 "attrs": {
+                  "class": "header__menu-item list-menu__item link link--text focus-inset",
+                  "href": "https://fernway.coffee/pages/wholesale"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 38,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 39,
+                     "text": "Wholesale"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 40,
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 41,
+                 "attrs": {
+                  "class": "header__menu-item list-menu__item link link--text focus-inset",
+                  "href": "https://fernway.coffee/pages/about"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 42,
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 43,
+                     "text": "About"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "list-item"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 44,
+           "display": "flex",
+           "attrs": {
+            "class": "header__icons"
+           },
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 45,
+             "attrs": {
+              "class": "header__icon header__icon--search link focus-inset",
+              "href": "https://fernway.coffee/search"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 46,
+               "srOnly": true,
+               "attrs": {
+                "class": "visually-hidden"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 47,
+                 "text": "Search"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "a",
+             "ref": 48,
+             "attrs": {
+              "class": "header__icon header__icon--account link focus-inset",
+              "href": "https://fernway.coffee/account/login"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 49,
+               "srOnly": true,
+               "attrs": {
+                "class": "visually-hidden"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 50,
+                 "text": "Log in"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "a",
+             "ref": 51,
+             "attrs": {
+              "class": "header__icon header__icon--cart link focus-inset",
+              "id": "cart-icon-bubble",
+              "href": "https://fernway.coffee/cart"
+             },
+             "kids": [
+              {
+               "tag": "span",
+               "ref": 52,
+               "srOnly": true,
+               "attrs": {
+                "class": "visually-hidden"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 53,
+                 "text": "Cart"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "div",
+               "ref": 54,
+               "attrs": {
+                "class": "cart-count-bubble"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 55,
+                 "srOnly": true,
+                 "attrs": {
+                  "class": "visually-hidden"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 56,
+                   "text": "2 items"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "main",
+     "ref": 57,
+     "role": "main",
+     "attrs": {
+      "id": "MainContent",
+      "class": "content-for-layout focus-none"
+     },
+     "kids": [
+      {
+       "tag": "nav",
+       "ref": 58,
+       "role": "navigation",
+       "name": "Breadcrumb",
+       "attrs": {
+        "class": "breadcrumbs page-width"
+       },
+       "kids": [
+        {
+         "tag": "ol",
+         "ref": 59,
+         "role": "list",
+         "attrs": {
+          "class": "breadcrumbs__list"
+         },
+         "kids": [
+          {
+           "tag": "li",
+           "ref": 60,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 61,
+             "attrs": {
+              "href": "https://fernway.coffee/"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 62,
+               "text": "Home"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 63,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 64,
+             "attrs": {
+              "href": "https://fernway.coffee/collections/coffee"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 65,
+               "text": "Coffee"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 66,
+           "kids": [
+            {
+             "tag": "a",
+             "ref": 67,
+             "attrs": {
+              "href": "https://fernway.coffee/collections/single-origin"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 68,
+               "text": "Single origin"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          },
+          {
+           "tag": "li",
+           "ref": 69,
+           "kids": [
+            {
+             "tag": "span",
+             "ref": 70,
+             "attrs": {
+              "aria-current": "page"
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 71,
+               "text": "Ethiopia Guji Hambela Natural"
+              }
+             ],
+             "display": "inline"
+            }
+           ],
+           "display": "list-item"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 72,
+       "attrs": {
+        "id": "shopify-section-template--main__main",
+        "class": "shopify-section section"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 73,
+         "display": "grid",
+         "attrs": {
+          "class": "product product--large product--left grid grid--1-col grid--2-col-tablet page-width"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 74,
+           "box": [
+            680,
+            160,
+            560,
+            900
+           ],
+           "attrs": {
+            "class": "product__info-wrapper grid__item"
+           },
+           "kids": [
+            {
+             "tag": "div",
+             "ref": 75,
+             "attrs": {
+              "class": "product__info-container"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 76,
+               "attrs": {
+                "class": "product__title"
+               },
+               "kids": [
+                {
+                 "tag": "h1",
+                 "ref": 77,
+                 "font": {
+                  "size": 32,
+                  "weight": 600
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 78,
+                   "text": "Ethiopia Guji Hambela Natural"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 79,
+               "attrs": {
+                "class": "price price--large price--on-sale price--show-badge",
+                "id": "price-template--main"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 80,
+                 "attrs": {
+                  "class": "price__container"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 81,
+                   "attrs": {
+                    "class": "price__sale"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 82,
+                     "srOnly": true,
+                     "attrs": {
+                      "class": "visually-hidden"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 83,
+                       "text": "Sale price"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 84,
+                     "text": " "
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 85,
+                     "font": {
+                      "size": 20,
+                      "weight": 400
+                     },
+                     "attrs": {
+                      "class": "price-item price-item--sale price-item--last"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 86,
+                       "text": "$22.00"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 87,
+                     "text": " "
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 88,
+                     "srOnly": true,
+                     "attrs": {
+                      "class": "visually-hidden"
+                     },
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 89,
+                       "text": "Regular price"
+                      }
+                     ],
+                     "display": "inline"
+                    },
+                    {
+                     "tag": "#text",
+                     "ref": 90,
+                     "text": " "
+                    },
+                    {
+                     "tag": "span",
+                     "ref": 91,
+                     "kids": [
+                      {
+                       "tag": "s",
+                       "ref": 92,
+                       "struck": true,
+                       "attrs": {
+                        "class": "price-item price-item--regular"
+                       },
+                       "kids": [
+                        {
+                         "tag": "#text",
+                         "ref": 93,
+                         "text": "$26.00"
+                        }
+                       ],
+                       "display": "inline"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "span",
+                 "ref": 94,
+                 "font": {
+                  "size": 12,
+                  "weight": 400
+                 },
+                 "attrs": {
+                  "class": "badge price__badge-sale color-scheme-4"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 95,
+                   "text": "Sale"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 96,
+               "attrs": {
+                "class": "product__unit-price caption"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 97,
+                 "srOnly": true,
+                 "attrs": {
+                  "class": "visually-hidden"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 98,
+                   "text": "Unit price"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 99,
+                 "text": " "
+                },
+                {
+                 "tag": "span",
+                 "ref": 100,
+                 "attrs": {
+                  "class": "unit-price"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 101,
+                   "text": "$8.80 / 100 g"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 102,
+               "font": {
+                "size": 14,
+                "weight": 400
+               },
+               "attrs": {
+                "class": "product__inventory"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 103,
+                 "text": "In stock, ships in 1–2 business days"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "a",
+               "ref": 104,
+               "attrs": {
+                "class": "product__rating-link",
+                "href": "https://fernway.coffee/products/ethiopia-guji-hambela?variant=44721&utm_source=newsletter&utm_medium=email#reviews"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 105,
+                 "role": "img",
+                 "name": "4.8 out of 5 stars",
+                 "attrs": {
+                  "class": "rating"
+                 },
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 106,
+                 "text": " "
+                },
+                {
+                 "tag": "span",
+                 "ref": 107,
+                 "attrs": {
+                  "class": "rating-count caption"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 108,
+                   "text": "126 reviews"
+                  }
+                 ],
+                 "display": "inline"
+                }
+               ],
+               "display": "inline"
+              },
+              {
+               "tag": "form",
+               "ref": 109,
+               "attrs": {
+                "class": "form product-form",
+                "id": "product-form-template--main"
+               },
+               "kids": [
+                {
+                 "tag": "fieldset",
+                 "ref": 110,
+                 "role": "group",
+                 "name": "Size",
+                 "attrs": {
+                  "class": "js product-form__input product-form__input--pill"
+                 },
+                 "kids": [
+                  {
+                   "tag": "legend",
+                   "ref": 111,
+                   "attrs": {
+                    "class": "form__label"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 112,
+                     "text": "Size"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "input",
+                   "ref": 113,
+                   "name": "250 g",
+                   "form": {
+                    "kind": "radio",
+                    "checked": true
+                   },
+                   "attrs": {
+                    "type": "radio",
+                    "id": "template--main-1-0"
+                   },
+                   "display": "inline-block"
+                  },
+                  {
+                   "tag": "label",
+                   "ref": 114,
+                   "attrs": {
+                    "class": "pill"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 115,
+                     "text": "250 g"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "input",
+                   "ref": 116,
+                   "name": "1 kg",
+                   "form": {
+                    "kind": "radio",
+                    "checked": false
+                   },
+                   "attrs": {
+                    "type": "radio",
+                    "id": "template--main-1-1"
+                   },
+                   "display": "inline-block"
+                  },
+                  {
+                   "tag": "label",
+                   "ref": 117,
+                   "attrs": {
+                    "class": "pill"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 118,
+                     "text": "1 kg"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 119,
+                 "attrs": {
+                  "class": "product-form__input product-form__input--dropdown"
+                 },
+                 "kids": [
+                  {
+                   "tag": "label",
+                   "ref": 120,
+                   "attrs": {
+                    "class": "form__label"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 121,
+                     "text": "Grind"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 122,
+                   "attrs": {
+                    "class": "select"
+                   },
+                   "kids": [
+                    {
+                     "tag": "select",
+                     "ref": 123,
+                     "name": "Grind",
+                     "form": {
+                      "kind": "select",
+                      "value": "Whole bean",
+                      "options": [
+                       {
+                        "text": "Whole bean",
+                        "selected": true,
+                        "disabled": false
+                       },
+                       {
+                        "text": "Espresso",
+                        "selected": false,
+                        "disabled": false
+                       },
+                       {
+                        "text": "Filter",
+                        "selected": false,
+                        "disabled": false
+                       },
+                       {
+                        "text": "French press - Sold out",
+                        "selected": false,
+                        "disabled": true
+                       }
+                      ]
+                     },
+                     "attrs": {
+                      "id": "Option-template--main-1",
+                      "class": "select__select"
+                     },
+                     "display": "inline-block"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 124,
+                 "role": "group",
+                 "name": "Purchase",
+                 "display": "flex",
+                 "attrs": {
+                  "class": "purchase-options"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 125,
+                   "attrs": {
+                    "type": "button",
+                    "class": "purchase-option purchase-option--selected",
+                    "aria-pressed": "true"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 126,
+                     "text": "One-time purchase"
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "button",
+                   "ref": 127,
+                   "attrs": {
+                    "type": "button",
+                    "class": "purchase-option",
+                    "aria-pressed": "false"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 128,
+                     "text": "Subscribe and save 10%"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ]
+                },
+                {
+                 "tag": "div",
+                 "ref": 129,
+                 "attrs": {
+                  "class": "product-form__quantity"
+                 },
+                 "kids": [
+                  {
+                   "tag": "label",
+                   "ref": 130,
+                   "attrs": {
+                    "class": "quantity__label form__label"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 131,
+                     "text": "Quantity"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "div",
+                   "ref": 132,
+                   "display": "flex",
+                   "attrs": {
+                    "class": "quantity"
+                   },
+                   "kids": [
+                    {
+                     "tag": "button",
+                     "ref": 133,
+                     "name": "Decrease quantity for Ethiopia Guji Hambela Natural",
+                     "attrs": {
+                      "class": "quantity__button",
+                      "type": "button"
+                     },
+                     "display": "block"
+                    },
+                    {
+                     "tag": "input",
+                     "ref": 134,
+                     "name": "Quantity",
+                     "form": {
+                      "kind": "number",
+                      "value": "1"
+                     },
+                     "attrs": {
+                      "class": "quantity__input",
+                      "type": "number",
+                      "min": "1"
+                     },
+                     "display": "block"
+                    },
+                    {
+                     "tag": "button",
+                     "ref": 135,
+                     "name": "Increase quantity for Ethiopia Guji Hambela Natural",
+                     "attrs": {
+                      "class": "quantity__button",
+                      "type": "button"
+                     },
+                     "display": "block"
+                    }
+                   ]
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 136,
+                 "attrs": {
+                  "class": "product-form__buttons"
+                 },
+                 "kids": [
+                  {
+                   "tag": "button",
+                   "ref": 137,
+                   "attrs": {
+                    "type": "submit",
+                    "class": "product-form__submit button button--full-width"
+                   },
+                   "kids": [
+                    {
+                     "tag": "span",
+                     "ref": 138,
+                     "kids": [
+                      {
+                       "tag": "#text",
+                       "ref": 139,
+                       "text": "Add to cart"
+                      }
+                     ],
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "inline-block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 140,
+           "box": [
+            40,
+            160,
+            600,
+            1220
+           ],
+           "attrs": {
+            "class": "product__media-wrapper grid__item"
+           },
+           "kids": [
+            {
+             "tag": "ul",
+             "ref": 141,
+             "role": "list",
+             "attrs": {
+              "class": "product__media-list contains-media grid grid--peek list-unstyled slider slider--mobile"
+             },
+             "kids": [
+              {
+               "tag": "li",
+               "ref": 142,
+               "attrs": {
+                "class": "product__media-item grid__item slider__slide is-active",
+                "id": "Slide-template--main-1"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 143,
+                 "attrs": {
+                  "class": "product-media-container media-type-image media-fit-contain"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 144,
+                   "attrs": {
+                    "class": "product__media media media--transparent"
+                   },
+                   "kids": [
+                    {
+                     "tag": "img",
+                     "ref": 145,
+                     "box": [
+                      40,
+                      160,
+                      600,
+                      600
+                     ],
+                     "attrs": {
+                      "src": "https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=720",
+                      "srcset-best": "https://fernway.coffee/cdn/shop/files/hambela-bag-front.jpg?v=1733412&width=2048",
+                      "alt": "Bag of Ethiopia Guji Hambela Natural, front",
+                      "natural": "2048x2048"
+                     },
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 146,
+               "attrs": {
+                "class": "product__media-item grid__item slider__slide",
+                "id": "Slide-template--main-2"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 147,
+                 "attrs": {
+                  "class": "product-media-container media-type-image media-fit-contain"
+                 },
+                 "kids": [
+                  {
+                   "tag": "div",
+                   "ref": 148,
+                   "attrs": {
+                    "class": "product__media media media--transparent"
+                   },
+                   "kids": [
+                    {
+                     "tag": "img",
+                     "ref": 149,
+                     "box": [
+                      40,
+                      780,
+                      600,
+                      600
+                     ],
+                     "attrs": {
+                      "src": "https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=720",
+                      "srcset-best": "https://fernway.coffee/cdn/shop/files/hambela-beans.jpg?v=1733412&width=2048",
+                      "alt": "Roasted beans in a cupping bowl",
+                      "natural": "2048x2048"
+                     },
+                     "display": "inline"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "list-item"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ]
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 150,
+       "attrs": {
+        "id": "shopify-section-template--details",
+        "class": "shopify-section section product-details"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 151,
+         "attrs": {
+          "class": "page-width"
+         },
+         "kids": [
+          {
+           "tag": "div",
+           "ref": 152,
+           "attrs": {
+            "class": "product__description rte"
+           },
+           "kids": [
+            {
+             "tag": "h2",
+             "ref": 153,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 154,
+               "text": "About this coffee"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "p",
+             "ref": 155,
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 156,
+               "text": "Hambela sits high in the Guji zone, where the Alo washing station buys cherry from 640 smallholder farms. This lot was dried whole on raised beds for 21 days, which gives it a jammy body and a long, sweet finish. We roast it light to keep the florals."
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "h2",
+             "ref": 157,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 158,
+               "text": "Specs"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 159,
+             "attrs": {
+              "class": "product-specs"
+             },
+             "kids": [
+              {
+               "tag": "p",
+               "ref": 160,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 161,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 162,
+                   "text": "Origin"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 163,
+                 "text": " - Hambela Wamena, Guji, Ethiopia"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 164,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 165,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 166,
+                   "text": "Producer"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 167,
+                 "text": " - Alo washing station, 640 smallholders"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 168,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 169,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 170,
+                   "text": "Process"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 171,
+                 "text": " - Natural, dried 21 days on raised beds"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 172,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 173,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 174,
+                   "text": "Variety"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 175,
+                 "text": " - 74110, 74112, local landraces"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 176,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 177,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 178,
+                   "text": "Altitude"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 179,
+                 "text": " - 1,950–2,250 masl"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 180,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 181,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 182,
+                   "text": "Harvest"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 183,
+                 "text": " - November 2025 – January 2026"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 184,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 185,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 186,
+                   "text": "Roast"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 187,
+                 "text": " - Light"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 188,
+               "attrs": {
+                "class": "product-specs__row"
+               },
+               "kids": [
+                {
+                 "tag": "span",
+                 "ref": 189,
+                 "attrs": {
+                  "class": "product-specs__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 190,
+                   "text": "Tasting notes"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "#text",
+                 "ref": 191,
+                 "text": " - Strawberry, cacao nib, jasmine"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "h2",
+             "ref": 192,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 193,
+               "text": "Brew guide"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "h3",
+             "ref": 194,
+             "font": {
+              "size": 20,
+              "weight": 600
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 195,
+               "text": "Pour-over (V60)"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "div",
+             "ref": 196,
+             "display": "grid",
+             "attrs": {
+              "class": "recipe-card"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 197,
+               "attrs": {
+                "class": "recipe-card__stat"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 198,
+                 "font": {
+                  "size": 12,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "recipe-card__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 199,
+                   "text": "Dose"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 200,
+                 "attrs": {
+                  "class": "recipe-card__value"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 201,
+                   "text": "20 g coffee"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 202,
+               "attrs": {
+                "class": "recipe-card__stat"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 203,
+                 "font": {
+                  "size": 12,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "recipe-card__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 204,
+                   "text": "Water"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 205,
+                 "attrs": {
+                  "class": "recipe-card__value"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 206,
+                   "text": "320 g at 94 °C"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 207,
+               "attrs": {
+                "class": "recipe-card__stat"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 208,
+                 "font": {
+                  "size": 12,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "recipe-card__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 209,
+                   "text": "Ratio"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 210,
+                 "attrs": {
+                  "class": "recipe-card__value"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 211,
+                   "text": "1:16"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 212,
+               "attrs": {
+                "class": "recipe-card__stat"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 213,
+                 "font": {
+                  "size": 12,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "recipe-card__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 214,
+                   "text": "Grind"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 215,
+                 "attrs": {
+                  "class": "recipe-card__value"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 216,
+                   "text": "Medium-fine"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 217,
+               "attrs": {
+                "class": "recipe-card__stat"
+               },
+               "kids": [
+                {
+                 "tag": "div",
+                 "ref": 218,
+                 "font": {
+                  "size": 12,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "recipe-card__label"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 219,
+                   "text": "Total time"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 220,
+                 "attrs": {
+                  "class": "recipe-card__value"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 221,
+                   "text": "3:00–3:30"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              }
+             ]
+            },
+            {
+             "tag": "ol",
+             "ref": 222,
+             "attrs": {
+              "class": "brew-steps"
+             },
+             "kids": [
+              {
+               "tag": "li",
+               "ref": 223,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 224,
+                 "text": "Rinse the paper filter with hot water and pour that water away."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 225,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 226,
+                 "text": "Add the coffee and pour 50 g of water to bloom. Wait 40 seconds."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 227,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 228,
+                 "text": "Pour to 200 g in slow circles by 1:15."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 229,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 230,
+                 "text": "Pour to 320 g by 2:00, then give the brewer a gentle swirl."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 231,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 232,
+                 "text": "Let it drain. Aim to finish between 3:00 and 3:30."
+                }
+               ],
+               "display": "list-item"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "h3",
+             "ref": 233,
+             "font": {
+              "size": 20,
+              "weight": 600
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 234,
+               "text": "Espresso"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "dl",
+             "ref": 235,
+             "attrs": {
+              "class": "recipe-list"
+             },
+             "kids": [
+              {
+               "tag": "dt",
+               "ref": 236,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 237,
+                 "text": "Dose"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dd",
+               "ref": 238,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 239,
+                 "text": "18 g"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dt",
+               "ref": 240,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 241,
+                 "text": "Yield"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dd",
+               "ref": 242,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 243,
+                 "text": "42 g"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dt",
+               "ref": 244,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 245,
+                 "text": "Time"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dd",
+               "ref": 246,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 247,
+                 "text": "28–32 s"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dt",
+               "ref": 248,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 249,
+                 "text": "Temperature"
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "dd",
+               "ref": 250,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 251,
+                 "text": "93 °C"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "h2",
+             "ref": 252,
+             "font": {
+              "size": 24,
+              "weight": 600
+             },
+             "kids": [
+              {
+               "tag": "#text",
+               "ref": 253,
+               "text": "Shipping and returns"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "ul",
+             "ref": 254,
+             "kids": [
+              {
+               "tag": "li",
+               "ref": 255,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 256,
+                 "text": "Free shipping on US orders over $40."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 257,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 258,
+                 "text": "We roast on Mondays and Thursdays and ship within 2 business days."
+                }
+               ],
+               "display": "list-item"
+              },
+              {
+               "tag": "li",
+               "ref": 259,
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 260,
+                 "text": "Unopened bags can be returned within 30 days."
+                }
+               ],
+               "display": "list-item"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 261,
+       "attrs": {
+        "id": "reviews",
+        "class": "shopify-section section product-reviews"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 262,
+         "attrs": {
+          "class": "page-width"
+         },
+         "kids": [
+          {
+           "tag": "h2",
+           "ref": 263,
+           "font": {
+            "size": 24,
+            "weight": 600
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 264,
+             "text": "Reviews"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "div",
+           "ref": 265,
+           "attrs": {
+            "class": "reviews-list"
+           },
+           "kids": [
+            {
+             "tag": "article",
+             "ref": 266,
+             "attrs": {
+              "class": "review"
+             },
+             "kids": [
+              {
+               "tag": "header",
+               "ref": 267,
+               "attrs": {
+                "class": "review__header"
+               },
+               "kids": [
+                {
+                 "tag": "h3",
+                 "ref": 268,
+                 "font": {
+                  "size": 18,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "review__title"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 269,
+                   "text": "Strawberry jam in a cup"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 270,
+                 "display": "flex",
+                 "attrs": {
+                  "class": "review__meta"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 271,
+                   "attrs": {
+                    "class": "review__author"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 272,
+                     "text": "by Dana R."
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "time",
+                   "ref": 273,
+                   "attrs": {
+                    "class": "review__date",
+                    "datetime": "2026-12-02"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 274,
+                     "text": "Dec 2, 2026"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ]
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 275,
+               "role": "img",
+               "name": "5 out of 5 stars",
+               "attrs": {
+                "class": "review__stars"
+               },
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 276,
+               "attrs": {
+                "class": "review__body"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 277,
+                 "text": "Big strawberry on the first sip and it gets more chocolatey as it cools. Best at 1:16 on my V60."
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "article",
+             "ref": 278,
+             "attrs": {
+              "class": "review"
+             },
+             "kids": [
+              {
+               "tag": "header",
+               "ref": 279,
+               "attrs": {
+                "class": "review__header"
+               },
+               "kids": [
+                {
+                 "tag": "h3",
+                 "ref": 280,
+                 "font": {
+                  "size": 18,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "review__title"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 281,
+                   "text": "Great as espresso too"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 282,
+                 "display": "flex",
+                 "attrs": {
+                  "class": "review__meta"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 283,
+                   "attrs": {
+                    "class": "review__author"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 284,
+                     "text": "by Marcus T."
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "time",
+                   "ref": 285,
+                   "attrs": {
+                    "class": "review__date",
+                    "datetime": "2026-11-28"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 286,
+                     "text": "Nov 28, 2026"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ]
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 287,
+               "role": "img",
+               "name": "5 out of 5 stars",
+               "attrs": {
+                "class": "review__stars"
+               },
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 288,
+               "attrs": {
+                "class": "review__body"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 289,
+                 "text": "Pulled it 1:2.3 and it tastes like a fruit tart. Grind finer than you think."
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            },
+            {
+             "tag": "article",
+             "ref": 290,
+             "attrs": {
+              "class": "review"
+             },
+             "kids": [
+              {
+               "tag": "header",
+               "ref": 291,
+               "attrs": {
+                "class": "review__header"
+               },
+               "kids": [
+                {
+                 "tag": "h3",
+                 "ref": 292,
+                 "font": {
+                  "size": 18,
+                  "weight": 600
+                 },
+                 "attrs": {
+                  "class": "review__title"
+                 },
+                 "kids": [
+                  {
+                   "tag": "#text",
+                   "ref": 293,
+                   "text": "A little too wild for me"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 294,
+                 "display": "flex",
+                 "attrs": {
+                  "class": "review__meta"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 295,
+                   "attrs": {
+                    "class": "review__author"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 296,
+                     "text": "by Priya K."
+                    }
+                   ],
+                   "display": "block"
+                  },
+                  {
+                   "tag": "time",
+                   "ref": 297,
+                   "attrs": {
+                    "class": "review__date",
+                    "datetime": "2026-11-19"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 298,
+                     "text": "Nov 19, 2026"
+                    }
+                   ],
+                   "display": "block"
+                  }
+                 ]
+                }
+               ],
+               "display": "block"
+              },
+              {
+               "tag": "div",
+               "ref": 299,
+               "role": "img",
+               "name": "4 out of 5 stars",
+               "attrs": {
+                "class": "review__stars"
+               },
+               "display": "block"
+              },
+              {
+               "tag": "p",
+               "ref": 300,
+               "attrs": {
+                "class": "review__body"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 301,
+                 "text": "Lovely florals but a bit boozy for my taste. My partner loves it."
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "block"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "button",
+           "ref": 302,
+           "attrs": {
+            "type": "button",
+            "class": "button button--secondary"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 303,
+             "text": "Load more reviews"
+            }
+           ],
+           "display": "inline-block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "section",
+       "ref": 304,
+       "attrs": {
+        "class": "shopify-section section related-products"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 305,
+         "attrs": {
+          "class": "page-width"
+         },
+         "kids": [
+          {
+           "tag": "h2",
+           "ref": 306,
+           "attrs": {
+            "class": "related-products__heading"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 307,
+             "text": "You may also like"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "ul",
+           "ref": 308,
+           "role": "list",
+           "attrs": {
+            "class": "grid product-grid grid--4-col-desktop"
+           },
+           "kids": [
+            {
+             "tag": "li",
+             "ref": 309,
+             "attrs": {
+              "class": "grid__item"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 310,
+               "attrs": {
+                "class": "card-wrapper product-card-wrapper"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 311,
+                 "attrs": {
+                  "class": "card__media",
+                  "href": "https://fernway.coffee/products/colombia-huila-pink-bourbon"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 312,
+                   "box": [
+                    40,
+                    2400,
+                    280,
+                    280
+                   ],
+                   "attrs": {
+                    "src": "https://fernway.coffee/cdn/shop/files/colombia-huila-pink-bourbon.jpg?v=1&width=360",
+                    "alt": "Colombia Huila Pink Bourbon"
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "h3",
+                 "ref": 313,
+                 "attrs": {
+                  "class": "card__heading"
+                 },
+                 "kids": [
+                  {
+                   "tag": "a",
+                   "ref": 314,
+                   "attrs": {
+                    "href": "https://fernway.coffee/products/colombia-huila-pink-bourbon"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 315,
+                     "text": "Colombia Huila Pink Bourbon"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 316,
+                 "attrs": {
+                  "class": "price"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 317,
+                   "srOnly": true,
+                   "attrs": {
+                    "class": "visually-hidden"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 318,
+                     "text": "Regular price"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 319,
+                   "text": " "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 320,
+                   "attrs": {
+                    "class": "price-item price-item--regular"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 321,
+                     "text": "$24.00"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 322,
+             "attrs": {
+              "class": "grid__item"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 323,
+               "attrs": {
+                "class": "card-wrapper product-card-wrapper"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 324,
+                 "attrs": {
+                  "class": "card__media",
+                  "href": "https://fernway.coffee/products/kenya-nyeri-gatomboya"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 325,
+                   "box": [
+                    340,
+                    2400,
+                    280,
+                    280
+                   ],
+                   "attrs": {
+                    "src": "https://fernway.coffee/cdn/shop/files/kenya-nyeri-gatomboya.jpg?v=1&width=360",
+                    "alt": "Kenya Nyeri Gatomboya AA"
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "h3",
+                 "ref": 326,
+                 "attrs": {
+                  "class": "card__heading"
+                 },
+                 "kids": [
+                  {
+                   "tag": "a",
+                   "ref": 327,
+                   "attrs": {
+                    "href": "https://fernway.coffee/products/kenya-nyeri-gatomboya"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 328,
+                     "text": "Kenya Nyeri Gatomboya AA"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 329,
+                 "attrs": {
+                  "class": "price"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 330,
+                   "srOnly": true,
+                   "attrs": {
+                    "class": "visually-hidden"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 331,
+                     "text": "Regular price"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 332,
+                   "text": " "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 333,
+                   "attrs": {
+                    "class": "price-item price-item--regular"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 334,
+                     "text": "$25.00"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 335,
+             "attrs": {
+              "class": "grid__item"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 336,
+               "attrs": {
+                "class": "card-wrapper product-card-wrapper"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 337,
+                 "attrs": {
+                  "class": "card__media",
+                  "href": "https://fernway.coffee/products/house-espresso"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 338,
+                   "box": [
+                    640,
+                    2400,
+                    280,
+                    280
+                   ],
+                   "attrs": {
+                    "src": "https://fernway.coffee/cdn/shop/files/house-espresso.jpg?v=1&width=360",
+                    "alt": "Fernway House Espresso"
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "h3",
+                 "ref": 339,
+                 "attrs": {
+                  "class": "card__heading"
+                 },
+                 "kids": [
+                  {
+                   "tag": "a",
+                   "ref": 340,
+                   "attrs": {
+                    "href": "https://fernway.coffee/products/house-espresso"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 341,
+                     "text": "Fernway House Espresso"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 342,
+                 "attrs": {
+                  "class": "price"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 343,
+                   "srOnly": true,
+                   "attrs": {
+                    "class": "visually-hidden"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 344,
+                     "text": "Regular price"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 345,
+                   "text": " "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 346,
+                   "attrs": {
+                    "class": "price-item price-item--regular"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 347,
+                     "text": "$18.00"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 348,
+             "attrs": {
+              "class": "grid__item"
+             },
+             "kids": [
+              {
+               "tag": "div",
+               "ref": 349,
+               "attrs": {
+                "class": "card-wrapper product-card-wrapper"
+               },
+               "kids": [
+                {
+                 "tag": "a",
+                 "ref": 350,
+                 "attrs": {
+                  "class": "card__media",
+                  "href": "https://fernway.coffee/products/decaf-peru-cajamarca"
+                 },
+                 "kids": [
+                  {
+                   "tag": "img",
+                   "ref": 351,
+                   "box": [
+                    940,
+                    2400,
+                    280,
+                    280
+                   ],
+                   "attrs": {
+                    "src": "https://fernway.coffee/cdn/shop/files/decaf-peru-cajamarca.jpg?v=1&width=360",
+                    "alt": "Decaf Peru Cajamarca"
+                   },
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "inline"
+                },
+                {
+                 "tag": "h3",
+                 "ref": 352,
+                 "attrs": {
+                  "class": "card__heading"
+                 },
+                 "kids": [
+                  {
+                   "tag": "a",
+                   "ref": 353,
+                   "attrs": {
+                    "href": "https://fernway.coffee/products/decaf-peru-cajamarca"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 354,
+                     "text": "Decaf Peru Cajamarca"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                },
+                {
+                 "tag": "div",
+                 "ref": 355,
+                 "attrs": {
+                  "class": "price"
+                 },
+                 "kids": [
+                  {
+                   "tag": "span",
+                   "ref": 356,
+                   "srOnly": true,
+                   "attrs": {
+                    "class": "visually-hidden"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 357,
+                     "text": "Regular price"
+                    }
+                   ],
+                   "display": "inline"
+                  },
+                  {
+                   "tag": "#text",
+                   "ref": 358,
+                   "text": " "
+                  },
+                  {
+                   "tag": "span",
+                   "ref": 359,
+                   "attrs": {
+                    "class": "price-item price-item--regular"
+                   },
+                   "kids": [
+                    {
+                     "tag": "#text",
+                     "ref": 360,
+                     "text": "$20.00"
+                    }
+                   ],
+                   "display": "inline"
+                  }
+                 ],
+                 "display": "block"
+                }
+               ],
+               "display": "block"
+              }
+             ],
+             "display": "list-item"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    },
+    {
+     "tag": "footer",
+     "ref": 361,
+     "role": "contentinfo",
+     "attrs": {
+      "class": "footer color-scheme-1 gradient section-sections--footer-padding"
+     },
+     "kids": [
+      {
+       "tag": "div",
+       "ref": 362,
+       "attrs": {
+        "class": "footer__content-top page-width"
+       },
+       "kids": [
+        {
+         "tag": "div",
+         "ref": 363,
+         "attrs": {
+          "class": "footer-block footer-block--newsletter"
+         },
+         "kids": [
+          {
+           "tag": "h2",
+           "ref": 364,
+           "attrs": {
+            "class": "footer-block__heading"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 365,
+             "text": "Join our list"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "form",
+           "ref": 366,
+           "attrs": {
+            "class": "footer__newsletter newsletter-form",
+            "id": "ContactFooter"
+           },
+           "kids": [
+            {
+             "tag": "input",
+             "ref": 367,
+             "name": "Email",
+             "form": {
+              "kind": "text",
+              "value": "",
+              "placeholder": "Email"
+             },
+             "attrs": {
+              "type": "email"
+             },
+             "display": "inline-block"
+            },
+            {
+             "tag": "button",
+             "ref": 368,
+             "name": "Subscribe",
+             "attrs": {
+              "type": "submit",
+              "class": "newsletter-form__button field__button"
+             },
+             "display": "inline-block"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        },
+        {
+         "tag": "div",
+         "ref": 369,
+         "attrs": {
+          "class": "footer-block footer-block--menu"
+         },
+         "kids": [
+          {
+           "tag": "h2",
+           "ref": 370,
+           "attrs": {
+            "class": "footer-block__heading"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 371,
+             "text": "Help"
+            }
+           ],
+           "display": "block"
+          },
+          {
+           "tag": "ul",
+           "ref": 372,
+           "attrs": {
+            "class": "footer-block__details-content list-unstyled"
+           },
+           "kids": [
+            {
+             "tag": "li",
+             "ref": 373,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 374,
+               "attrs": {
+                "href": "https://fernway.coffee/pages/faq"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 375,
+                 "text": "FAQ"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 376,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 377,
+               "attrs": {
+                "href": "https://fernway.coffee/policies/shipping-policy"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 378,
+                 "text": "Shipping"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 379,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 380,
+               "attrs": {
+                "href": "https://fernway.coffee/policies/refund-policy"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 381,
+                 "text": "Returns"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            },
+            {
+             "tag": "li",
+             "ref": 382,
+             "kids": [
+              {
+               "tag": "a",
+               "ref": 383,
+               "attrs": {
+                "href": "https://fernway.coffee/pages/contact"
+               },
+               "kids": [
+                {
+                 "tag": "#text",
+                 "ref": 384,
+                 "text": "Contact"
+                }
+               ],
+               "display": "inline"
+              }
+             ],
+             "display": "list-item"
+            }
+           ],
+           "display": "block"
+          }
+         ],
+         "display": "block"
+        }
+       ],
+       "display": "block"
+      },
+      {
+       "tag": "div",
+       "ref": 385,
+       "attrs": {
+        "class": "footer__content-bottom"
+       },
+       "kids": [
+        {
+         "tag": "small",
+         "ref": 386,
+         "attrs": {
+          "class": "copyright__content"
+         },
+         "kids": [
+          {
+           "tag": "#text",
+           "ref": 387,
+           "text": "© 2026, "
+          },
+          {
+           "tag": "a",
+           "ref": 388,
+           "attrs": {
+            "href": "https://fernway.coffee/"
+           },
+           "kids": [
+            {
+             "tag": "#text",
+             "ref": 389,
+             "text": "Fernway Coffee"
+            }
+           ],
+           "display": "inline"
+          },
+          {
+           "tag": "#text",
+           "ref": 390,
+           "text": ". Roasted in Portland, Oregon."
+          }
+         ],
+         "display": "inline"
+        }
+       ],
+       "display": "block"
+      }
+     ],
+     "display": "block"
+    }
+   ],
+   "display": "block"
+  },
+  "stats": {
+   "nodes": 391,
+   "textChars": 2346,
+   "hiddenSkipped": 0,
+   "shadowRoots": 0,
+   "framesUnreadable": 0,
+   "canvasArea": 0,
+   "viewportArea": 1024000,
+   "pdf": false,
+   "truncated": false,
+   "ms": 1
+  },
+  "gather": null,
+  "viewport": {
+   "width": 1280,
+   "height": 800,
+   "scrollX": 0,
+   "scrollY": 0,
+   "dpr": 1
+  }
+ }
+]

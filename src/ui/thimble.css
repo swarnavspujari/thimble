@@ -1,0 +1,295 @@
+/* Thimble components. Needs tokens.css and base.css (link them first).
+ * Contents: Thimble icons, the in-page picker (outline, label chip, hint bar), the result
+ * preview panel, and the "kit" checklist row. The picker lives on any web page, inside a
+ * shadow root, so it never uses the page's fonts or colors and sits on the top layer. */
+
+/* Thimble icons ---------------------------------------------------------------------------- */
+
+.n-i-page { -webkit-mask-image: url(../../icons/page.svg); mask-image: url(../../icons/page.svg); }
+.n-i-pointer-pick { -webkit-mask-image: url(../../icons/pointer-pick.svg); mask-image: url(../../icons/pointer-pick.svg); }
+.n-i-part { -webkit-mask-image: url(../../icons/part.svg); mask-image: url(../../icons/part.svg); }
+.n-i-kit { -webkit-mask-image: url(../../icons/kit.svg); mask-image: url(../../icons/kit.svg); }
+.n-i-image { -webkit-mask-image: url(../../icons/image.svg); mask-image: url(../../icons/image.svg); }
+.n-i-table { -webkit-mask-image: url(../../icons/table.svg); mask-image: url(../../icons/table.svg); }
+.n-i-list { -webkit-mask-image: url(../../icons/list.svg); mask-image: url(../../icons/list.svg); }
+.n-i-code { -webkit-mask-image: url(../../icons/code.svg); mask-image: url(../../icons/code.svg); }
+.n-i-network { -webkit-mask-image: url(../../icons/network.svg); mask-image: url(../../icons/network.svg); }
+.n-i-bug { -webkit-mask-image: url(../../icons/bug.svg); mask-image: url(../../icons/bug.svg); }
+.n-i-shield { -webkit-mask-image: url(../../icons/shield.svg); mask-image: url(../../icons/shield.svg); }
+
+/* In-page picker ---------------------------------------------------------------------------- *
+ * .n-pick-outline is a fixed box the script moves over the part under the pointer. Two rings
+ * (accent inside, ink outside) keep it visible on light and dark pages alike. */
+
+.n-pick-outline {
+  position: fixed;
+  z-index: var(--z-page-overlay);
+  border-radius: var(--radius-xs);
+  background: rgba(52, 209, 165, 0.1);
+  box-shadow:
+    0 0 0 2px var(--accent),
+    0 0 0 3px rgba(18, 19, 21, 0.7);
+  pointer-events: none;
+  transition:
+    top var(--dur-fast) var(--ease-move),
+    left var(--dur-fast) var(--ease-move),
+    width var(--dur-fast) var(--ease-move),
+    height var(--dur-fast) var(--ease-move);
+}
+
+/* Chosen: the part is locked in while the copy runs */
+.n-pick-outline[data-state='chosen'] {
+  background: rgba(52, 209, 165, 0.18);
+  box-shadow:
+    0 0 0 3px var(--accent),
+    0 0 0 4px rgba(18, 19, 21, 0.7);
+}
+
+/* The label chip sits on the outline's top left edge, outside the part */
+.n-pick-chip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: -2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 320px;
+  height: 24px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  box-shadow: 0 0 0 1px rgba(18, 19, 21, 0.7);
+  color: var(--on-accent);
+  font: var(--fw-strong) var(--fs-caption) / var(--lh-caption) var(--font-text);
+  white-space: nowrap;
+}
+
+.n-pick-chip .n-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.n-pick-chip-meta {
+  overflow: hidden;
+  font-weight: var(--fw-regular);
+  text-overflow: ellipsis;
+}
+
+/* Flip the chip below the part when it touches the top of the window */
+.n-pick-chip[data-side='below'] {
+  top: calc(100% + 6px);
+  bottom: auto;
+}
+
+/* The hint bar: top center while picking. Says what to do and how to stop. */
+.n-pick-hint {
+  position: fixed;
+  top: var(--space-4);
+  left: 50%;
+  z-index: var(--z-page-controls);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  height: 44px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  box-shadow: var(--shadow-3);
+  color: var(--on-ink);
+  font: var(--fs-body) / var(--lh-body) var(--font-text);
+  transform: translateX(-50%);
+  animation: n-rise var(--dur-slow) var(--ease-out);
+}
+
+.n-pick-hint > .n-icon {
+  color: var(--accent);
+}
+
+.n-pick-hint .n-kbd {
+  border-color: rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: var(--on-ink);
+}
+
+.n-pick-hint .n-btn {
+  height: var(--control-sm);
+  border-color: transparent;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--on-ink);
+}
+
+.n-pick-hint .n-btn:hover,
+.n-pick-hint .n-btn.is-hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Result preview panel ---------------------------------------------------------------------- */
+
+.n-preview {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  max-height: 520px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.n-preview-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.n-preview-title {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.n-preview-title > strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.n-preview-body {
+  margin: 0;
+  padding: var(--space-4);
+  overflow: auto;
+  background: var(--bg);
+  color: var(--text);
+  font: var(--fs-caption) / 18px var(--font-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  tab-size: 2;
+}
+
+/* Quiet marks for structure inside the clean text (headings, list bullets) */
+.n-preview-body .n-mark {
+  color: var(--accent-text);
+  font-weight: var(--fw-strong);
+}
+
+.n-preview-foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+.n-preview-stats {
+  display: flex;
+  flex: 1;
+  gap: var(--space-4);
+  color: var(--muted);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Kit checklist row: what goes into "Copy for agent" ---------------------------------------- */
+
+.n-kit {
+  display: grid;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.n-kit-row {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-4);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.n-kit-row + .n-kit-row {
+  border-top: 1px solid var(--line);
+}
+
+.n-kit-row:hover,
+.n-kit-row.is-hover {
+  background: var(--hover);
+}
+
+.n-kit-row > .n-icon {
+  color: var(--muted);
+}
+
+.n-kit-row:has(.n-check:checked) > .n-icon {
+  color: var(--accent-text);
+}
+
+.n-kit-text {
+  display: grid;
+  min-width: 0;
+}
+
+.n-kit-name {
+  font-weight: var(--fw-strong);
+}
+
+.n-kit-desc {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.n-kit-size {
+  color: var(--muted);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* Nothing of this kind on the page: the row stays, dimmed, and says so */
+.n-kit-row[data-empty] {
+  cursor: default;
+}
+
+.n-kit-row[data-empty] .n-kit-name,
+.n-kit-row[data-empty] > .n-icon {
+  color: var(--muted);
+}
+
+.n-kit-row[data-empty]:hover {
+  background: transparent;
+}
+
+/* Forced colors ------------------------------------------------------------------------------ */
+
+@media (forced-colors: active) {
+  .n-pick-outline,
+  .n-pick-outline[data-state='chosen'] {
+    forced-color-adjust: none;
+    background: transparent;
+    box-shadow: none;
+    outline: 3px solid Highlight;
+  }
+
+  .n-pick-chip {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+  }
+
+  .n-pick-hint,
+  .n-preview,
+  .n-kit {
+    border: 1px solid CanvasText;
+  }
+}
