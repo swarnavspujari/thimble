@@ -4,6 +4,23 @@ All notable changes to Thimble are in this file. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-14
+
+### Changed
+
+- **New icon.** A tilted page with a thimble on its corner, in the same dark tile and thread as
+  Spool and Shuttle. The thimble is straight-sided so it no longer reads as a bell at toolbar
+  size, and the 16 and 32 px icons are drawn for their size.
+
+### Fixed
+
+- **Less widget clutter.** Headings that only sit over buttons, tabs or empty widgets ("Ask
+  Alexa", "Feedback / Would you like to") and image-viewer hints ("Click to see full view") are
+  left out. FAQ answers, one-line specs and ratings are kept.
+- **View tabs.** Tabs that switch views are no longer loose words. Tabs that carry a number
+  become one line (`Best (selected) · Cheapest from $294`); tabs that are only names are dropped.
+  The open panel is kept.
+
 ## [0.1.1] - 2026-12-14
 
 ### Fixed

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Thimble",
   "short_name": "Thimble",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Thimble turns any web page into clean text for your AI in one click. Nothing leaves your browser.",
   "minimum_chrome_version": "120",
   "incognito": "not_allowed",
