@@ -436,6 +436,24 @@ Copy (verbatim):
 - Body: "You can make a basic kit now. To allow access later, press Copy for agent again."
 - Buttons: "Make a basic kit" (primary, focused), "Try again" (secondary; asks again).
 
+### B2. The browser could not ask
+
+Shown when `permissions.request` is rejected (not when it resolves `false`, which is B). Brave does
+this from the small window: it shows no prompt at all.
+
+- Small window: `.n-notice-warn` `warning.svg`: "Your browser could not show its access question
+  in this small window." Body: "Open this page in a tab and Thimble will ask again. Or make a basic
+  kit now." Buttons: "Open in a tab" (primary, focused), "Make a basic kit" (secondary).
+- Already in a tab: `.n-notice-warn`: "Your browser could not show its access question." Body: the
+  text of B. Buttons: "Make a basic kit" (primary, focused), "Try again".
+- Last, `.n-caption .n-muted`: "Your browser said: <the browser's message, up to 200 characters>"
+  (left out when the browser gave none). If the tab cannot be opened, a `.n-caption` line above it
+  says "Thimble could not open a tab. Try again, or make a basic kit."
+- "Open in a tab" opens the same kit page (same `#nonce`) in the window of the tab being copied,
+  next to it and active, then closes the small window. The kit page there starts as usual and
+  "Allow access" asks again. In a tab, "Close" closes the tab. A basic kit made from a tab leaves
+  the screenshot out ("the tab was not on screen"), because the kit tab is the visible one.
+
 ### C. Checklist
 
 ```text

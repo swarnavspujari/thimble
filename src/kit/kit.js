@@ -10,6 +10,7 @@ import { ERR, ERROR_TEXT, ThimbleError, toErrorInfo } from '../shared/errors.js'
 import { MSG, makeMessage } from '../shared/protocol.js';
 import { normalizeKitChoices } from '../shared/settings.js';
 import { classifyUrl } from '../shared/urls.js';
+import { askForAccess, closeKitPage, hostedInPopup, openKitInTab } from './access.js';
 import { packZip } from './build.js';
 import { probeCounts, runCapture } from './capture.js';
 import { saveZip, showInFolder } from './download.js';
@@ -204,19 +205,23 @@ async function readTabAndContinue() {
   else showAccess();
 }
 
-/** In the click handler only (policy rule 5, T-08.2). @param {() => void} onGranted @param {() => void} onDeclined */
-function requestAccess(onGranted, onDeclined) {
-  chrome.permissions.request({ permissions: ['debugger'] }).then((granted) => {
-    if (granted) onGranted();
-    else onDeclined();
-  }, () => onDeclined());
+/** In the click handler only (policy rule 5, T-08.2). */
+function requestAccess() {
+  void askForAccess({
+    onGranted: () => void showChecklist(true),
+    onDeclined: showDeclined,
+    onUnavailable: (message) => void showUnavailable(message),
+  });
 }
 
 // ---------------------------------------------------------------------------- A, B: access
 
+const NO_PROMPT_TEXT = 'Your browser could not show its access question in this small window.';
+
+
 function showAccess() {
   const allow = button('Allow access', { kind: 'primary', lg: true, block: true }, () => {
-    requestAccess(() => showChecklist(true), showDeclined);
+    requestAccess();
   });
   show([
     header('Copy for agent'),
@@ -243,10 +248,47 @@ function showDeclined() {
     h('p', { text: 'You can make a basic kit now. To allow access later, press Copy for agent again.' }),
     h('div', { class: 'k-stack' }, [
       basic,
-      button('Try again', { block: true }, () => requestAccess(() => showChecklist(true), showDeclined)),
+      button('Try again', { block: true }, requestAccess),
     ]),
   ], basic);
   announce(ERROR_TEXT.E_ACCESS_DECLINED);
+}
+
+/**
+ * The browser could not show the access question at all (it rejected the request). In the small
+ * window this offers the same page in a normal tab; in a tab it offers a basic kit and a retry.
+ * @param {string} message  the browser's own words, shown as a small caption
+ * @param {string} [note]  a line about what just went wrong here
+ */
+async function showUnavailable(message, note) {
+  const inPopup = await hostedInPopup();
+  const basic = (/** @type {boolean} */ primary) => button('Make a basic kit', { kind: primary ? 'primary' : undefined, block: true }, () => showChecklist(false));
+  const caption = message ? h('p', { class: 'n-caption n-muted', text: `Your browser said: ${message}` }) : null;
+  const problem = note ? h('p', { class: 'n-caption', role: 'alert', text: note }) : null;
+  /** @type {HTMLElement} */
+  let first;
+  /** @type {HTMLElement[]} */
+  let parts;
+  if (inPopup) {
+    first = button('Open in a tab', { kind: 'primary', block: true }, () => {
+      const session = /** @type {KitSession} */ (state.session);
+      openKitInTab(location.href, session.tabId).catch(() => void showUnavailable(message, 'Thimble could not open a tab. Try again, or make a basic kit.'));
+    });
+    parts = [
+      notice('warn', 'warning', [NO_PROMPT_TEXT]),
+      h('p', { text: 'Open this page in a tab and Thimble will ask again. Or make a basic kit now.' }),
+      h('div', { class: 'k-stack' }, [first, basic(false)]),
+    ];
+  } else {
+    first = basic(true);
+    parts = [
+      notice('warn', 'warning', ['Your browser could not show its access question.']),
+      h('p', { text: 'You can make a basic kit now. To allow access later, press Copy for agent again.' }),
+      h('div', { class: 'k-stack' }, [first, button('Try again', { block: true }, requestAccess)]),
+    ];
+  }
+  show([header('Copy for agent'), ...parts, problem, caption].filter((x) => x !== null), first);
+  announce(inPopup ? NO_PROMPT_TEXT : 'Your browser could not show its access question.');
 }
 
 // ---------------------------------------------------------------------------- C: checklist
@@ -378,7 +420,7 @@ async function showChecklist(full, statusNote) {
 
   const basicNotice = full ? null : notice('info', 'info', [
     h('p', { text: 'Basic kit: Thimble does not have page access.' }),
-    button('Allow access', { kind: 'link' }, () => requestAccess(() => showChecklist(true), showDeclined)),
+    button('Allow access', { kind: 'link' }, requestAccess),
   ]);
   const stoppedNotice = statusNote ? notice('info', 'info', [statusNote]) : null;
 
@@ -652,7 +694,7 @@ function showDone(summary, saved, clip, copied) {
     ]))),
     ...(summary.hideSecrets ? [] : [notice('warn', 'warning', ['This kit contains your login details. Do not share it.'])]),
     blocked,
-    h('div', { class: 'k-actions' }, [again, button('Close', { kind: 'quiet' }, () => window.close())]),
+    h('div', { class: 'k-actions' }, [again, button('Close', { kind: 'quiet' }, () => void closeKitPage())]),
   ], again);
   announce(copied ? 'Your kit is ready. The index is on your clipboard.' : 'Your kit is ready. Your browser blocked copying.');
 }
@@ -674,7 +716,7 @@ function showStopped() {
 /** @param {string} code */
 function showError(code) {
   const text = /** @type {Record<string, string>} */ (ERROR_TEXT)[code] ?? ERROR_TEXT.E_INTERNAL;
-  const close = () => button('Close', { block: true }, () => window.close());
+  const close = () => button('Close', { block: true }, () => void closeKitPage());
   /** @type {HTMLElement[]} */
   let buttons;
   switch (code) {
@@ -694,7 +736,7 @@ function showError(code) {
     case ERR.INJECT_FAILED:
     case ERR.PAGE_TIMEOUT:
     case ERR.INTERNAL:
-      buttons = [button('Try again', { kind: 'primary', block: true }, () => (state.session ? void makeKit() : window.close())), close()];
+      buttons = [button('Try again', { kind: 'primary', block: true }, () => (state.session ? void makeKit() : void closeKitPage())), close()];
       break;
     default:
       buttons = [close()];

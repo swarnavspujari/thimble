@@ -368,6 +368,13 @@ needs before Chrome asks, **so that** I can say yes knowing what it means, or ch
 - The user denies Chrome's prompt: "Thimble did not get access, so it can’t make the full kit." /
   "You can make a basic kit now. To allow access later, press Copy for agent again." with
   "Make a basic kit" and "Try again".
+- The browser cannot show the prompt at all (Brave does this from the small window): "Your browser
+  could not show its access question in this small window." / "Open this page in a tab and Thimble
+  will ask again. Or make a basic kit now." with "Open in a tab" and "Make a basic kit", and the
+  browser's own message in small grey text. "Open in a tab" moves the same page into a tab next to
+  the page being copied and closes the small window; "Allow access" there asks again. If that tab
+  cannot ask either: "Your browser could not show its access question." with "Make a basic kit" and
+  "Try again".
 - "Make a basic kit" from the start: the checklist in basic mode ("Basic kit: Thimble does not
   have page access."), errors row "Needs page access".
 - The window is opened from an old link or by another program: "This window is out of date. Click
@@ -381,6 +388,8 @@ needs before Chrome asks, **so that** I can say yes knowing what it means, or ch
 - T-08.2 `chrome.permissions.request` is called only from the "Allow access" click handler (unit:
   policy rule 5; e2e: no prompt appears on load).
 - T-08.3 Declining shows state B; "Make a basic kit" leads to the checklist with the basic notice.
+- T-08.3b A rejected `permissions.request` shows state B2, not B; "Open in a tab" creates a tab with
+  the same `#nonce` URL and closes the popup (unit: `test/unit/kit/access.test.js`).
 - T-08.4 Loading `kit.html` with a wrong or old nonce shows `E_KIT_LINK_OLD` and never calls
   `chrome.debugger.attach` or injects into any tab.
 - T-08.5 The manifest lists `debugger` only under `optional_permissions`; the installed extension

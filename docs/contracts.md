@@ -23,7 +23,7 @@ UTF-16 code units.
 | Page scripts | `src/page/*` | classic scripts, isolated world, namespace `globalThis.__thimble` | Page tree snapshot, picker, toast, scroll-and-gather, kit probe. |
 | Popup | `src/popup/*` | ES module page | The three actions, status of the last copy. |
 | Result page | `src/result/*` | ES module page (tab) | Preview, toggles that re-copy, Save as file. |
-| Kit page | `src/kit/*` | ES module page (small window) | Access request, checklist, the whole kit capture (debugger session included), zip, download, index copy. |
+| Kit page | `src/kit/*` | ES module page (small window, or a tab after “Open in a tab”) | Access request, checklist, the whole kit capture (debugger session included), zip, download, index copy. |
 | Options page | `src/options/*` | ES module page (tab) | Settings form. |
 | Welcome page | `src/welcome/*` | ES module page (tab) | First run. |
 | Pure libraries | `src/lib/**`, `src/shared/*` | ES modules | No `chrome.*`, no DOM. Unit-tested in Node. |
@@ -83,7 +83,7 @@ src/popup/*                           B4
 src/result/*                          B4
 src/options/*                         B4
 src/welcome/*                         B4
-src/kit/*                             B5  kit.html, kit.js, kit.css, cdp.js, capture.js, build.js, download.js
+src/kit/*                             B5  kit.html, kit.js, kit.css, access.js, cdp.js, capture.js, build.js, download.js
 test/unit/*.test.js                   owner of the module under test
 test/unit/kit/*.test.js               B5
 test/fixtures/**                      B2
@@ -1068,7 +1068,20 @@ colours.
    (`requests` from resource timing). Rows show a skeleton until the counts arrive; a failure leaves
    the size column empty. The real capture runs again at **Make kit**.
 5. **Allow access** click → `chrome.permissions.request({ permissions: ['debugger'] })` in the click
-   handler. false → **Access declined** screen with **Make a basic kit**.
+   handler. false → **Access declined** screen with **Make a basic kit**. A **rejected** promise is
+   not a "no": the browser could not show the prompt (Brave, from a `type: 'popup'` window), and
+   `src/kit/access.js` reports it with the browser's message → **Browser could not ask** screen
+   (screens.md B2). In the popup it offers **Open in a tab**: `chrome.tabs.create({ url:
+   location.href, active: true, windowId, index: tab.index + 1, openerTabId })` for the tab being
+   copied, then `chrome.windows.remove` of the popup. The kit page is the same page with the same
+   nonce, so every check above runs again unchanged.
+6. Hosting. The kit page works in a popup window or in a normal tab. Nothing depends on the kit
+   window: `kitSession.windowId` is the window of the tab being **copied**, never the kit's own.
+   `kit-guard.js` checks `sender.id` and `sender.url` only (a tab sender also carries `sender.tab`,
+   which is not used). The kit tab's own address is `chrome-extension:`, which `classifyUrl` rejects
+   as `E_RESTRICTED_PAGE`, so it can never be the capture target. **Close** closes the popup window,
+   or the tab when hosted in a tab. A basic kit's screenshot needs the copied tab to be the active
+   tab of its window (7.3), so from a kit tab it is skipped with a note.
 
 ### 7.2 Full kit (debugger granted): order of capture
 
