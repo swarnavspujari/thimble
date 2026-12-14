@@ -4,6 +4,27 @@ All notable changes to Thimble are in this file. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-14
+
+### Fixed
+
+- **Copy for agent in Brave.** Brave could not show the page access question from Thimble's small
+  window, so it went straight to "did not get access". Thimble now says the browser could not ask,
+  shows the browser's own message, and offers **Open in a tab**, where the question can be shown.
+  Saying no still shows the usual screen.
+- **No names from the site header.** Greetings such as "Hello, <name>", account menus and the
+  site's top bar are left out, even when the header holds a heading or a price. A small cart
+  panel is left out too.
+- **Prices and ratings kept.** On shops that hide the readable copy of a price or rating and show
+  a separate visual copy (Amazon), exactly one copy is kept. Buy boxes keep their price and stock,
+  and a quantity picker reads "Quantity: 1".
+- **Reviews read as text.** Unnamed review parts are plain lines, not "Details 2", "Details 3".
+- **Less clutter.** No notes for tiny frames, ad frames, or a drawn backdrop wider than the page.
+- **Comparison tables** whose first header cell is empty are kept as tables, price row included.
+- **Flight results.** A hidden second tab of the same results is no longer copied twice, lone
+  "Loading" and "Unsupported" words are dropped, and an opened result keeps its details on one
+  line with the time and place no longer run together.
+
 ## [0.1.0] - 2026-12-14
 
 The first release. Thimble turns any web page into clean text for your AI. Nothing leaves your
